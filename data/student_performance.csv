@@ -1,0 +1,1001 @@
+student_id,branch,year,semester,cgpa,programming_score,math_score,logical_reasoning_score,english_score,attendance_percent,study_hours_per_week,learning_style,learning_pace,current_skills,skill_level,interest_area,target_role,completed_courses_count,completed_projects_count,assessment_score,completion_rate,dropout_risk,readiness_score,recommended_next_skill,record_date
+STU_00522,CIVIL,3,6,6.84,65.2,70.6,71.1,74.1,81.5,11.5,hands_on,slow,"Revit, SAP2000, AutoCAD",intermediate,Geotechnical,Quantity Surveyor,3,2,63.8,0.52,low,60.7,Structural Analysis,10-04-2026
+STU_00738,ENTC,3,5,7.33,65,49,73.4,91.7,83.6,17,video,slow,"FPGA, Arduino",intermediate,IoT,Telecom Engineer,8,2,68.2,0.76,low,67.8,VLSI Design,16-02-2026
+STU_00741,ENTC,3,5,6.23,54.7,53.7,52.1,88,73.5,17.5,hands_on,slow,"Verilog, C, LabVIEW, Simulink",beginner,VLSI,Telecom Engineer,7,3,34.7,0.88,low,63,Digital Electronics,10-05-2026
+STU_00661,ENTC,4,7,5.08,53,49.9,47.2,47.6,68.3,14.9,reading,slow,"Cadence, LabVIEW, MATLAB, Simulink",beginner,IoT,Embedded Systems Engineer,7,7,42.2,0.73,medium,64.6,Digital Electronics,03-02-2026
+STU_00412,MECHANICAL,4,7,8.49,94.7,66.9,95.6,63.5,75.1,4.5,video,medium,"ANSYS, FEA, GD&T, AutoCAD",advanced,Thermal,CAD Designer,5,5,81.2,0.54,low,80.1,Robotics & Automation,02-05-2026
+STU_00679,ENTC,3,6,8.81,83.5,80.4,89.8,62.9,89.7,8.3,video,fast,MATLAB,advanced,Signal Processing,Signal Processing Engineer,7,0,73.6,0.8,low,75.5,Advanced DSP,03-01-2026
+STU_00627,CIVIL,2,4,9.36,85,89.3,84,69.7,78.9,18.8,hands_on,medium,"MS Project, AutoCAD, STAAD Pro",advanced,Construction Management,Transport Planner,3,0,95.8,0.77,low,72.8,Project Management,13-04-2026
+STU_00514,CIVIL,3,5,7.91,74.7,76.1,62.5,68.6,83.8,17.6,video,medium,AutoCAD,intermediate,Construction Management,Quantity Surveyor,3,4,64.2,0.6,low,70,Structural Analysis,13-06-2026
+STU_00860,AIML,2,3,8.69,100,88.2,88.2,65.6,72.8,19.2,reading,medium,"Python, PyTorch, R",advanced,ML,NLP Engineer,6,2,81.4,0.75,low,79.9,MLOps & Deployment,30-01-2026
+STU_00137,CSE,3,6,7.15,65.7,55,75.1,66.1,77.7,9.3,video,medium,"Python, JavaScript",intermediate,AI,Cloud Architect,5,6,60.8,0.57,low,70.9,System Design,07-02-2026
+STU_00812,AIML,4,8,4.98,36.5,37.9,46.3,66.1,65.8,15.7,video,slow,"Pandas, Python",beginner,Computer Vision,ML Engineer,12,3,37.9,0.7,medium,57.1,Statistics,12-04-2026
+STU_00077,CSE,3,5,6.17,76.8,55.4,66.4,59.6,77.6,22.9,reading,slow,"CSS, Linux",beginner,Web,Frontend Developer,7,5,59.9,0.97,low,72.8,Data Structures,05-05-2026
+STU_00637,CIVIL,4,7,8.68,74.4,85.3,90.2,89.4,75,2.5,reading,medium,"Civil 3D, ETABS, STAAD Pro",advanced,Transportation,Site Engineer,0,3,75.1,0.64,low,70.9,Project Management,29-01-2026
+STU_00974,AIML,1,2,5.43,56,33.4,57.3,66.3,83,11.5,reading,slow,"SQL, NumPy",beginner,ML,NLP Engineer,1,2,58.1,0.76,medium,50.5,Statistics,17-03-2026
+STU_00939,AIML,2,4,6.68,54.9,54.9,61.9,72.4,68.5,22.7,reading,medium,"NumPy, OpenCV, Keras",intermediate,ML,ML Engineer,3,3,67.5,0.82,low,60.6,Deep Learning,10-06-2026
+STU_00900,AIML,1,1,9.67,87.8,70.9,90.9,69.2,92,21.9,video,fast,"Keras, R, NumPy",advanced,Deep Learning,ML Engineer,0,1,76.4,0.82,low,73.2,MLOps & Deployment,21-04-2026
+STU_00281,ELECTRICAL,4,7,8.08,70.6,57.7,69.1,46.7,77,9.8,video,medium,AutoCAD,advanced,IoT,Power Systems Engineer,0,8,75,0.62,low,73.6,Advanced Control Systems,03-05-2026
+STU_00884,AIML,4,8,6.24,55.4,68.7,66.2,67.8,71.4,7.3,video,fast,"Docker, PyTorch, NumPy, Scikit-learn",beginner,AI,Data Scientist,10,5,77.6,0.79,low,72,Statistics,06-04-2026
+STU_00762,ENTC,4,7,6.25,62.1,64.6,81.1,55,80,21.5,video,medium,"FPGA, Verilog, MATLAB, Cadence",beginner,Signal Processing,Hardware Engineer,5,3,56.1,0.76,low,65.2,Digital Electronics,28-05-2026
+STU_00320,ELECTRICAL,1,2,6.6,77.1,52.7,50.1,45.4,86.6,4.6,reading,slow,Verilog,intermediate,IoT,Power Systems Engineer,0,2,56.2,0.77,low,57.7,Power Electronics,02-01-2026
+STU_00550,CIVIL,2,3,6.69,55.8,79.7,63.9,52.7,76.5,10.7,video,medium,"Revit, MATLAB",intermediate,Structural,Project Manager,3,4,44.5,0.94,low,67,Structural Analysis,03-02-2026
+STU_00175,CSE,4,7,6.79,64,75.1,58.9,70.9,89.7,16.5,video,medium,"JavaScript, Linux, Kubernetes, Node.js, CSS",intermediate,Data Science,DevOps Engineer,3,3,67.9,0.85,low,65.4,System Design,13-03-2026
+STU_00372,MECHANICAL,3,6,4.45,45.7,22.1,52.5,66.1,100,25.5,video,slow,MATLAB,beginner,Robotics,Manufacturing Engineer,0,5,38.3,0.68,medium,49.5,Engineering Drawing,22-02-2026
+STU_00528,CIVIL,4,7,9.71,74.8,91.4,83.5,77.4,60.4,7.7,hands_on,medium,"Civil 3D, MS Project, STAAD Pro, MATLAB, ETABS, Python",advanced,Transportation,Project Manager,12,3,75.5,0.71,medium,86,Project Management,12-01-2026
+STU_00211,ELECTRICAL,2,3,7.29,63.7,81.9,64.3,87.7,67.2,17.2,reading,fast,Arduino,intermediate,VLSI,VLSI Designer,3,4,66.7,0.79,low,68.3,Power Electronics,02-05-2026
+STU_00236,ELECTRICAL,2,3,8.78,86.4,67.2,91.4,71.1,73.6,14.7,hands_on,medium,"MATLAB, LabVIEW, PLC",advanced,Power Systems,VLSI Designer,4,4,63.9,0.76,low,78.4,Advanced Control Systems,17-06-2026
+STU_00102,CSE,2,4,9.04,100,77.9,98.9,70.4,70.2,11.6,video,fast,CSS,advanced,Web,Backend Developer,4,2,89.1,0.76,low,78.9,Distributed Systems,14-02-2026
+STU_00987,AIML,1,2,8.05,78.3,63.3,76.9,67.6,81.9,14.6,video,medium,"OpenCV, Scikit-learn, PyTorch",advanced,AI,NLP Engineer,2,2,76.6,0.65,low,66.5,MLOps & Deployment,08-04-2026
+STU_00903,AIML,2,4,7.77,59.5,76.6,70.2,76.3,72.8,19.4,video,medium,OpenCV,intermediate,Deep Learning,Data Scientist,0,4,71.7,0.6,low,64.6,Deep Learning,26-01-2026
+STU_00948,AIML,3,5,8.09,56.3,66.1,58.3,68.4,81.3,22,video,medium,Scikit-learn,advanced,ML,ML Engineer,9,0,61.4,0.86,low,66.8,MLOps & Deployment,28-02-2026
+STU_00347,ELECTRICAL,3,5,10,91.7,100,93.7,52,73.1,14.7,hands_on,fast,Python,advanced,Power Systems,Embedded Engineer,0,1,90.6,0.67,low,75.5,Advanced Control Systems,10-03-2026
+STU_00140,CSE,1,2,7.49,88,73.3,71.3,70.2,61.8,9.1,video,medium,"Git, Java, Docker",intermediate,Cybersecurity,Data Analyst,0,2,89.5,0.6,medium,63.2,System Design,12-05-2026
+STU_00622,CIVIL,4,8,8.51,75.9,66.7,75.5,48.3,78.1,8,video,medium,"AutoCAD, ArcGIS",advanced,Environmental,Site Engineer,11,7,70,0.91,low,89.1,Project Management,22-04-2026
+STU_00500,MECHANICAL,2,4,4.06,32.6,39.2,30.9,67.4,86.5,29.6,video,slow,"Fusion360, Creo",beginner,Manufacturing,Design Engineer,1,3,42.3,0.57,medium,41.1,Engineering Drawing,27-04-2026
+STU_00371,MECHANICAL,4,8,9.03,73.6,72.6,82,71.7,71.7,20.8,video,fast,"CATIA, ANSYS, GD&T, FEA, SolidWorks, Python",advanced,Design,Robotics Engineer,10,2,80.3,0.71,low,78.3,Robotics & Automation,04-05-2026
+STU_00199,CSE,4,7,5.13,45.4,59,59.1,74.2,86.7,16.6,video,slow,"Node.js, SQL, Linux, JavaScript, Docker, React",beginner,Web,Frontend Developer,6,2,48.1,0.76,medium,55.9,Data Structures,18-05-2026
+STU_00688,ENTC,2,4,7.81,60.3,66.6,63.7,57.2,84.6,10.3,video,medium,VHDL,intermediate,Embedded Systems,Telecom Engineer,6,0,60.5,0.46,low,60.3,VLSI Design,01-06-2026
+STU_00585,CIVIL,4,7,7.18,58.4,49.1,77.4,61.5,100,9,video,slow,STAAD Pro,intermediate,Construction Management,Environmental Engineer,12,7,52.4,0.62,low,80.1,Structural Analysis,21-02-2026
+STU_00902,AIML,2,3,7.12,50,71.6,70.6,56.3,57.6,10.3,video,medium,"Keras, OpenCV, R",intermediate,Computer Vision,NLP Engineer,0,0,62.1,0.8,medium,54,Deep Learning,15-06-2026
+STU_00060,CSE,4,8,6.96,69.9,69.4,75.3,61.9,74.8,9.1,video,medium,"React, TensorFlow, CSS",intermediate,Data Science,ML Engineer,8,3,67.1,0.76,low,71.2,System Design,22-01-2026
+STU_00329,ELECTRICAL,1,2,5.72,34.9,60.8,43.1,86,74,12.9,reading,slow,"Raspberry Pi, AutoCAD",beginner,VLSI,Control Engineer,2,1,40,0.66,medium,47.1,Circuit Analysis,13-01-2026
+STU_00097,CSE,1,1,8.36,76.2,81.7,76,85.3,69.9,23,hands_on,fast,"Java, C++",advanced,AI,ML Engineer,2,1,77.6,0.49,low,64.7,Distributed Systems,30-01-2026
+STU_00313,ELECTRICAL,4,7,6.09,61.7,54.2,58.8,76.9,55.1,20.6,reading,slow,"LabVIEW, VHDL, C, Python, AutoCAD, Raspberry Pi",beginner,Embedded Systems,IoT Developer,11,3,59,0.64,medium,65,Circuit Analysis,29-03-2026
+STU_00975,AIML,1,1,5.43,41.1,54.7,58.8,75.8,76.6,8.2,hands_on,medium,"OpenCV, Docker, TensorFlow",beginner,Data Science,ML Engineer,0,2,44.7,0.87,medium,50.3,Statistics,01-04-2026
+STU_00300,ELECTRICAL,4,8,9.46,88.3,85.6,83.1,68.9,81.1,7.8,hands_on,medium,"Python, Arduino, Raspberry Pi, PLC, C",advanced,IoT,IoT Developer,9,1,89,0.68,low,80.4,Advanced Control Systems,28-01-2026
+STU_00278,ELECTRICAL,3,5,6.47,60.5,46.4,60.5,64.6,74.9,12.8,video,medium,"C, AutoCAD, MATLAB",beginner,Control Systems,Embedded Engineer,7,4,55.2,0.77,low,65.6,Circuit Analysis,02-04-2026
+STU_00925,AIML,3,6,8.15,76.6,65.7,76.6,58.8,82.6,9,hands_on,slow,"TensorFlow, Docker",advanced,AI,Data Scientist,9,0,86.3,0.45,low,67.8,MLOps & Deployment,14-05-2026
+STU_00602,CIVIL,3,5,7.05,65.7,75.1,69.5,57.7,100,15,hands_on,fast,"MS Project, STAAD Pro, Civil 3D, ArcGIS",intermediate,Transportation,Site Engineer,1,4,68.6,0.84,low,67.9,Structural Analysis,09-05-2026
+STU_00440,MECHANICAL,4,7,8.02,75.3,67.4,80.6,51.7,67.2,9.2,video,medium,"CATIA, FEA, MATLAB, Creo, ANSYS",advanced,Thermal,Robotics Engineer,6,3,85.2,0.84,low,73.9,Robotics & Automation,20-01-2026
+STU_00838,AIML,2,4,6.15,61.2,34.8,59.9,65.5,61.6,9.4,video,medium,"Keras, MLflow, Pandas, OpenCV",beginner,Computer Vision,AI Researcher,5,1,60.1,0.73,medium,54.5,Statistics,19-04-2026
+STU_00571,CIVIL,1,1,6.9,65.1,58.6,64.2,43,89.7,15.5,video,medium,AutoCAD,intermediate,Geotechnical,Project Manager,2,2,54.9,0.98,low,63,Structural Analysis,03-04-2026
+STU_00880,AIML,2,4,4,33.8,30.5,27.2,46.2,71.8,18.5,video,medium,"Pandas, Docker",beginner,NLP,Data Scientist,0,2,43.1,0.88,medium,39.2,Statistics,22-05-2026
+STU_00262,ELECTRICAL,2,4,7.64,73.2,74.7,81,76,69.2,14.4,reading,medium,"AutoCAD, Verilog, Raspberry Pi, Python",intermediate,Control Systems,Control Engineer,6,0,80.9,0.92,low,68.1,Power Electronics,27-05-2026
+STU_00579,CIVIL,4,7,4.95,50.2,67.5,47.5,75.1,76.7,23.7,reading,slow,STAAD Pro,beginner,Environmental,Environmental Engineer,1,6,37.6,0.71,medium,57.8,AutoCAD Basics,14-03-2026
+STU_00024,CSE,1,1,5.97,54.4,47.5,71.1,75.6,53.7,14.9,reading,fast,Python,beginner,Data Science,ML Engineer,1,0,51,0.83,high,49.9,Data Structures,02-06-2026
+STU_00031,CSE,3,6,5.59,58.5,58.7,54.4,69.4,93.3,11,reading,medium,"Linux, TensorFlow, SQL, Kubernetes",beginner,AI,ML Engineer,1,5,62.7,0.67,medium,59.2,Data Structures,08-02-2026
+STU_00618,CIVIL,4,7,5.71,48.7,38.5,56.1,64.8,76.1,7.9,video,slow,MS Project,beginner,Transportation,Environmental Engineer,5,0,63.7,0.83,medium,51,AutoCAD Basics,02-01-2026
+STU_00011,CSE,1,2,4.75,41,35.7,44.6,72.8,100,14.9,reading,slow,"Docker, Node.js",beginner,Cloud,ML Engineer,2,1,43,0.69,medium,44.3,Data Structures,10-02-2026
+STU_00222,ELECTRICAL,4,7,5.31,53.3,41.7,45,71.2,72.8,13.7,hands_on,slow,"LabVIEW, Verilog, Python",beginner,IoT,Power Systems Engineer,4,5,67.7,0.66,medium,56.8,Circuit Analysis,04-06-2026
+STU_00821,AIML,1,2,4,20,20,20,62.6,85.3,6.2,video,slow,"SQL, TensorFlow, Keras",beginner,ML,AI Product Manager,0,2,20,0.75,medium,34.8,Statistics,26-01-2026
+STU_00297,ELECTRICAL,2,4,5.58,48.4,42.1,63.2,64.9,82.2,11.1,hands_on,medium,"Simulink, LabVIEW, AutoCAD, C",beginner,Control Systems,Embedded Engineer,3,0,33,0.74,medium,49,Circuit Analysis,09-05-2026
+STU_00055,CSE,4,8,7.91,81.8,92,62.2,58.4,84.9,13,reading,fast,"CSS, Docker, JavaScript, C++, React, Java",intermediate,Web,Frontend Developer,1,0,82.4,0.61,low,62.8,System Design,21-03-2026
+STU_00543,CIVIL,2,4,6.69,72.9,64.6,66.3,75.9,89.6,13.9,video,medium,AutoCAD,intermediate,Geotechnical,Quantity Surveyor,2,1,60.2,0.43,low,56.9,Structural Analysis,28-04-2026
+STU_00210,ELECTRICAL,2,4,7.58,74.9,58.5,79.2,67.1,86,8.6,reading,medium,"VHDL, Python, Arduino",intermediate,Control Systems,VLSI Designer,3,4,55.3,0.82,low,71.2,Power Electronics,04-03-2026
+STU_00605,CIVIL,1,1,8.8,96.9,75.8,82.1,63,78,21.7,reading,fast,ETABS,advanced,Transportation,Project Manager,3,2,71.5,0.57,low,73.3,Project Management,05-04-2026
+STU_00693,ENTC,1,1,7.2,72.3,61.7,56.6,52.1,78.3,8.3,reading,slow,Verilog,intermediate,Signal Processing,Signal Processing Engineer,0,2,62.9,0.54,low,57.6,VLSI Design,19-02-2026
+STU_00663,ENTC,3,5,4,32.2,28.9,26.7,43.4,82.5,21.3,video,slow,"Python, C, FPGA",beginner,Communication,Telecom Engineer,0,6,23.4,0.77,medium,46.2,Digital Electronics,06-02-2026
+STU_00867,AIML,4,7,10,100,100,99.3,78.3,66.2,10.6,video,medium,NumPy,advanced,NLP,NLP Engineer,10,6,100,0.82,low,98.4,MLOps & Deployment,02-01-2026
+STU_00071,CSE,1,2,6.53,51.5,43.1,48.3,75.3,62.6,22.8,reading,medium,Java,intermediate,AI,Backend Developer,2,2,26.8,0.95,medium,55.1,System Design,26-05-2026
+STU_00544,CIVIL,1,1,5.79,55.6,51.3,61.5,60.6,77.3,19.9,video,medium,"Civil 3D, SAP2000, MS Project",beginner,Geotechnical,Quantity Surveyor,0,2,59.6,0.69,medium,51.8,AutoCAD Basics,19-01-2026
+STU_00108,CSE,2,3,7.07,64.9,51.5,73.3,62.1,59.3,11.9,video,medium,"TensorFlow, Java, JavaScript, SQL",intermediate,Cloud,Full Stack Developer,2,2,78.2,0.83,medium,60.7,System Design,09-02-2026
+STU_00494,MECHANICAL,1,1,7.99,93.7,92.7,80.2,74.5,78,20.1,video,fast,"ANSYS, MATLAB",intermediate,Automotive,Design Engineer,0,2,98.7,0.49,low,68.1,FEA Analysis,02-06-2026
+STU_00591,CIVIL,2,4,6.14,62.7,74.5,59.7,63.3,75.9,2,reading,slow,ETABS,beginner,Structural,Project Manager,1,0,82.3,0.56,low,51.6,AutoCAD Basics,18-05-2026
+STU_00742,ENTC,4,8,8.61,79,84.8,98.8,46.8,87.4,9.4,hands_on,medium,LabVIEW,advanced,Embedded Systems,RF Engineer,12,4,87.3,0.66,low,87,Advanced DSP,02-06-2026
+STU_00293,ELECTRICAL,4,8,6.15,52.7,53.6,56.9,71,76.6,15.1,video,slow,VHDL,beginner,IoT,VLSI Designer,3,1,70.2,0.85,low,54.7,Circuit Analysis,07-01-2026
+STU_00290,ELECTRICAL,1,1,6.57,73.3,69.3,72.7,100,53,22.6,video,medium,"PLC, Python",intermediate,Power Systems,Automation Engineer,0,2,68.9,0.74,medium,59,Power Electronics,24-01-2026
+STU_00653,ENTC,2,3,6.46,56.8,67.8,69.6,71.4,73.9,13.8,video,slow,"Raspberry Pi, VHDL",beginner,IoT,VLSI Engineer,3,3,64.9,0.58,low,60.1,Digital Electronics,24-06-2026
+STU_00040,CSE,2,3,5.8,41,69.8,61.8,62.4,57.4,20.8,reading,medium,"React, Kubernetes",beginner,Cloud,DevOps Engineer,4,0,56.4,0.89,high,52.5,Data Structures,19-03-2026
+STU_00590,CIVIL,3,6,6.87,50.4,46.4,66.7,80.1,59.1,19.4,hands_on,slow,"STAAD Pro, Civil 3D, MS Project, SAP2000",intermediate,Geotechnical,Project Manager,0,5,54.9,0.86,medium,61,Structural Analysis,04-03-2026
+STU_00308,ELECTRICAL,3,6,5.61,47.6,62.3,42.8,89.8,87.3,16.8,video,slow,"C, AutoCAD",beginner,Power Systems,Automation Engineer,3,5,53.2,0.66,medium,58.4,Circuit Analysis,22-02-2026
+STU_00680,ENTC,2,3,6.73,70.8,57.6,64.3,84.8,96.5,21.9,reading,slow,"LabVIEW, Simulink, Verilog, Raspberry Pi",intermediate,IoT,RF Engineer,6,3,61.4,0.88,low,68.6,VLSI Design,22-06-2026
+STU_00067,CSE,1,2,5.98,56.1,51,53.4,69.3,74.9,21.5,video,medium,"Java, HTML",beginner,AI,Data Analyst,3,2,27,0.86,medium,56.1,Data Structures,02-06-2026
+STU_00276,ELECTRICAL,3,5,10,87.6,89.8,92.8,62.6,80.3,10.2,video,fast,"C, Raspberry Pi, AutoCAD, VHDL, Simulink",advanced,VLSI,IoT Developer,7,0,78.8,0.79,low,80.3,Advanced Control Systems,23-01-2026
+STU_00068,CSE,2,3,8.25,80.9,80,75.8,58.7,64.7,22.8,video,fast,"CSS, React, Docker, Python",advanced,Data Science,Full Stack Developer,0,1,88.3,0.89,medium,66.6,Distributed Systems,10-06-2026
+STU_00319,ELECTRICAL,2,3,8.62,70.8,76.4,76.2,84,63.6,18.5,hands_on,slow,"C, Python",advanced,VLSI,VLSI Designer,3,3,83.4,0.97,medium,73.6,Advanced Control Systems,09-04-2026
+STU_00549,CIVIL,3,6,10,95.1,94.8,79.7,76.9,79.6,16.1,video,medium,STAAD Pro,advanced,Geotechnical,Site Engineer,4,0,82.8,0.64,low,76.1,Project Management,28-01-2026
+STU_00999,AIML,3,5,6.18,62.5,60.8,52,63.3,73.5,5.1,video,slow,"Pandas, R, Scikit-learn",beginner,AI,AI Researcher,9,3,48.6,0.58,medium,63.7,Statistics,07-04-2026
+STU_00715,ENTC,3,5,4,20,20,20.9,73.7,85.1,2,video,slow,"Simulink, Python, C, VHDL",beginner,IoT,RF Engineer,2,1,34,0.59,high,33.2,Digital Electronics,26-03-2026
+STU_00754,ENTC,1,2,9.08,84.6,79.5,82.2,55.1,72.8,3.4,video,medium,FPGA,advanced,IoT,RF Engineer,0,0,74.7,0.65,low,66.2,Advanced DSP,14-05-2026
+STU_00328,ELECTRICAL,4,8,6.41,68.8,69,57.4,84.3,92,14.7,reading,medium,"MATLAB, Raspberry Pi",beginner,Embedded Systems,Embedded Engineer,9,7,65.9,0.78,low,77.6,Circuit Analysis,08-02-2026
+STU_00383,MECHANICAL,2,3,6.48,58.6,60.8,56.3,82.1,63.9,16.4,video,medium,MATLAB,beginner,Design,Robotics Engineer,3,2,70.4,0.77,medium,57.8,Engineering Drawing,18-02-2026
+STU_00452,MECHANICAL,3,6,5.54,42.5,37.8,47.9,57,73,15.7,video,medium,"CATIA, Creo, SolidWorks, ANSYS",beginner,Automotive,Robotics Engineer,8,0,46.2,0.57,medium,48.9,Engineering Drawing,17-02-2026
+STU_00523,CIVIL,1,1,9.68,90,82.5,100,55.1,72.9,16.1,video,medium,"Revit, SAP2000",advanced,Structural,Site Engineer,0,2,96.8,0.84,low,76.8,Project Management,01-06-2026
+STU_00219,ELECTRICAL,4,7,6.61,60.7,75.9,48.7,86.4,60.9,12.7,video,medium,"Arduino, C, Verilog, Python, MATLAB",intermediate,Control Systems,VLSI Designer,6,1,57.5,0.79,medium,60.3,Power Electronics,24-05-2026
+STU_00788,ENTC,2,4,9.86,100,78.9,100,63.7,70.9,15.6,video,fast,"VHDL, C, Arduino",advanced,IoT,Telecom Engineer,5,3,87.1,0.76,low,84.6,Advanced DSP,16-02-2026
+STU_00437,MECHANICAL,4,7,7.21,71.8,81.6,67.4,93.2,71.7,14.2,hands_on,medium,"FEA, GD&T",intermediate,Manufacturing,Automotive Engineer,12,8,66.9,0.73,low,86.2,FEA Analysis,07-03-2026
+STU_00765,ENTC,1,1,4,30.4,34.1,42.6,61.4,55.5,24.2,video,slow,"LabVIEW, C",beginner,Communication,Hardware Engineer,1,2,25.7,0.54,high,37.4,Digital Electronics,19-06-2026
+STU_00089,CSE,3,5,10,99,100,100,90.2,85,12.2,video,fast,"CSS, Node.js, Linux, C++",advanced,AI,DevOps Engineer,5,4,100,0.87,low,90.8,Distributed Systems,18-03-2026
+STU_00064,CSE,3,5,4.92,38.3,35.3,34.5,48.1,87.9,14.4,hands_on,medium,"HTML, JavaScript, C++",beginner,Cloud,ML Engineer,8,1,23.1,0.51,medium,47,Data Structures,12-03-2026
+STU_00827,AIML,2,4,6.74,55.7,56.4,43.7,65.7,88,8.7,video,slow,"Hugging Face, SQL",intermediate,ML,AI Product Manager,5,2,44.4,0.82,low,60.2,Deep Learning,09-06-2026
+STU_00717,ENTC,2,4,7.39,73.5,55.7,65.9,66.6,100,13.4,reading,medium,"VHDL, MATLAB, Arduino, Verilog",intermediate,Embedded Systems,VLSI Engineer,1,1,75.9,0.71,low,60.5,VLSI Design,16-03-2026
+STU_00352,MECHANICAL,3,6,8.57,97,65.8,88.4,73.7,68.5,16.1,video,medium,Python,advanced,Automotive,CAD Designer,2,0,96.5,0.37,low,64.8,Robotics & Automation,09-02-2026
+STU_00937,AIML,4,7,9.56,86.1,87.8,96.1,50,74.1,20.7,reading,fast,"PyTorch, SQL, Keras, Scikit-learn, TensorFlow, Python",advanced,Data Science,AI Product Manager,1,3,99.8,0.76,low,78.3,MLOps & Deployment,09-01-2026
+STU_00257,ELECTRICAL,2,4,5.5,42.4,52.3,45.5,63.1,66.1,17.3,video,medium,LabVIEW,beginner,IoT,IoT Developer,0,2,55.3,0.66,medium,46.5,Circuit Analysis,20-06-2026
+STU_00636,CIVIL,1,1,10,95.9,100,94.2,65.2,100,6.3,reading,fast,AutoCAD,advanced,Transportation,Quantity Surveyor,3,1,76.9,0.48,low,78.6,Project Management,14-04-2026
+STU_00645,CIVIL,4,8,4.11,25.4,45.5,44,57.2,68.8,11.7,video,slow,"STAAD Pro, Civil 3D, ArcGIS, SAP2000",beginner,Transportation,Site Engineer,8,0,20,0.75,medium,44,AutoCAD Basics,05-01-2026
+STU_00555,CIVIL,4,7,10,100,88.4,89.8,47.9,100,16.3,video,fast,"AutoCAD, MS Project, MATLAB, STAAD Pro, SAP2000, Revit",advanced,Construction Management,Site Engineer,8,4,87.8,0.9,low,92.8,Project Management,01-02-2026
+STU_00960,AIML,4,8,8.22,88.2,89.5,80.9,62.6,66.3,13.8,video,medium,"Hugging Face, Keras, Scikit-learn, SQL",advanced,AI,Computer Vision Engineer,1,4,91.9,0.65,low,73.7,MLOps & Deployment,06-06-2026
+STU_00169,CSE,1,2,7.6,63.8,74.3,64.8,82.3,72.4,15,video,medium,"Linux, Git",intermediate,Web,Data Analyst,1,1,70.5,0.66,low,59.5,System Design,06-06-2026
+STU_00918,AIML,3,6,5.37,53.6,37,58.3,63.5,93.1,11.3,hands_on,slow,"SQL, TensorFlow, Pandas, Hugging Face",beginner,Computer Vision,AI Researcher,2,4,39.4,0.63,medium,54.6,Statistics,22-04-2026
+STU_00529,CIVIL,2,3,6.24,63.6,61.4,68.7,73,63.4,20.8,video,medium,"SAP2000, MS Project, Python, Revit",beginner,Transportation,Transport Planner,0,1,58.5,0.84,medium,54.8,AutoCAD Basics,26-01-2026
+STU_00824,AIML,1,2,6.46,48.7,59.3,74.5,77.5,89,9.1,hands_on,medium,"TensorFlow, Keras",beginner,NLP,Data Scientist,0,0,77,0.56,low,50.1,Statistics,07-01-2026
+STU_00986,AIML,4,8,5.99,60.9,49,53.4,75.1,67.7,12.1,reading,slow,"R, PyTorch",beginner,Data Science,NLP Engineer,4,2,60,1,medium,58.7,Statistics,20-02-2026
+STU_00817,AIML,2,3,7.05,69.2,62.7,52.5,100,99,17.6,hands_on,medium,Hugging Face,intermediate,AI,AI Researcher,1,2,53.9,0.68,low,59.8,Deep Learning,15-02-2026
+STU_00087,CSE,1,2,6.85,80.4,86,65.8,63.3,81.4,15.7,video,fast,"JavaScript, SQL",intermediate,Web,Backend Developer,3,2,84,1,low,68.9,System Design,24-06-2026
+STU_00433,MECHANICAL,4,8,6.94,74.5,53.9,61.4,80.4,70.9,18.5,video,slow,"GD&T, Creo, Python",intermediate,Thermal,Robotics Engineer,4,8,80.3,0.64,low,73.5,FEA Analysis,11-01-2026
+STU_00185,CSE,3,6,6.24,58.7,64,66.2,55.7,93.2,9.7,video,medium,"Git, JavaScript",beginner,Web,ML Engineer,4,3,72.7,0.76,low,62.8,Data Structures,02-03-2026
+STU_00979,AIML,2,3,6.63,49.3,61.4,49.3,70.4,80.3,22.4,reading,slow,"TensorFlow, NumPy, Pandas",intermediate,ML,ML Engineer,2,2,37.7,0.61,low,54.5,Deep Learning,05-05-2026
+STU_00535,CIVIL,1,2,5.55,35.6,43.6,48.9,88.1,74.7,3,hands_on,slow,ArcGIS,beginner,Construction Management,Structural Engineer,0,0,22.7,0.71,high,42.1,AutoCAD Basics,24-04-2026
+STU_00295,ELECTRICAL,4,8,8.35,85.1,78,84.2,54.2,79,2,video,fast,"LabVIEW, MATLAB",advanced,Control Systems,VLSI Designer,7,4,80.6,0.46,medium,77.6,Advanced Control Systems,27-02-2026
+STU_00893,AIML,1,2,9.64,81.5,89,84.4,75.7,61.8,12.5,video,medium,Python,advanced,Deep Learning,ML Engineer,2,1,74.9,0.72,medium,72.8,MLOps & Deployment,06-06-2026
+STU_00426,MECHANICAL,3,6,8.68,82.8,70.2,84.8,80.4,68,21.1,video,medium,"SolidWorks, ANSYS, Fusion360, FEA, GD&T",advanced,Design,CAD Designer,5,6,78.3,0.57,low,80.1,Robotics & Automation,23-04-2026
+STU_00714,ENTC,4,7,6.83,68.6,64.9,63.2,74.2,70.2,10.9,hands_on,medium,"Raspberry Pi, MATLAB",intermediate,Communication,Hardware Engineer,0,7,60.3,0.9,low,70.1,VLSI Design,18-06-2026
+STU_00261,ELECTRICAL,1,2,4.37,31.8,25,34.5,65.8,70.7,3,reading,slow,AutoCAD,beginner,Embedded Systems,VLSI Designer,2,1,39.4,0.89,high,40.3,Circuit Analysis,08-02-2026
+STU_00238,ELECTRICAL,3,6,6.6,63.9,67.7,72.5,85.4,73.7,7.4,hands_on,slow,"Simulink, Raspberry Pi, Arduino, C",intermediate,Control Systems,IoT Developer,5,4,63.9,0.74,low,67.5,Power Electronics,11-01-2026
+STU_00560,CIVIL,1,1,6.09,50.7,60.5,66.6,47.1,82.9,12.6,video,slow,"MS Project, Civil 3D",beginner,Environmental,Structural Engineer,2,1,60.4,0.77,low,54.4,AutoCAD Basics,31-03-2026
+STU_00584,CIVIL,2,3,6.61,52.6,69.7,64.7,63,55.1,21.2,video,medium,"Revit, SAP2000, AutoCAD, ArcGIS",intermediate,Structural,Structural Engineer,3,0,50.1,0.61,medium,53,Structural Analysis,15-02-2026
+STU_00446,MECHANICAL,2,4,6.11,66.8,60.5,68.4,71.5,64.1,7.3,video,slow,"FEA, SolidWorks, GD&T",beginner,Automotive,Automotive Engineer,2,2,49.7,0.8,medium,58.4,Engineering Drawing,18-02-2026
+STU_00868,AIML,3,6,9.15,81.3,93.8,81.4,78.8,80.5,16.2,reading,fast,"Pandas, SQL, Hugging Face",advanced,ML,ML Engineer,6,0,89.7,0.46,low,71.8,MLOps & Deployment,04-01-2026
+STU_00801,AIML,1,2,6.8,63.1,71.7,75.4,74.8,79.2,21.5,video,fast,"OpenCV, MLflow",intermediate,AI,NLP Engineer,3,1,66.9,0.85,low,62,Deep Learning,14-03-2026
+STU_00600,CIVIL,1,2,7.9,65.1,78.3,81.1,70.1,91.8,7.9,hands_on,medium,"MATLAB, Civil 3D",intermediate,Geotechnical,Quantity Surveyor,0,0,79.5,0.52,low,59.2,Structural Analysis,10-02-2026
+STU_00850,AIML,4,7,8.61,83.1,78.4,79.1,76.9,84.4,20,hands_on,fast,"TensorFlow, OpenCV",advanced,NLP,ML Engineer,5,4,62.4,0.86,low,79.9,MLOps & Deployment,13-04-2026
+STU_00266,ELECTRICAL,1,1,6.09,55.5,61.7,48.8,78.3,64.9,18.5,video,slow,"VHDL, Arduino, AutoCAD",beginner,IoT,Power Systems Engineer,3,1,57.1,0.78,medium,53.7,Circuit Analysis,16-01-2026
+STU_00996,AIML,1,2,8.37,70.9,68.4,81.8,76.4,82.7,8.8,reading,slow,PyTorch,advanced,Deep Learning,AI Researcher,0,0,80.2,0.76,low,62.5,MLOps & Deployment,11-06-2026
+STU_00530,CIVIL,4,8,9.5,76.6,79.4,99.9,66,79,17.8,video,fast,AutoCAD,advanced,Transportation,Structural Engineer,11,4,92.3,0.74,low,88.3,Project Management,17-04-2026
+STU_00056,CSE,4,7,7.08,75.6,68.8,70.7,63.1,72.1,11.8,hands_on,medium,"TensorFlow, Node.js, HTML, Java, CSS",intermediate,Data Science,Cloud Architect,1,0,75.6,0.64,low,57.5,System Design,30-03-2026
+STU_00121,CSE,2,3,7.06,67.9,72.3,69.2,68.5,69.6,10.7,hands_on,medium,Linux,intermediate,Data Science,Backend Developer,6,2,55.8,0.96,low,68.6,System Design,31-03-2026
+STU_00216,ELECTRICAL,1,1,7.23,62.5,64.7,55.5,60.6,73.5,12.4,hands_on,medium,Verilog,intermediate,IoT,VLSI Designer,3,0,73.7,0.78,low,57.6,Power Electronics,24-06-2026
+STU_00026,CSE,3,5,5.38,63.1,56.4,37.5,62.2,93.2,10.5,video,medium,"CSS, SQL",beginner,Web,Full Stack Developer,4,3,56.8,0.82,medium,57.9,Data Structures,22-03-2026
+STU_00073,CSE,3,5,6.95,58.8,77,72.8,65.8,78.2,15.7,video,medium,"React, Python, Node.js, CSS, Kubernetes",intermediate,AI,Cloud Architect,2,3,64.1,0.58,low,62.4,System Design,13-05-2026
+STU_00045,CSE,4,8,7.57,54.2,69.9,63.6,76,82.4,9.3,reading,fast,Git,intermediate,Web,Cloud Architect,7,8,57.4,0.54,low,76.7,System Design,24-05-2026
+STU_00248,ELECTRICAL,2,3,9.32,74.8,67.3,85.2,76.7,75.2,21.3,video,medium,Python,advanced,Power Systems,VLSI Designer,0,1,62.4,0.8,low,68.2,Advanced Control Systems,09-04-2026
+STU_00722,ENTC,2,3,10,90.2,96.4,100,74.8,70.9,21.8,video,medium,"Cadence, LabVIEW, MATLAB, Verilog",advanced,Embedded Systems,Hardware Engineer,0,1,84.4,0.44,low,73.1,Advanced DSP,10-02-2026
+STU_00282,ELECTRICAL,1,1,6.63,77.2,60,78.1,77.8,83.8,15.8,hands_on,medium,Verilog,intermediate,Power Systems,Control Engineer,0,0,75.7,0.41,low,53.6,Power Electronics,07-02-2026
+STU_00894,AIML,4,7,6.5,59.7,49.6,65.9,67.4,66.1,25.2,reading,fast,"R, TensorFlow, PyTorch, NumPy, Hugging Face",intermediate,Computer Vision,NLP Engineer,10,7,63.2,0.68,low,74.1,Deep Learning,21-06-2026
+STU_00915,AIML,2,3,6.94,67,61.1,64,47.5,75,11.6,reading,slow,"R, Pandas, TensorFlow",intermediate,Deep Learning,ML Engineer,3,0,58.9,0.76,low,57.7,Deep Learning,25-02-2026
+STU_00811,AIML,2,4,4,25.2,20,23,44.2,77.5,18.1,video,medium,"NumPy, R, Hugging Face",beginner,Data Science,ML Engineer,3,0,33.8,0.76,medium,34.6,Statistics,04-05-2026
+STU_00245,ELECTRICAL,1,2,10,80.9,98.1,89.7,71.2,81.5,12.8,video,medium,"MATLAB, Arduino",advanced,Power Systems,VLSI Designer,3,0,81.7,0.6,low,74,Advanced Control Systems,20-04-2026
+STU_00823,AIML,3,6,4.81,44.6,44.7,48.7,62.2,72.8,24.9,video,slow,"R, PyTorch, Pandas, NumPy, Docker",beginner,ML,Data Scientist,0,4,43.5,0.81,medium,50.2,Statistics,10-03-2026
+STU_00322,ELECTRICAL,1,1,8.42,96.1,98,89.9,89.4,58.1,11.4,hands_on,fast,"C, Simulink, Verilog",advanced,VLSI,Automation Engineer,1,1,87.3,0.81,medium,72.5,Advanced Control Systems,06-05-2026
+STU_00644,CIVIL,4,8,5.27,43.7,42.2,58.5,64.1,61.9,12.6,hands_on,medium,"Civil 3D, MS Project, ArcGIS, Python",beginner,Transportation,Transport Planner,3,4,53.2,0.78,high,54.3,AutoCAD Basics,23-01-2026
+STU_00159,CSE,3,6,7.65,59.9,68.6,73,76.3,80.1,12.2,reading,medium,"C++, Kubernetes, Node.js, React, TensorFlow",intermediate,Cloud,Cloud Architect,9,0,58.9,0.71,low,66.2,System Design,08-01-2026
+STU_00978,AIML,3,5,4,20,20,20,87,82.8,14.8,video,slow,"OpenCV, Keras, SQL, Pandas, NumPy",beginner,NLP,AI Researcher,2,1,28.4,0.76,medium,34.7,Statistics,11-01-2026
+STU_00430,MECHANICAL,4,8,7.63,60.8,70.5,83.1,49.7,65.3,14.6,reading,medium,"ANSYS, MATLAB, Python, CATIA, Fusion360",intermediate,Robotics,Design Engineer,1,8,61.6,0.58,low,73.4,FEA Analysis,18-06-2026
+STU_00942,AIML,3,5,6.68,68.9,60.4,57.9,57.3,98.8,15.9,reading,slow,OpenCV,intermediate,NLP,AI Researcher,0,0,63.5,0.66,low,53.7,Deep Learning,28-03-2026
+STU_00463,MECHANICAL,1,2,6.84,51.1,65.9,62.7,83.1,70,10.3,video,fast,CATIA,intermediate,Design,Robotics Engineer,3,2,70.9,0.76,low,59.1,FEA Analysis,11-01-2026
+STU_00310,ELECTRICAL,2,3,4.5,37,41.9,33.7,83.4,90.5,16.9,reading,medium,"Python, Raspberry Pi, Verilog",beginner,VLSI,Control Engineer,1,3,36.2,0.79,medium,46,Circuit Analysis,19-03-2026
+STU_00698,ENTC,1,1,5.39,64.3,60.7,60.5,68.3,81.9,19,hands_on,fast,"Arduino, VHDL",beginner,VLSI,Hardware Engineer,1,1,77.4,0.41,medium,49.1,Digital Electronics,09-06-2026
+STU_00061,CSE,2,3,7.86,83.3,89.9,81.2,90.5,68.7,7.8,video,medium,"Node.js, TensorFlow, Git, Docker",intermediate,AI,ML Engineer,2,1,67,0.92,low,69.8,System Design,14-04-2026
+STU_00885,AIML,2,3,6.16,53.8,51.5,59.4,59.1,73.9,14.6,video,slow,MLflow,beginner,Deep Learning,Data Scientist,3,4,49.9,0.8,low,60.3,Statistics,24-03-2026
+STU_00596,CIVIL,1,1,7.21,61.3,75.1,72.8,78.3,76.5,17,reading,medium,"MATLAB, MS Project, Revit",intermediate,Geotechnical,Environmental Engineer,2,2,65.3,1,low,65.4,Structural Analysis,12-05-2026
+STU_00768,ENTC,3,5,7.52,78.9,73.3,72.4,59.1,75.4,2,reading,medium,"LabVIEW, VHDL, C",intermediate,VLSI,Hardware Engineer,3,6,67.9,0.57,low,73.4,VLSI Design,27-02-2026
+STU_00650,CIVIL,2,3,6.89,74.3,73.3,61.4,72.6,90,19.9,video,medium,"ArcGIS, Civil 3D",intermediate,Structural,Site Engineer,6,3,69,0.65,low,68.3,Structural Analysis,29-03-2026
+STU_00651,ENTC,3,6,8.48,86.9,69.7,92.9,64.9,93.2,16.5,video,fast,"C, Arduino, MATLAB, LabVIEW",advanced,VLSI,Embedded Systems Engineer,6,3,70.9,0.91,low,80.5,Advanced DSP,15-04-2026
+STU_00866,AIML,4,8,5.54,53.2,47.3,56.1,53.9,73.7,22.2,video,medium,"TensorFlow, Hugging Face, R, Keras, Python",beginner,Data Science,AI Researcher,6,3,52.9,0.72,medium,57.8,Statistics,27-02-2026
+STU_00669,ENTC,2,3,6.61,66,59.8,62.4,69.7,71.8,9.4,video,slow,"LabVIEW, Raspberry Pi, VHDL",intermediate,Embedded Systems,RF Engineer,2,3,45.2,0.6,low,59.5,VLSI Design,16-02-2026
+STU_00299,ELECTRICAL,4,8,7.78,74.8,71.8,59.4,56.5,76.5,14.5,hands_on,slow,"VHDL, Verilog, Arduino, Simulink, AutoCAD",intermediate,IoT,VLSI Designer,8,5,57.4,1,low,79.5,Power Electronics,12-03-2026
+STU_00690,ENTC,1,1,9.57,70.2,84.7,77.2,61.5,69.4,8.4,reading,fast,VHDL,advanced,Embedded Systems,VLSI Engineer,0,0,77,0.48,low,63.7,Advanced DSP,16-01-2026
+STU_00315,ELECTRICAL,2,3,7.63,76.9,71.7,82.7,73.6,69.5,10.4,reading,fast,"VHDL, Python",intermediate,Control Systems,Control Engineer,2,4,76,0.57,low,69,Power Electronics,17-03-2026
+STU_00311,ELECTRICAL,4,8,6.2,67.6,65.1,51.3,72.3,62.5,16.9,video,fast,"Simulink, C, VHDL",beginner,Control Systems,Automation Engineer,1,7,65.8,0.42,medium,62.7,Circuit Analysis,17-01-2026
+STU_00362,MECHANICAL,1,1,7.08,64.1,69.5,72.4,76.8,66.2,12.6,video,medium,"Creo, GD&T, MATLAB",intermediate,Manufacturing,R&D Engineer,2,0,80.6,0.83,low,58.7,FEA Analysis,22-05-2026
+STU_00480,MECHANICAL,1,2,6.48,60.1,63.7,62,52.8,83.8,4.3,reading,medium,"SolidWorks, ANSYS",beginner,Robotics,Design Engineer,2,1,41.4,0.81,medium,57.3,Engineering Drawing,10-06-2026
+STU_00111,CSE,2,4,7.63,96.7,78.6,89.7,55.5,85.4,8.7,reading,fast,JavaScript,intermediate,Data Science,Frontend Developer,0,2,82.1,0.99,low,72.4,System Design,27-05-2026
+STU_00990,AIML,4,8,9.15,80.9,81.6,84.8,58.7,72.7,12.6,video,medium,"TensorFlow, NumPy, SQL, PyTorch, R, Keras",advanced,Computer Vision,NLP Engineer,10,3,98.6,0.84,low,84.3,MLOps & Deployment,08-01-2026
+STU_00487,MECHANICAL,2,3,6.04,52.4,44.4,59.3,47.8,80.3,13.8,reading,slow,"FEA, CATIA, ANSYS",beginner,Thermal,R&D Engineer,4,2,53.5,0.62,low,54.6,Engineering Drawing,19-05-2026
+STU_00364,MECHANICAL,4,8,7.7,72.1,81.4,78.9,71.2,73.9,15.9,video,fast,"CATIA, SolidWorks, ANSYS",intermediate,Design,Design Engineer,12,8,76.2,0.77,low,89.3,FEA Analysis,29-04-2026
+STU_00255,ELECTRICAL,1,1,5.56,52.6,51.3,73.3,73.2,61.5,11.2,reading,slow,"Python, Raspberry Pi, C",beginner,Embedded Systems,Automation Engineer,1,1,69.3,1,high,53.1,Circuit Analysis,22-01-2026
+STU_00260,ELECTRICAL,1,1,8.72,83.2,84.1,91.5,41,70.7,15.1,video,fast,"C, PLC",advanced,Control Systems,Power Systems Engineer,2,0,98.3,0.63,low,68,Advanced Control Systems,27-05-2026
+STU_00803,AIML,2,3,4,20,20,20,66.4,64.3,14.3,video,medium,MLflow,beginner,Data Science,Computer Vision Engineer,4,1,20,0.71,high,35.3,Statistics,18-02-2026
+STU_00678,ENTC,3,5,6.96,46.8,52.8,58.8,77.9,88.5,15.6,video,slow,"FPGA, C, Python",intermediate,Embedded Systems,VLSI Engineer,3,5,61,0.68,low,63.3,VLSI Design,24-03-2026
+STU_00495,MECHANICAL,4,7,7.82,74.5,66.5,88,80.5,69.1,7.3,video,medium,CATIA,intermediate,Manufacturing,Robotics Engineer,12,0,72.5,0.77,low,73.2,FEA Analysis,07-02-2026
+STU_00671,ENTC,3,6,8.74,65.1,68.9,83.1,54,73,14.2,video,fast,"VHDL, Raspberry Pi",advanced,Communication,Embedded Systems Engineer,0,5,87,0.66,low,71.4,Advanced DSP,15-01-2026
+STU_00378,MECHANICAL,1,2,8.35,73.8,72.4,69.6,73.7,56,7.9,video,medium,GD&T,advanced,Automotive,Robotics Engineer,0,2,51.2,0.69,medium,64,Robotics & Automation,19-06-2026
+STU_00527,CIVIL,1,1,8.65,86,88,94.1,58.2,91.1,11.3,reading,medium,STAAD Pro,advanced,Structural,Environmental Engineer,1,0,76,0.81,low,70.7,Project Management,21-02-2026
+STU_00846,AIML,1,2,4.5,31.6,32.4,33,76.8,90.1,14.1,hands_on,medium,"PyTorch, MLflow, Docker",beginner,Computer Vision,Computer Vision Engineer,2,1,23.7,0.94,medium,42.7,Statistics,03-02-2026
+STU_00138,CSE,2,4,7.25,51.4,46.3,74.7,65.5,70,19.2,video,fast,"Docker, TensorFlow",intermediate,Cybersecurity,DevOps Engineer,4,0,51.4,0.97,low,58.8,System Design,21-01-2026
+STU_00356,MECHANICAL,4,7,5.73,59.8,82.1,46.1,67.6,85.7,14.6,reading,medium,"Python, GD&T, Fusion360, CATIA, AutoCAD",beginner,Robotics,CAD Designer,3,5,61.5,0.51,medium,61.4,Engineering Drawing,12-05-2026
+STU_00366,MECHANICAL,2,4,7.78,74.7,62.9,74.2,72.4,78.1,3.6,video,medium,"Python, Fusion360",intermediate,Automotive,R&D Engineer,4,2,72.2,1,low,70.2,FEA Analysis,30-05-2026
+STU_00943,AIML,4,7,7.52,71.7,70.5,77.5,68.3,66.3,10.9,video,fast,PyTorch,intermediate,ML,Computer Vision Engineer,11,5,53.4,1,low,82.4,Deep Learning,19-06-2026
+STU_00750,ENTC,4,7,6.37,56.2,61.1,55.6,62,71.8,24.6,video,medium,"VHDL, Verilog, Raspberry Pi, LabVIEW",beginner,IoT,Telecom Engineer,10,4,29.9,0.67,low,67.5,Digital Electronics,21-04-2026
+STU_00949,AIML,4,8,7.75,62.5,76.5,65.3,83.5,76.1,20,hands_on,medium,"Scikit-learn, Python, TensorFlow, MLflow, PyTorch, R",intermediate,ML,AI Researcher,0,5,63.3,0.74,low,68,Deep Learning,31-03-2026
+STU_00830,AIML,2,4,7.53,70.1,85.6,71.9,80.3,100,15.9,hands_on,fast,"SQL, R, Docker, OpenCV",intermediate,Data Science,AI Researcher,1,1,74,0.85,low,65.4,Deep Learning,09-04-2026
+STU_00657,ENTC,4,8,6.95,58.9,75.2,62.3,76.5,95.7,13,reading,fast,"FPGA, Simulink, C",intermediate,Signal Processing,RF Engineer,12,1,67.7,0.89,low,71.1,VLSI Design,25-04-2026
+STU_00200,CSE,4,8,8.43,86.5,84.1,81.5,80.8,77.7,9.6,hands_on,fast,"C++, Docker, Git, Python, Linux, SQL",advanced,Cybersecurity,Data Analyst,8,2,82.4,0.59,low,76.6,Distributed Systems,10-04-2026
+STU_00214,ELECTRICAL,2,3,7.66,77,77.5,71.1,61.1,79.2,21.7,hands_on,fast,"C, Python",intermediate,IoT,Control Engineer,3,1,62.8,0.48,low,63.2,Power Electronics,21-01-2026
+STU_00409,MECHANICAL,3,6,7.74,87.9,55.4,85.7,65.3,88.3,14.4,video,medium,"FEA, Creo, MATLAB",intermediate,Automotive,R&D Engineer,9,4,87.7,0.64,low,78.3,FEA Analysis,26-04-2026
+STU_00333,ELECTRICAL,1,1,7.02,55.6,70.5,77.7,73.7,78,11.1,hands_on,medium,"Raspberry Pi, LabVIEW, PLC",intermediate,IoT,VLSI Designer,2,2,57,0.83,low,62.4,Power Electronics,08-01-2026
+STU_00209,ELECTRICAL,4,8,7.18,53.5,42,63.2,53.4,71.9,13.3,video,medium,"VHDL, MATLAB, Simulink, Python, LabVIEW",intermediate,Power Systems,Embedded Engineer,1,8,48.4,0.92,low,69.9,Power Electronics,08-02-2026
+STU_00614,CIVIL,1,1,7.29,84.5,69.9,65.9,54.2,91.1,11.1,video,slow,MATLAB,intermediate,Geotechnical,Environmental Engineer,3,0,73.9,0.84,low,64.1,Structural Analysis,27-02-2026
+STU_00079,CSE,1,2,6.87,70.7,73.8,73.6,81,88,16.3,hands_on,fast,"Java, Node.js",intermediate,Web,DevOps Engineer,2,2,72,0.45,low,60.9,System Design,11-03-2026
+STU_00030,CSE,3,5,6.54,57.2,70.4,66.4,59.7,88.8,15.5,video,fast,Java,intermediate,Cybersecurity,Cloud Architect,4,0,72.8,0.79,low,58.2,System Design,01-01-2026
+STU_00536,CIVIL,3,5,8.03,75.5,85.8,72.4,78.7,58.4,9.5,video,medium,"Revit, STAAD Pro, MS Project",advanced,Transportation,Structural Engineer,3,5,59.8,0.66,medium,73.8,Project Management,16-04-2026
+STU_00696,ENTC,1,2,5.35,33.3,38.3,40,46.9,79.1,23,video,slow,"VHDL, LabVIEW, C",beginner,VLSI,Embedded Systems Engineer,1,0,63.9,0.71,medium,40.9,Digital Electronics,29-03-2026
+STU_00558,CIVIL,3,6,6.84,62.2,61.2,60.1,44.5,70,15,video,fast,"MS Project, STAAD Pro, Python, AutoCAD",intermediate,Construction Management,Quantity Surveyor,3,4,47.7,0.7,low,63.5,Structural Analysis,15-05-2026
+STU_00837,AIML,3,5,8.06,64.2,70.5,83,72.2,84.8,15.9,video,medium,Pandas,advanced,AI,Data Scientist,0,5,88.8,0.74,low,70.8,MLOps & Deployment,09-01-2026
+STU_00597,CIVIL,4,8,6.41,53.1,39.1,64.4,69.5,88.2,20.1,hands_on,slow,"SAP2000, ArcGIS, Revit, MS Project, Civil 3D",beginner,Geotechnical,Project Manager,10,8,55.6,0.61,low,74.1,AutoCAD Basics,07-06-2026
+STU_00166,CSE,3,6,7.97,75.2,70.2,78.1,64.5,80,20.6,video,medium,"CSS, Linux, Python, Java",intermediate,Cybersecurity,Backend Developer,4,5,64.4,0.87,low,76.7,System Design,04-04-2026
+STU_00919,AIML,3,6,6.74,61.8,66.9,64.4,67.2,57.5,16,reading,medium,"SQL, Keras",intermediate,ML,AI Researcher,4,0,63.5,0.94,medium,58.9,Deep Learning,18-03-2026
+STU_00496,MECHANICAL,2,3,7.74,74.9,78.3,72.9,51.3,75.7,19.3,reading,fast,"CATIA, FEA, Python, ANSYS",intermediate,Design,CAD Designer,2,3,74.9,0.78,low,69.2,FEA Analysis,30-03-2026
+STU_00825,AIML,2,3,7.32,66.8,81.6,65.3,51.8,78.2,12,video,medium,"Scikit-learn, Hugging Face, SQL",intermediate,Data Science,AI Product Manager,6,0,100,0.8,low,64.6,Deep Learning,06-05-2026
+STU_00066,CSE,4,7,10,90.6,81.7,100,68.7,78.2,13.9,video,fast,CSS,advanced,Cybersecurity,ML Engineer,1,6,92.7,0.68,low,85.5,Distributed Systems,06-05-2026
+STU_00142,CSE,3,6,9.16,88.6,100,82.4,79.1,78.7,15.3,hands_on,fast,"Linux, Python, SQL, Git, Docker",advanced,Cybersecurity,Frontend Developer,4,5,100,0.78,low,84.7,Distributed Systems,05-01-2026
+STU_00926,AIML,1,2,6.29,49.4,39.8,56.4,62.3,68,8.5,video,slow,"R, SQL, Python",beginner,AI,AI Researcher,3,1,76.2,0.66,low,50.9,Statistics,17-02-2026
+STU_00828,AIML,3,5,5.1,38.6,39,37,72.5,100,17.9,hands_on,slow,"Hugging Face, NumPy, Pandas, TensorFlow",beginner,AI,Data Scientist,2,2,29.6,0.87,medium,48.4,Statistics,07-02-2026
+STU_00656,ENTC,3,6,7.32,67.9,57.3,64.8,51.2,76.7,19.6,video,slow,"C, MATLAB, VHDL, Simulink, LabVIEW",intermediate,IoT,Signal Processing Engineer,4,1,70.2,0.91,low,63.3,VLSI Design,19-03-2026
+STU_00332,ELECTRICAL,2,4,5.36,64,37.1,46.7,73,77.4,9.1,video,medium,"Python, LabVIEW, Raspberry Pi",beginner,Power Systems,Embedded Engineer,1,0,60.5,1,medium,48.9,Circuit Analysis,10-02-2026
+STU_00665,ENTC,1,1,5.89,41.7,41.8,43.7,89.6,84.6,9.3,video,slow,"C, LabVIEW",beginner,Embedded Systems,Hardware Engineer,1,0,53.5,0.73,medium,45,Digital Electronics,10-05-2026
+STU_00250,ELECTRICAL,1,2,6.77,60.8,79.2,58,77.8,74.7,12.6,video,slow,"PLC, Python, LabVIEW",intermediate,Power Systems,Embedded Engineer,0,0,73.9,0.75,low,54.4,Power Electronics,01-02-2026
+STU_00908,AIML,1,1,8.23,66.1,93.7,95.2,86.5,74,8.2,hands_on,fast,Python,advanced,Computer Vision,AI Product Manager,2,0,74.3,0.45,low,63.7,MLOps & Deployment,15-05-2026
+STU_00709,ENTC,3,5,7.89,63.9,63.6,70,42.7,79.7,4.6,video,medium,"Cadence, C, Python",intermediate,Embedded Systems,RF Engineer,2,3,66.4,0.83,low,66.9,VLSI Design,01-03-2026
+STU_00306,ELECTRICAL,2,4,4.73,42.1,36.6,58.6,57.7,71.3,15,video,slow,"AutoCAD, VHDL, Verilog",beginner,VLSI,IoT Developer,3,0,33.7,0.64,medium,43,Circuit Analysis,24-06-2026
+STU_00735,ENTC,2,4,6.22,62.8,46.9,54.8,55.8,68.1,7.6,video,slow,Python,beginner,VLSI,Hardware Engineer,3,1,45.8,0.91,low,55.8,Digital Electronics,08-06-2026
+STU_00976,AIML,4,7,6.32,49.1,61.1,56.5,80.6,87.3,11.5,reading,slow,"Pandas, R, PyTorch, Hugging Face",beginner,Data Science,Computer Vision Engineer,8,1,54.3,0.62,low,58.6,Statistics,08-02-2026
+STU_00050,CSE,3,5,7.43,65.5,56.3,77.5,74.5,65.6,13,hands_on,fast,"Linux, TensorFlow, Docker, Kubernetes",intermediate,Data Science,Backend Developer,7,1,57.7,0.49,low,62.7,System Design,11-03-2026
+STU_00897,AIML,2,4,7.65,74,69.6,78.6,49.5,73.6,15.5,reading,medium,"Scikit-learn, R, TensorFlow, NumPy",intermediate,ML,Computer Vision Engineer,6,4,79.4,0.92,low,75.8,Deep Learning,12-05-2026
+STU_00003,CSE,3,6,9.13,87.5,72.7,85.2,69.3,64.2,15.9,hands_on,fast,"JavaScript, CSS, C++, HTML",advanced,Cloud,ML Engineer,1,3,75.8,0.66,medium,73.1,Distributed Systems,25-01-2026
+STU_00545,CIVIL,4,7,5.91,49.2,50.6,63.3,65.3,61.8,22.8,reading,slow,"Python, MATLAB, Revit",beginner,Structural,Transport Planner,5,0,57.6,0.49,high,49.5,AutoCAD Basics,12-05-2026
+STU_00351,MECHANICAL,3,5,8.58,83.1,83.2,81.2,51.5,81.9,13.7,video,medium,"ANSYS, GD&T",advanced,Thermal,Automotive Engineer,0,3,87.5,0.62,low,70.9,Robotics & Automation,13-03-2026
+STU_00905,AIML,2,4,7.41,71.5,50,68.1,50.2,93.3,13.7,video,medium,"MLflow, Python, TensorFlow",intermediate,ML,Computer Vision Engineer,5,4,61.3,0.83,low,70.7,Deep Learning,03-05-2026
+STU_00537,CIVIL,2,3,6.96,64.8,55,65,50,94.4,12.5,hands_on,medium,"AutoCAD, Civil 3D, SAP2000, STAAD Pro",intermediate,Construction Management,Environmental Engineer,1,3,56.7,0.94,low,63.7,Structural Analysis,06-04-2026
+STU_00345,ELECTRICAL,3,5,7.03,68.3,83.1,74.1,54.3,76.7,10,reading,medium,"AutoCAD, Raspberry Pi",intermediate,IoT,Automation Engineer,4,5,71.3,0.64,low,71.3,Power Electronics,30-03-2026
+STU_00995,AIML,4,8,6.69,72.7,74.8,57.1,46.6,49.9,10.9,video,medium,"NumPy, SQL, Scikit-learn",intermediate,Computer Vision,AI Product Manager,3,0,66.2,0.9,medium,58.7,Deep Learning,10-01-2026
+STU_00482,MECHANICAL,4,7,7.56,81.6,68.3,80.5,65,93.8,9.6,video,fast,Python,intermediate,Thermal,Manufacturing Engineer,1,7,83.1,0.66,low,76.1,FEA Analysis,10-05-2026
+STU_00576,CIVIL,2,4,6.56,75.4,50.8,65,55.5,84.8,12.3,video,slow,MATLAB,intermediate,Transportation,Quantity Surveyor,1,2,58.5,0.83,low,60.1,Structural Analysis,13-02-2026
+STU_00034,CSE,1,2,6.71,65.4,58,73.6,66.2,68.1,12.4,reading,medium,"Docker, Node.js",intermediate,Web,Frontend Developer,1,2,69.8,0.62,low,57.7,System Design,28-01-2026
+STU_00032,CSE,1,1,7,68.3,69.9,72.9,68.3,86.2,12.4,reading,medium,Python,intermediate,Cloud,Frontend Developer,0,1,73.6,0.68,low,58.6,System Design,23-02-2026
+STU_00232,ELECTRICAL,4,7,7.06,62,65.2,66.9,73.1,88.1,10.9,video,medium,"Arduino, C, Raspberry Pi",intermediate,IoT,Power Systems Engineer,5,5,59.1,0.53,low,68.4,Power Electronics,20-02-2026
+STU_00964,AIML,4,8,9.98,92.7,88.1,96.6,51.1,77.1,21.5,reading,fast,"OpenCV, NumPy, Hugging Face",advanced,NLP,ML Engineer,10,6,86.4,0.66,low,94.8,MLOps & Deployment,14-03-2026
+STU_00193,CSE,4,7,4.26,26.7,37.7,51.8,57,47.6,12.6,hands_on,slow,"SQL, Java, Node.js, TensorFlow",beginner,Data Science,Backend Developer,10,5,49.7,0.99,high,58,Data Structures,31-01-2026
+STU_00334,ELECTRICAL,2,3,7.91,91.4,84.4,90.5,51.9,61.6,13.3,hands_on,fast,"LabVIEW, MATLAB, Arduino, VHDL",intermediate,Control Systems,Embedded Engineer,5,4,93.8,0.97,medium,80.7,Power Electronics,28-05-2026
+STU_00004,CSE,3,5,6.65,55.9,45.4,63.7,53.3,80.5,4.2,reading,fast,"Linux, Java, SQL, Docker",intermediate,Data Science,Frontend Developer,9,6,41.7,0.73,medium,71.6,System Design,03-04-2026
+STU_00205,ELECTRICAL,2,4,5.84,50.4,56.1,50.8,81.5,78,14,video,slow,"VHDL, PLC, AutoCAD, Verilog",beginner,Power Systems,VLSI Designer,4,1,49.2,0.72,medium,52.9,Circuit Analysis,08-05-2026
+STU_00515,CIVIL,1,2,6.3,64.7,52.3,64.7,69.5,76.5,12.9,video,slow,"Python, SAP2000",beginner,Structural,Quantity Surveyor,1,1,68,0.75,low,54.6,AutoCAD Basics,17-03-2026
+STU_00800,ENTC,2,3,8.81,96.3,92.2,80.2,94.5,81.9,9.8,hands_on,medium,"Simulink, LabVIEW, MATLAB, Verilog",advanced,Signal Processing,RF Engineer,1,1,100,1,low,75.2,Advanced DSP,30-03-2026
+STU_00307,ELECTRICAL,1,2,7.38,69,64.5,61.2,71.9,99.1,14.1,video,slow,LabVIEW,intermediate,IoT,IoT Developer,2,1,67.2,0.8,low,62,Power Electronics,11-02-2026
+STU_00110,CSE,3,6,6.88,69.7,64.4,71.1,67,78.9,4,video,fast,"Kubernetes, TensorFlow, Python, CSS",intermediate,Data Science,Frontend Developer,5,0,77.6,0.75,low,61.1,System Design,28-05-2026
+STU_00431,MECHANICAL,1,2,5.95,50.9,65.7,51.5,48.8,70.4,17.7,hands_on,medium,CATIA,beginner,Thermal,Automotive Engineer,1,0,54.1,0.63,medium,48,Engineering Drawing,09-01-2026
+STU_00078,CSE,1,2,7.89,80.7,85.3,82,49.2,69.3,12.8,hands_on,medium,TensorFlow,intermediate,Web,Frontend Developer,0,2,81.9,0.79,low,67.9,System Design,15-04-2026
+STU_00085,CSE,3,5,7.13,55.3,68.1,67.4,73.9,81.5,26.3,reading,fast,"SQL, JavaScript, Node.js, Git, Linux",intermediate,AI,Data Analyst,1,1,57.2,0.62,low,56.5,System Design,11-06-2026
+STU_00287,ELECTRICAL,2,3,6.35,48.2,63.8,61.9,64.3,67.9,9.6,hands_on,medium,Raspberry Pi,beginner,Control Systems,VLSI Designer,0,2,63.3,0.88,low,55,Circuit Analysis,23-02-2026
+STU_00083,CSE,3,5,6.65,75.6,53.6,56.1,85.4,97,11.4,reading,fast,"Node.js, Docker, Kubernetes, C++",intermediate,Cybersecurity,ML Engineer,2,4,57.6,0.66,low,63.7,System Design,01-06-2026
+STU_00992,AIML,4,7,7.62,62.5,76.2,74.9,71.5,93.8,11.3,video,medium,"MLflow, Scikit-learn, NumPy, Python",intermediate,Deep Learning,NLP Engineer,6,3,69.3,0.71,low,71.1,Deep Learning,27-05-2026
+STU_00790,ENTC,3,6,7.57,57.9,57.4,56,61.4,94,13.4,reading,medium,"Verilog, MATLAB",intermediate,IoT,RF Engineer,1,5,43.7,0.63,low,64.7,VLSI Design,15-03-2026
+STU_00895,AIML,1,2,9.68,85.1,89.7,81.3,66.2,75.6,14.9,reading,medium,"NumPy, MLflow",advanced,NLP,Data Scientist,0,1,88.7,0.78,low,72.5,MLOps & Deployment,17-03-2026
+STU_00399,MECHANICAL,1,2,9.54,100,74.2,89.1,43,84.6,11.3,hands_on,fast,"Fusion360, MATLAB",advanced,Automotive,Manufacturing Engineer,2,1,100,0.58,low,74,Robotics & Automation,26-02-2026
+STU_00324,ELECTRICAL,2,4,5.77,50.2,77.8,51.8,70.3,90.1,7.7,video,slow,Python,beginner,Control Systems,IoT Developer,4,0,61.8,0.84,medium,54.7,Circuit Analysis,02-06-2026
+STU_00520,CIVIL,4,7,6.03,59.9,49.6,44.5,62.9,90.4,12.3,video,slow,"Python, AutoCAD, ArcGIS, Revit",beginner,Geotechnical,Environmental Engineer,11,1,42.9,0.84,low,62.4,AutoCAD Basics,19-05-2026
+STU_00917,AIML,2,4,6.16,62.2,67.6,65.5,67.2,63,9,reading,medium,"SQL, OpenCV",beginner,AI,AI Researcher,1,0,67.8,0.75,medium,52.8,Statistics,02-05-2026
+STU_00923,AIML,4,8,7.37,76.8,54,60.8,70.2,72.1,10.9,video,medium,"TensorFlow, NumPy, OpenCV, Docker, Pandas, R",intermediate,Data Science,AI Researcher,0,1,46.2,0.7,low,57.7,Deep Learning,30-05-2026
+STU_00006,CSE,3,5,7.37,64.4,76,79.1,79.2,67.9,12.5,video,medium,React,intermediate,Web,Data Analyst,3,1,76.5,0.85,low,64.2,System Design,29-04-2026
+STU_00732,ENTC,2,3,6.1,60,38.8,52.4,86.5,66.9,20.2,video,medium,"FPGA, Raspberry Pi, C",beginner,Signal Processing,RF Engineer,1,3,54,0.43,low,51.1,Digital Electronics,19-03-2026
+STU_00466,MECHANICAL,4,7,6.82,61.6,67.5,68.2,93.9,74.2,9.3,video,medium,"CATIA, Fusion360, SolidWorks, ANSYS, Creo",intermediate,Manufacturing,CAD Designer,11,1,68.2,0.58,low,65.8,FEA Analysis,24-01-2026
+STU_00098,CSE,1,2,6.99,73.6,60.4,65.8,45.3,72.6,2,hands_on,medium,"JavaScript, Node.js",intermediate,Data Science,DevOps Engineer,1,1,50.8,0.81,low,59.4,System Design,17-06-2026
+STU_00267,ELECTRICAL,2,3,4.97,52.1,37.9,52.6,51.6,88.2,7.8,video,medium,"Verilog, LabVIEW, Arduino, Simulink",beginner,IoT,Power Systems Engineer,5,3,53.1,0.79,medium,55.1,Circuit Analysis,20-01-2026
+STU_00358,MECHANICAL,1,2,6.95,63.1,62.5,53.6,71.4,68,10.8,reading,slow,"Creo, SolidWorks, ANSYS",intermediate,Thermal,Automotive Engineer,2,0,51.6,0.54,low,52.7,FEA Analysis,23-01-2026
+STU_00869,AIML,1,2,5.34,34.6,56.5,56.2,71.9,64.5,20.9,hands_on,medium,"MLflow, OpenCV, NumPy",beginner,Deep Learning,Data Scientist,3,0,69.5,0.72,high,45.9,Statistics,23-05-2026
+STU_00799,ENTC,3,6,5.46,50.5,70,54.7,57.9,80.6,12.2,video,medium,"FPGA, Python, Verilog, LabVIEW",beginner,Embedded Systems,Signal Processing Engineer,7,6,61.6,0.79,medium,67.4,Digital Electronics,24-06-2026
+STU_00381,MECHANICAL,4,8,4.44,34.4,45.8,39.9,74.2,78.4,4.2,reading,slow,"FEA, AutoCAD, SolidWorks, GD&T, CATIA",beginner,Manufacturing,Robotics Engineer,8,0,46.6,0.82,high,47.2,Engineering Drawing,23-06-2026
+STU_00632,CIVIL,3,6,7.09,52.3,68.3,71.9,76.6,100,11.4,hands_on,slow,"Revit, MATLAB, Civil 3D",intermediate,Environmental,Transport Planner,0,4,73.7,0.68,low,62.9,Structural Analysis,20-01-2026
+STU_00382,MECHANICAL,4,7,5.64,43.2,51.1,43.2,46.5,73.4,13.4,video,slow,"Creo, CATIA, Fusion360, FEA, GD&T",beginner,Robotics,Robotics Engineer,12,1,41.9,0.52,medium,55.7,Engineering Drawing,19-04-2026
+STU_00491,MECHANICAL,1,1,6.11,50.9,55.4,65.6,79.1,72,8.2,video,medium,MATLAB,beginner,Robotics,Robotics Engineer,1,2,60,0.58,low,52.5,Engineering Drawing,27-01-2026
+STU_00119,CSE,3,5,7.69,75,52,62.8,79.3,66.2,12.9,reading,slow,"CSS, Java, SQL, Python",intermediate,Cloud,Backend Developer,9,3,68.8,0.55,low,69.6,System Design,03-04-2026
+STU_00901,AIML,2,4,8.47,80.5,57.1,77.4,54.1,75.6,18.9,video,medium,"Python, R, Pandas",advanced,Deep Learning,ML Engineer,0,3,74.7,0.87,low,69.4,MLOps & Deployment,19-04-2026
+STU_00251,ELECTRICAL,4,7,8.15,70.9,67.4,68,58.1,100,20.2,hands_on,medium,"AutoCAD, VHDL",advanced,Embedded Systems,Power Systems Engineer,8,4,55.3,0.5,low,74.6,Advanced Control Systems,07-01-2026
+STU_00524,CIVIL,2,3,9.86,83.7,89.5,96.3,92.8,61.2,20,video,medium,"ArcGIS, MATLAB, Python",advanced,Structural,Structural Engineer,2,0,91.6,0.83,medium,74.1,Project Management,28-03-2026
+STU_00010,CSE,1,2,7.44,60.8,63.2,65.7,50.4,81.6,15.3,reading,slow,"React, Java",intermediate,Cybersecurity,DevOps Engineer,3,2,63.3,0.66,low,62,System Design,06-03-2026
+STU_00197,CSE,4,7,7,68.3,70.6,70.1,69.1,75.6,13.2,video,medium,C++,intermediate,Data Science,Frontend Developer,3,5,67.7,0.87,low,70.8,System Design,28-05-2026
+STU_00604,CIVIL,4,8,4.42,44.5,31.6,32.5,68.8,88.4,5.5,video,slow,"ArcGIS, Civil 3D, ETABS",beginner,Construction Management,Structural Engineer,7,8,44.4,0.82,high,62,AutoCAD Basics,06-04-2026
+STU_00082,CSE,4,7,6.59,73.8,64.2,71.4,50.2,81.2,18.4,video,slow,"Git, JavaScript, HTML, TensorFlow",intermediate,Data Science,DevOps Engineer,3,6,70.6,0.86,low,72.1,System Design,12-01-2026
+STU_00784,ENTC,3,5,6.93,67.2,59.4,65.6,58.1,86.4,13.6,video,fast,"Verilog, Python",intermediate,Signal Processing,Signal Processing Engineer,1,5,61.3,0.65,low,65.2,VLSI Design,21-05-2026
+STU_00588,CIVIL,4,7,6.11,58.3,46.4,66.4,56.2,58.6,15.9,hands_on,slow,"MATLAB, Python, ArcGIS, Revit",beginner,Construction Management,Site Engineer,8,0,48.9,0.75,medium,56.8,AutoCAD Basics,11-04-2026
+STU_00798,ENTC,1,1,9.59,83.7,83.9,91.5,71.9,66.1,17.6,hands_on,medium,Arduino,advanced,Communication,RF Engineer,1,1,87.2,0.44,low,69.6,Advanced DSP,18-04-2026
+STU_00240,ELECTRICAL,3,5,4,25.3,30.8,38.7,50.6,66.9,9,video,slow,"AutoCAD, MATLAB",beginner,IoT,Control Engineer,8,2,33.7,0.71,medium,45.2,Circuit Analysis,02-06-2026
+STU_00291,ELECTRICAL,3,5,6.8,59.8,67.6,55.7,77,73,8.3,reading,medium,"C, Python",intermediate,Power Systems,Embedded Engineer,1,2,56.5,0.89,low,59.2,Power Electronics,22-02-2026
+STU_00212,ELECTRICAL,1,2,6.13,57.2,46.8,64,61.8,75.3,9,reading,medium,"Raspberry Pi, Verilog",beginner,IoT,Embedded Engineer,0,0,30.4,0.67,low,48.5,Circuit Analysis,24-02-2026
+STU_00718,ENTC,1,1,6.2,56.4,63.8,69.4,72.3,92.2,9.2,video,slow,C,beginner,Embedded Systems,Telecom Engineer,1,0,59.1,0.59,low,51.9,Digital Electronics,03-02-2026
+STU_00360,MECHANICAL,4,7,8.78,99.5,66.2,91.8,81.8,66.3,19,video,fast,GD&T,advanced,Thermal,CAD Designer,11,1,89.2,0.67,low,80.1,Robotics & Automation,30-05-2026
+STU_00450,MECHANICAL,3,5,7.31,66.2,66.3,78.9,88.1,68.3,19.4,reading,fast,Creo,intermediate,Design,CAD Designer,8,0,48.8,0.52,low,63,FEA Analysis,07-03-2026
+STU_00228,ELECTRICAL,2,3,7.38,64.8,70.6,64.6,55,86.2,8.3,video,medium,"Verilog, MATLAB",intermediate,VLSI,Embedded Engineer,2,3,73.3,0.77,low,65.4,Power Electronics,22-01-2026
+STU_00951,AIML,4,7,7,62.4,50.7,75.9,79.9,76.5,17.6,hands_on,fast,"MLflow, Pandas, NumPy, Keras",intermediate,Deep Learning,AI Product Manager,3,8,59,0.82,low,74,Deep Learning,10-03-2026
+STU_00947,AIML,1,1,7.56,69.9,73.3,76.5,53,95.2,4.7,video,slow,"PyTorch, SQL, MLflow",intermediate,Computer Vision,Data Scientist,0,1,66.4,0.69,low,61.8,Deep Learning,31-01-2026
+STU_00797,ENTC,3,5,6.55,49.3,62.9,53.6,62.5,90.4,12.1,video,medium,"Verilog, Cadence, Raspberry Pi",intermediate,VLSI,Embedded Systems Engineer,5,5,51.2,0.87,low,66.9,VLSI Design,22-04-2026
+STU_00502,CIVIL,3,5,9.62,89,86.6,91.5,61.9,52.7,24.2,hands_on,fast,AutoCAD,advanced,Construction Management,Environmental Engineer,5,0,90.6,0.76,medium,75.3,Project Management,29-05-2026
+STU_00465,MECHANICAL,2,3,8.26,75.4,91.1,83.7,87.4,61.3,13.8,hands_on,fast,ANSYS,advanced,Design,CAD Designer,4,1,67.2,0.67,medium,69.3,Robotics & Automation,11-04-2026
+STU_00363,MECHANICAL,2,4,5.05,28.6,44.9,59.7,56.6,68,17.8,video,slow,"GD&T, FEA, SolidWorks, ANSYS",beginner,Manufacturing,CAD Designer,5,2,29,0.61,medium,48.4,Engineering Drawing,24-02-2026
+STU_00469,MECHANICAL,2,4,6.48,73.3,54.5,56.3,76,68.4,9.2,hands_on,fast,FEA,beginner,Robotics,Design Engineer,3,3,46.9,0.63,low,60.2,Engineering Drawing,08-05-2026
+STU_00936,AIML,1,2,7.63,61.8,71.6,56.7,73.8,85.9,17.7,video,slow,"PyTorch, Hugging Face",intermediate,Computer Vision,Computer Vision Engineer,1,0,59.4,0.75,low,57.8,Deep Learning,06-03-2026
+STU_00429,MECHANICAL,3,5,9.69,100,100,92.9,70.4,72.5,14.9,video,medium,"Creo, ANSYS, AutoCAD, MATLAB, GD&T",advanced,Design,Manufacturing Engineer,5,5,100,0.79,low,89.9,Robotics & Automation,17-01-2026
+STU_00008,CSE,1,2,8,70.1,86.1,54.1,77.9,79,12.5,hands_on,slow,"JavaScript, HTML, Node.js",advanced,Cybersecurity,DevOps Engineer,3,0,71,0.4,low,59.5,Distributed Systems,09-03-2026
+STU_00156,CSE,4,7,6.79,56.5,55.2,63.9,72.4,89,10,reading,slow,"Java, C++, JavaScript, Node.js, Kubernetes",intermediate,Cybersecurity,DevOps Engineer,10,8,73.5,0.66,low,77.8,System Design,30-03-2026
+STU_00542,CIVIL,1,1,6.05,51,65.9,54.1,75.7,73.4,4.1,reading,medium,"STAAD Pro, ArcGIS, MATLAB",beginner,Transportation,Structural Engineer,0,2,51.3,0.52,low,50.7,AutoCAD Basics,15-04-2026
+STU_00441,MECHANICAL,3,5,8.05,65.3,75.8,73.4,78.2,76.6,12.1,video,fast,"SolidWorks, MATLAB, AutoCAD, Python, GD&T",advanced,Automotive,Design Engineer,0,6,76.9,0.83,low,73,Robotics & Automation,27-03-2026
+STU_00483,MECHANICAL,1,1,6.71,55.9,62.5,64.2,70.9,79,18,hands_on,medium,"Fusion360, GD&T",intermediate,Robotics,R&D Engineer,1,0,70.1,0.54,low,51.5,FEA Analysis,13-05-2026
+STU_00423,MECHANICAL,2,4,4,29.1,40.9,21.5,74.2,100,16.1,reading,slow,MATLAB,beginner,Automotive,CAD Designer,2,1,33.3,0.7,medium,38.6,Engineering Drawing,03-04-2026
+STU_00779,ENTC,3,6,6.73,60.1,85.3,62.6,68.7,79.3,10.8,video,medium,"C, Simulink, MATLAB",intermediate,Embedded Systems,Hardware Engineer,0,1,68.8,0.87,low,58.7,VLSI Design,18-03-2026
+STU_00950,AIML,2,3,7.3,64.7,72.1,63.7,53.5,92.9,17.6,video,medium,Hugging Face,intermediate,AI,ML Engineer,2,4,67.5,0.95,low,69.3,Deep Learning,22-02-2026
+STU_00335,ELECTRICAL,2,3,7.99,67.4,87.9,70.8,87.5,74.6,22,reading,medium,Python,intermediate,Power Systems,VLSI Designer,2,3,82.2,0.68,low,68.5,Power Electronics,08-02-2026
+STU_00577,CIVIL,1,2,7.2,57.6,51.4,68.2,64.2,85.5,13.6,hands_on,fast,"ArcGIS, MS Project, SAP2000",intermediate,Geotechnical,Quantity Surveyor,0,0,61.1,0.46,low,51.1,Structural Analysis,01-04-2026
+STU_00935,AIML,4,8,5.62,62.2,55.4,53.2,66.1,82,17.7,video,medium,MLflow,beginner,AI,NLP Engineer,12,5,63,0.65,medium,69.6,Statistics,05-06-2026
+STU_00568,CIVIL,3,6,10,97.3,100,95.2,68.2,80.2,20.7,reading,medium,"STAAD Pro, SAP2000",advanced,Construction Management,Project Manager,5,6,100,0.63,low,91.4,Project Management,25-06-2026
+STU_00595,CIVIL,4,8,5.25,45.2,29.7,50.6,78,70.8,19.8,reading,medium,"Python, STAAD Pro, MS Project, SAP2000, AutoCAD, ETABS",beginner,Construction Management,Environmental Engineer,6,3,25.2,0.48,high,50.9,AutoCAD Basics,30-03-2026
+STU_00531,CIVIL,4,8,6.59,68.7,67.4,62.1,81,76.5,9.7,video,slow,"ArcGIS, Civil 3D, Revit, STAAD Pro, ETABS",intermediate,Structural,Transport Planner,2,7,58.5,0.55,low,68.4,Structural Analysis,06-06-2026
+STU_00582,CIVIL,4,7,9.09,83.3,73.1,66.5,76.2,68.2,14.9,reading,fast,"SAP2000, STAAD Pro, MS Project, MATLAB, Python, Civil 3D",advanced,Construction Management,Environmental Engineer,1,3,61.8,0.66,low,70.7,Project Management,19-04-2026
+STU_00708,ENTC,4,8,8.53,72.1,94.9,90.2,83.1,87.6,24.3,hands_on,fast,"Verilog, MATLAB, FPGA, Python, Arduino",advanced,IoT,VLSI Engineer,3,0,91.3,0.68,low,69.1,Advanced DSP,30-04-2026
+STU_00449,MECHANICAL,1,1,5.29,40.3,52.6,48.8,48.9,83,11.1,reading,slow,"Fusion360, AutoCAD",beginner,Robotics,Manufacturing Engineer,1,0,56,0.7,medium,44.2,Engineering Drawing,20-05-2026
+STU_00454,MECHANICAL,2,4,7.54,71.5,58.7,74.7,60.3,80.6,12.5,video,medium,"CATIA, GD&T, MATLAB",intermediate,Thermal,CAD Designer,2,3,66.1,0.81,low,66.8,FEA Analysis,08-01-2026
+STU_00229,ELECTRICAL,1,2,4.21,48.7,29.3,37.9,73.5,87.4,12.7,video,slow,Simulink,beginner,VLSI,Control Engineer,3,0,32.7,0.91,medium,43.1,Circuit Analysis,23-04-2026
+STU_00353,MECHANICAL,3,6,7.01,64.8,88.8,70.5,53.9,75.6,24.3,hands_on,slow,"Fusion360, GD&T, Python",intermediate,Thermal,CAD Designer,5,4,56.4,0.54,low,68.9,FEA Analysis,26-02-2026
+STU_00729,ENTC,3,6,6.25,69.1,53,64.1,55.3,90.9,19.2,video,medium,VHDL,beginner,Communication,Embedded Systems Engineer,1,1,70.7,0.7,low,55.4,Digital Electronics,25-01-2026
+STU_00213,ELECTRICAL,4,7,10,100,98.6,100,74.6,63.8,19.6,video,fast,"Simulink, C, MATLAB",advanced,Power Systems,Control Engineer,0,3,100,0.81,medium,82.2,Advanced Control Systems,31-05-2026
+STU_00080,CSE,4,7,7.71,73.6,58.7,65.9,80.6,77.5,17.4,hands_on,medium,"C++, SQL, HTML, React, Linux",intermediate,Web,Cloud Architect,1,4,66.3,0.7,low,66.5,System Design,17-04-2026
+STU_00149,CSE,1,1,7.97,89.7,71.8,79.4,79.2,61,5.2,reading,fast,"Docker, Python, Java",intermediate,Cybersecurity,Frontend Developer,1,0,65,0.89,medium,65.4,System Design,06-02-2026
+STU_00303,ELECTRICAL,1,1,8.66,79.7,94.5,71.9,63.3,80.3,16.2,hands_on,fast,"LabVIEW, Arduino",advanced,Power Systems,Power Systems Engineer,2,2,76.9,0.71,low,71.7,Advanced Control Systems,24-04-2026
+STU_00629,CIVIL,2,4,7.23,74.1,76.9,64.5,60.6,65.5,17.5,video,fast,"Python, SAP2000, MS Project",intermediate,Structural,Project Manager,4,1,86.3,0.65,low,62.7,Structural Analysis,06-05-2026
+STU_00778,ENTC,2,4,8.28,76,82.8,86.1,75.2,90.5,8.9,reading,medium,VHDL,advanced,VLSI,Signal Processing Engineer,1,1,79.4,0.56,low,66.3,Advanced DSP,23-01-2026
+STU_00507,CIVIL,2,4,6.86,57.7,47,67.6,65.5,78.4,22,reading,medium,"ETABS, Revit",intermediate,Geotechnical,Site Engineer,6,4,57.2,0.74,low,66,Structural Analysis,09-01-2026
+STU_00343,ELECTRICAL,2,3,6.07,59.3,60.1,45.5,80.8,81,20.9,video,medium,"C, LabVIEW, Simulink, PLC",beginner,IoT,Power Systems Engineer,5,1,59.4,0.87,low,57.4,Circuit Analysis,27-01-2026
+STU_00486,MECHANICAL,3,5,4,29.9,27.1,35.9,96.1,88.4,18.7,reading,slow,"MATLAB, SolidWorks",beginner,Thermal,Robotics Engineer,8,4,32.3,0.68,medium,50,Engineering Drawing,27-01-2026
+STU_00712,ENTC,1,1,5.58,60.8,40.8,59.7,62.8,99,12.2,video,slow,"LabVIEW, Raspberry Pi",beginner,Signal Processing,Telecom Engineer,1,1,45.4,0.8,medium,51.9,Digital Electronics,28-02-2026
+STU_00134,CSE,2,3,9.66,86.3,100,91,64,70.6,12.5,reading,fast,"Git, Docker, CSS, SQL",advanced,Data Science,Data Analyst,3,1,88.6,0.73,low,76.9,Distributed Systems,21-02-2026
+STU_00704,ENTC,3,5,4.79,48.5,34.7,57.8,82.7,59.1,9.3,hands_on,slow,Raspberry Pi,beginner,IoT,Embedded Systems Engineer,8,2,24.1,0.58,high,51.6,Digital Electronics,08-02-2026
+STU_00312,ELECTRICAL,3,5,5.17,45.2,35.5,52.3,71,75.7,10.2,reading,medium,"Raspberry Pi, VHDL, AutoCAD",beginner,Power Systems,IoT Developer,3,0,54.8,0.95,medium,47.4,Circuit Analysis,03-06-2026
+STU_00723,ENTC,3,5,7.98,80,100,83.5,54.6,77.3,13.7,reading,fast,"Cadence, LabVIEW",intermediate,IoT,RF Engineer,5,0,89.4,0.8,low,71.2,VLSI Design,27-01-2026
+STU_00630,CIVIL,4,7,7.08,65.4,65.7,55,76.1,66.9,8.3,video,slow,"STAAD Pro, Civil 3D, MS Project, ETABS",intermediate,Transportation,Environmental Engineer,10,6,58.6,0.61,low,74.6,Structural Analysis,24-01-2026
+STU_00001,CSE,1,2,7.7,77.6,87.7,72.8,65.2,97,17.8,reading,fast,TensorFlow,intermediate,AI,Full Stack Developer,0,2,74.7,0.78,low,67.4,System Design,19-04-2026
+STU_00317,ELECTRICAL,3,5,6.23,52.2,49,49.8,47,73.3,14.8,video,medium,"AutoCAD, Verilog",beginner,VLSI,IoT Developer,7,1,49.4,0.64,low,55.5,Circuit Analysis,22-03-2026
+STU_00707,ENTC,4,7,9.48,82.4,89.2,91.7,56.7,73.4,13,video,fast,"Raspberry Pi, VHDL, Arduino, Simulink, Verilog, Cadence",advanced,VLSI,Telecom Engineer,3,4,100,0.39,low,77.5,Advanced DSP,19-04-2026
+STU_00548,CIVIL,1,2,9.39,84.7,82.7,88.5,87.6,75.8,13.9,video,fast,"MATLAB, STAAD Pro, ArcGIS",advanced,Construction Management,Quantity Surveyor,2,1,80.5,0.86,low,74.4,Project Management,08-06-2026
+STU_00873,AIML,1,1,6.59,62.6,63.6,61.4,63.5,100,18.5,video,slow,"Hugging Face, Docker",intermediate,Deep Learning,Data Scientist,1,2,66.7,0.67,low,58.4,Deep Learning,26-02-2026
+STU_00533,CIVIL,2,3,6.98,77,70.5,71.7,67.9,71.8,15.1,hands_on,slow,"AutoCAD, Revit, STAAD Pro",intermediate,Transportation,Quantity Surveyor,6,3,77.8,0.44,low,66.7,Structural Analysis,08-05-2026
+STU_00478,MECHANICAL,3,6,6.73,70.4,65.4,51,77.4,77.7,20,video,medium,"FEA, AutoCAD, ANSYS, SolidWorks",intermediate,Robotics,R&D Engineer,7,3,51.3,0.22,low,61.5,FEA Analysis,10-01-2026
+STU_00405,MECHANICAL,4,7,7.54,55.1,71.1,76.6,63,86.4,28.1,video,fast,Creo,intermediate,Thermal,CAD Designer,2,0,66.6,0.76,low,59.6,FEA Analysis,25-02-2026
+STU_00173,CSE,2,4,7.69,78.6,78.9,68.1,81,71.6,18,reading,medium,"Python, Git",intermediate,Cloud,DevOps Engineer,1,3,78.9,0.98,low,69.9,System Design,22-02-2026
+STU_00126,CSE,1,1,7.75,54,73.7,80.6,53.5,98.1,16.1,video,fast,"TensorFlow, Java",intermediate,Data Science,Full Stack Developer,1,0,62.4,0.69,low,59.6,System Design,05-03-2026
+STU_00395,MECHANICAL,4,8,7.94,65.9,46.8,69.8,79,84.5,16.1,video,medium,"CATIA, FEA, Python, GD&T",intermediate,Robotics,Robotics Engineer,8,0,58,0.51,low,62.7,FEA Analysis,09-03-2026
+STU_00421,MECHANICAL,1,1,7.04,60.8,59,71.4,60.5,83.9,2,video,fast,"Creo, AutoCAD",intermediate,Thermal,CAD Designer,1,1,55.2,0.53,low,55.8,FEA Analysis,24-04-2026
+STU_00553,CIVIL,2,3,5.68,59.8,47.7,49.8,60.7,91.4,14.1,video,slow,"AutoCAD, SAP2000, MS Project",beginner,Environmental,Environmental Engineer,1,4,50.6,0.68,medium,56.1,AutoCAD Basics,11-02-2026
+STU_00904,AIML,3,6,6.91,68.7,53,66.6,72.7,78.4,20.7,hands_on,slow,"SQL, Docker, TensorFlow, Scikit-learn",intermediate,Data Science,AI Product Manager,4,3,70.5,0.7,low,63.9,Deep Learning,22-02-2026
+STU_00091,CSE,1,1,7.44,70.8,83.3,73.9,68.6,61.7,17.7,video,fast,"Docker, TensorFlow, Python",intermediate,Data Science,Full Stack Developer,3,1,82.5,1,medium,66.7,System Design,28-02-2026
+STU_00940,AIML,4,8,7.27,61.5,62.9,66.4,76.4,85.6,11.6,reading,medium,"Pandas, TensorFlow, MLflow, R, Scikit-learn",intermediate,AI,Computer Vision Engineer,8,5,58.3,0.8,low,74.2,Deep Learning,06-01-2026
+STU_00182,CSE,4,8,6.32,70.7,66.7,57.9,57.3,52.2,10.4,hands_on,fast,"Python, Kubernetes, CSS",beginner,Data Science,Data Analyst,1,5,63,0.55,medium,61.1,Data Structures,14-03-2026
+STU_00275,ELECTRICAL,2,3,7.76,71.6,76.8,55.5,64.4,80.9,8.2,hands_on,medium,Python,intermediate,VLSI,Power Systems Engineer,2,1,71.8,0.67,low,62,Power Electronics,17-02-2026
+STU_00896,AIML,1,1,6.99,61.1,63.1,68.6,80.6,64,12.2,reading,fast,"Hugging Face, MLflow, Scikit-learn",intermediate,Data Science,ML Engineer,0,1,73.8,0.66,medium,55.1,Deep Learning,16-01-2026
+STU_00070,CSE,4,7,6.81,50.9,65.7,65.7,64.3,81.9,7.7,video,medium,"TensorFlow, Git, Java",intermediate,Web,Frontend Developer,12,3,70,0.67,low,70,System Design,19-04-2026
+STU_00292,ELECTRICAL,2,3,6.3,51.1,64.5,63.8,90.2,75.9,17.3,reading,slow,"Raspberry Pi, VHDL, C",beginner,Power Systems,Embedded Engineer,0,3,60.8,0.89,low,58.1,Circuit Analysis,27-05-2026
+STU_00132,CSE,3,6,7.21,75.7,70.2,66.7,52.3,65.2,12.5,reading,medium,"Kubernetes, TensorFlow",intermediate,Data Science,Cloud Architect,2,5,64.8,0.67,low,68.6,System Design,23-04-2026
+STU_00301,ELECTRICAL,1,1,4,33.1,55.3,42.3,52,83.8,6.3,hands_on,medium,"VHDL, Python",beginner,VLSI,IoT Developer,3,0,54.4,0.63,medium,40.2,Circuit Analysis,14-02-2026
+STU_00425,MECHANICAL,1,2,4.5,32.7,44.4,39.5,49.5,80,25,reading,medium,"FEA, ANSYS, Python",beginner,Thermal,Manufacturing Engineer,1,1,43.8,0.69,medium,40.7,Engineering Drawing,24-01-2026
+STU_00327,ELECTRICAL,3,6,6.66,54.2,73.2,68.1,91.3,67.5,12.1,hands_on,medium,"AutoCAD, VHDL, Simulink, Raspberry Pi, PLC",intermediate,VLSI,Control Engineer,2,0,67.5,0.8,low,55.6,Power Electronics,21-05-2026
+STU_00145,CSE,2,4,8.35,76.4,62,79.7,60.2,71.7,16.9,hands_on,fast,"CSS, Linux, SQL",advanced,Data Science,DevOps Engineer,2,0,85.1,0.7,low,63.3,Distributed Systems,15-06-2026
+STU_00424,MECHANICAL,1,2,5.05,36.5,46.5,32.5,53.8,95.2,12.3,hands_on,slow,"Python, AutoCAD",beginner,Manufacturing,R&D Engineer,0,1,53,0.69,medium,42.2,Engineering Drawing,04-03-2026
+STU_00581,CIVIL,3,6,7.37,66.1,87.6,79.7,69.6,50.3,12.2,video,medium,Civil 3D,intermediate,Geotechnical,Transport Planner,1,0,100,0.67,medium,59,Structural Analysis,06-02-2026
+STU_00136,CSE,2,3,4.7,51.8,55,45.4,36.9,71.4,16,video,slow,"Java, HTML, Git, JavaScript",beginner,AI,DevOps Engineer,0,3,35.9,0.73,medium,48.8,Data Structures,09-05-2026
+STU_00451,MECHANICAL,2,4,5.16,37.9,54.7,51.1,72.6,86.3,15.3,video,medium,"AutoCAD, Fusion360, FEA",beginner,Thermal,Automotive Engineer,5,2,54.5,0.69,medium,52,Engineering Drawing,19-06-2026
+STU_00165,CSE,4,7,7.46,64.7,69.9,59.9,73.1,75.8,18.9,hands_on,medium,SQL,intermediate,Data Science,DevOps Engineer,3,3,76.7,1,low,67.9,System Design,30-05-2026
+STU_00029,CSE,2,3,7.37,79.4,54.3,83.6,44.6,76.2,16.9,video,medium,"CSS, Kubernetes",intermediate,Data Science,Backend Developer,5,2,75.2,0.61,low,66.7,System Design,22-02-2026
+STU_00774,ENTC,2,3,9.39,84.9,88.2,91,47.9,100,16.6,hands_on,medium,Cadence,advanced,Embedded Systems,VLSI Engineer,5,3,90.1,0.79,low,82.7,Advanced DSP,05-04-2026
+STU_00194,CSE,2,3,5.3,42.8,45.5,67.1,50,81,16.3,reading,medium,"Kubernetes, Python",beginner,AI,Frontend Developer,3,4,62.7,0.71,medium,55.7,Data Structures,19-04-2026
+STU_00389,MECHANICAL,1,1,7.51,54.8,60.6,71.1,74.4,51.6,13.2,video,medium,Creo,intermediate,Automotive,Robotics Engineer,2,2,63.6,0.83,medium,60.8,FEA Analysis,02-06-2026
+STU_00853,AIML,1,2,6.71,57.5,51.3,51.3,55.3,74.1,15.1,video,slow,NumPy,intermediate,NLP,NLP Engineer,3,0,63.5,0.63,low,52,Deep Learning,22-01-2026
+STU_00170,CSE,3,6,7.74,80.8,60.3,76.7,91.3,66,10.6,video,slow,"React, JavaScript, Linux",intermediate,Data Science,Data Analyst,7,5,77.7,0.73,low,76.6,System Design,25-05-2026
+STU_00706,ENTC,1,2,8.57,87.9,82.8,82.5,47.3,74.8,13.9,reading,medium,"Simulink, C, Cadence",advanced,IoT,Telecom Engineer,1,1,100,0.8,low,70.2,Advanced DSP,06-04-2026
+STU_00141,CSE,2,4,5.59,58.8,56.5,58.3,58.9,60.9,21.5,video,medium,"HTML, React, SQL",beginner,Web,Full Stack Developer,5,0,54.6,0.66,high,51.7,Data Structures,15-05-2026
+STU_00174,CSE,4,7,6.56,61.5,58.6,69.2,48.6,65.4,8.7,hands_on,slow,TensorFlow,intermediate,Web,Data Analyst,3,8,72.6,0.96,low,73.6,System Design,25-03-2026
+STU_00007,CSE,4,7,6.23,49,45.9,65.5,84.3,77.1,19,hands_on,slow,"HTML, Node.js, JavaScript, Python, Kubernetes",beginner,AI,Cloud Architect,5,6,57.1,0.6,low,64,Data Structures,10-03-2026
+STU_00746,ENTC,3,5,6.46,49.6,68.3,52.7,55.4,67.1,17.8,reading,medium,"VHDL, LabVIEW, Raspberry Pi",beginner,VLSI,Embedded Systems Engineer,7,0,50.7,0.5,low,54.3,Digital Electronics,03-04-2026
+STU_00479,MECHANICAL,2,3,7.51,55.7,59.4,90.5,64.3,86.8,10.7,video,medium,"Fusion360, Creo, AutoCAD",intermediate,Design,R&D Engineer,4,2,47.6,0.67,low,64.9,FEA Analysis,23-05-2026
+STU_00074,CSE,4,7,7,71.2,50.9,77.1,73.7,81.1,18.9,video,slow,"Kubernetes, Git, Java, Docker, JavaScript, SQL",intermediate,Cloud,Frontend Developer,10,1,83.1,0.85,low,69,System Design,11-02-2026
+STU_00911,AIML,1,2,6.79,65.7,73.7,54.9,63.9,87.1,16.2,hands_on,fast,"PyTorch, NumPy, R",intermediate,AI,Data Scientist,3,1,80.1,0.76,low,60,Deep Learning,22-02-2026
+STU_00814,AIML,2,4,6.77,63.2,79.2,52.2,66.5,67.1,17,hands_on,slow,"Keras, MLflow, Docker, Pandas",intermediate,Deep Learning,Data Scientist,2,2,48.7,0.75,low,59.8,Deep Learning,22-05-2026
+STU_00239,ELECTRICAL,4,8,5.27,53.3,50.1,52.8,58.9,75.2,9.4,hands_on,slow,"AutoCAD, VHDL, MATLAB, LabVIEW, PLC, Python",beginner,Embedded Systems,VLSI Designer,1,3,61,0.86,medium,53.5,Circuit Analysis,23-02-2026
+STU_00146,CSE,2,3,7.97,71.6,95.6,75.6,46.9,87,15.9,video,medium,"CSS, Java, JavaScript",intermediate,Cybersecurity,DevOps Engineer,5,3,93.8,0.8,low,75.1,System Design,09-04-2026
+STU_00793,ENTC,2,3,9.32,74.6,97.6,84.4,75.2,67.1,14.7,hands_on,fast,"MATLAB, C, Verilog, Raspberry Pi",advanced,VLSI,Signal Processing Engineer,6,0,88.7,0.48,low,71.5,Advanced DSP,16-03-2026
+STU_00235,ELECTRICAL,2,3,8.17,79.4,70.2,62.4,81.2,72.3,9.7,video,medium,"Python, PLC, LabVIEW, C",advanced,IoT,Power Systems Engineer,3,2,77.6,0.64,low,66.7,Advanced Control Systems,05-02-2026
+STU_00221,ELECTRICAL,4,7,9.65,97.8,79.1,87.4,73.7,95.8,15.8,video,fast,"AutoCAD, LabVIEW, Raspberry Pi",advanced,VLSI,Embedded Engineer,2,4,85,0.7,low,82.1,Advanced Control Systems,02-01-2026
+STU_00924,AIML,1,2,7.12,64.8,62.9,74.4,52.3,84.4,5.6,reading,slow,"PyTorch, Scikit-learn",intermediate,Data Science,AI Product Manager,1,1,59,0.52,low,57.2,Deep Learning,10-06-2026
+STU_00501,CIVIL,4,8,6.23,44.3,55.3,65.8,52.7,90.6,16.4,video,medium,"Civil 3D, MS Project, Revit, STAAD Pro",beginner,Geotechnical,Transport Planner,0,7,47.8,0.68,low,62.8,AutoCAD Basics,02-03-2026
+STU_00133,CSE,1,1,7.24,65.3,70.7,68.3,44.3,66.7,13.3,video,slow,"React, CSS",intermediate,Cybersecurity,Backend Developer,1,1,56,0.79,low,59.6,System Design,01-05-2026
+STU_00991,AIML,3,5,8.51,70.1,78.6,87.8,52.9,85.6,25.6,reading,medium,"Python, Keras, NumPy, Pandas",advanced,Data Science,AI Researcher,6,3,89.5,0.91,low,78.1,MLOps & Deployment,24-04-2026
+STU_00775,ENTC,1,2,8.02,70.6,81.6,80.3,58.3,95,15.5,video,fast,"FPGA, Simulink, Arduino",advanced,Signal Processing,Signal Processing Engineer,3,1,84.8,0.91,low,69.7,Advanced DSP,25-01-2026
+STU_00186,CSE,4,7,6.56,45.8,64.5,64.3,60,94.7,12.7,hands_on,medium,"React, Python, CSS, Node.js, JavaScript, HTML",intermediate,AI,Full Stack Developer,1,7,61.1,0.74,low,66.6,System Design,20-03-2026
+STU_00042,CSE,1,1,7.73,63.4,88.5,80,59,96.6,14.6,reading,medium,"Java, Docker",intermediate,Web,Full Stack Developer,2,0,89.1,0.71,low,63.5,System Design,20-02-2026
+STU_00697,ENTC,2,3,8.74,85.7,78.3,85.1,74.4,71.1,13.6,reading,medium,"Raspberry Pi, FPGA, C",advanced,IoT,VLSI Engineer,3,2,82.4,0.82,low,74.2,Advanced DSP,11-02-2026
+STU_00109,CSE,4,8,6.37,57.2,80.5,64.4,73.2,90.4,15.2,video,medium,"Java, TensorFlow, Docker, JavaScript",beginner,Web,Data Analyst,0,8,64.8,0.67,low,69.4,Data Structures,24-05-2026
+STU_00589,CIVIL,3,5,4,34.3,20,20.6,88.1,69.2,9.8,reading,slow,"ETABS, MS Project, AutoCAD",beginner,Structural,Transport Planner,0,1,20,0.65,medium,33.2,AutoCAD Basics,04-04-2026
+STU_00057,CSE,4,7,8.06,76.3,66.1,79.8,63.1,53.5,9,video,slow,Kubernetes,advanced,Cybersecurity,Cloud Architect,7,1,55.4,0.65,medium,68.4,Distributed Systems,21-04-2026
+STU_00406,MECHANICAL,3,5,5.95,57.6,55.9,48.8,70.5,95.5,16.2,hands_on,slow,"MATLAB, Python, GD&T",beginner,Design,Robotics Engineer,4,2,63.7,0.66,medium,56.3,Engineering Drawing,06-01-2026
+STU_00443,MECHANICAL,3,6,8.73,95.6,95,81.2,54.4,82.2,9.8,video,medium,"AutoCAD, Creo",advanced,Automotive,Robotics Engineer,9,4,91.6,0.63,low,85.6,Robotics & Automation,24-01-2026
+STU_00758,ENTC,4,8,5.38,43.6,63.6,45.6,51.2,52.2,13.8,video,slow,"VHDL, C, FPGA",beginner,Communication,Hardware Engineer,7,3,45.3,0.49,high,54.1,Digital Electronics,05-06-2026
+STU_00998,AIML,1,2,5.84,58.1,57.3,63.9,61.5,98.1,9.5,reading,slow,TensorFlow,beginner,Data Science,Computer Vision Engineer,3,0,49.6,0.44,high,50.7,Statistics,05-06-2026
+STU_00025,CSE,1,2,5.78,57.2,61.8,46.7,64,72.3,10.7,video,fast,"HTML, React, Docker",beginner,AI,Data Analyst,0,1,72.9,0.76,medium,50,Data Structures,18-06-2026
+STU_00468,MECHANICAL,3,6,7.49,78.6,64.2,82.5,56.4,86.3,19.5,video,fast,Creo,intermediate,Robotics,R&D Engineer,7,2,83.7,0.74,low,71.6,FEA Analysis,10-06-2026
+STU_00540,CIVIL,2,4,6,55.3,56,46.6,77.6,80.9,17.7,video,slow,"Python, ArcGIS",beginner,Geotechnical,Project Manager,0,3,33.7,0.75,low,54.1,AutoCAD Basics,05-03-2026
+STU_00532,CIVIL,1,1,6.96,54.5,62.8,58.3,64.9,59.9,12.9,video,medium,Revit,intermediate,Structural,Transport Planner,0,2,56.6,0.78,medium,56,Structural Analysis,03-04-2026
+STU_00619,CIVIL,3,5,8.35,65.6,99,81,59,83,19.8,video,fast,"SAP2000, MATLAB, AutoCAD",advanced,Construction Management,Site Engineer,4,1,81.6,0.89,low,71.9,Project Management,09-05-2026
+STU_00695,ENTC,3,5,6.65,69,68.2,48,81,55.9,18.5,reading,slow,"MATLAB, Cadence",intermediate,Communication,Signal Processing Engineer,5,2,58.1,0.81,medium,61.8,VLSI Design,05-04-2026
+STU_00927,AIML,2,3,4.56,41,28.5,31.6,76.1,75,4.4,hands_on,medium,SQL,beginner,ML,AI Product Manager,0,1,51.6,0.63,medium,37.9,Statistics,06-02-2026
+STU_00339,ELECTRICAL,2,3,10,99.2,100,100,61.2,68.2,14.4,hands_on,fast,AutoCAD,advanced,VLSI,Control Engineer,4,4,100,0.72,low,87.5,Advanced Control Systems,03-06-2026
+STU_00052,CSE,1,2,7.39,67.1,60,67,77.1,84,9.1,reading,medium,"C++, Python",intermediate,Cloud,DevOps Engineer,2,0,65.7,0.81,low,59.2,System Design,27-04-2026
+STU_00508,CIVIL,3,6,5.17,52.2,31.8,50.7,69.2,78.5,19.2,hands_on,slow,"ArcGIS, Civil 3D",beginner,Geotechnical,Site Engineer,7,5,48.2,0.92,medium,61.7,AutoCAD Basics,13-06-2026
+STU_00517,CIVIL,4,7,6.79,68.4,69.3,76.7,79.7,72,13.2,hands_on,medium,"SAP2000, ArcGIS, STAAD Pro",intermediate,Geotechnical,Site Engineer,9,6,63.8,0.53,low,75.1,Structural Analysis,15-02-2026
+STU_00921,AIML,3,5,9.35,86,87.1,84.1,47.5,90.6,4.8,video,medium,"Python, Keras, Docker, SQL",advanced,AI,Data Scientist,9,2,88.2,0.83,low,83.9,MLOps & Deployment,04-03-2026
+STU_00782,ENTC,3,6,7.81,74.9,69.7,76.5,69.8,71.1,9.5,reading,medium,"Python, FPGA, LabVIEW, MATLAB, Arduino",intermediate,Embedded Systems,RF Engineer,4,5,69.2,0.74,low,74.2,VLSI Design,19-04-2026
+STU_00265,ELECTRICAL,4,8,9.65,85.4,85.6,86.5,58.6,73.6,7,reading,fast,"PLC, MATLAB",advanced,VLSI,Embedded Engineer,3,8,86,0.84,low,90.1,Advanced Control Systems,30-03-2026
+STU_00818,AIML,3,6,6.56,58.9,49,55.6,81.5,97.2,21.6,reading,medium,"TensorFlow, MLflow, SQL, Pandas, Keras",intermediate,ML,NLP Engineer,3,2,62.1,0.66,low,57.4,Deep Learning,10-03-2026
+STU_00711,ENTC,2,3,6.63,62.5,58.7,68.1,63.3,54.8,13.3,video,medium,"FPGA, Python, Arduino",intermediate,IoT,Embedded Systems Engineer,6,4,39.4,0.75,medium,66.2,VLSI Design,08-03-2026
+STU_00683,ENTC,2,3,10,87.9,100,100,60.8,60.1,13.9,hands_on,fast,"Raspberry Pi, Arduino, VHDL, FPGA",advanced,Embedded Systems,RF Engineer,6,2,94.2,0.63,medium,82.5,Advanced DSP,26-05-2026
+STU_00833,AIML,3,5,4,49.3,51.3,37.3,88,76.1,12.8,hands_on,medium,"Pandas, R",beginner,ML,Computer Vision Engineer,6,1,46.5,0.68,medium,46.9,Statistics,23-02-2026
+STU_00519,CIVIL,1,2,7.19,66.7,72,77.6,44.5,73.6,15.1,reading,medium,"AutoCAD, ArcGIS",intermediate,Transportation,Quantity Surveyor,0,0,62.9,0.96,low,59.8,Structural Analysis,20-06-2026
+STU_00448,MECHANICAL,2,3,7.87,80.2,75.3,77.8,74.2,72.5,17.8,video,medium,SolidWorks,intermediate,Thermal,Manufacturing Engineer,4,1,63.8,0.86,low,69.2,FEA Analysis,15-03-2026
+STU_00019,CSE,2,4,7.68,65.8,79.2,74.8,76.6,83.7,13.6,video,medium,"SQL, Git, TensorFlow, Python",intermediate,AI,ML Engineer,3,2,64.8,0.47,low,64.2,System Design,28-01-2026
+STU_00716,ENTC,4,7,8.25,68.3,81.9,74.6,43.1,92,10.1,video,medium,"LabVIEW, Arduino, Cadence, Verilog, MATLAB",advanced,IoT,Telecom Engineer,10,4,66.4,0.64,low,79.6,Advanced DSP,24-01-2026
+STU_00484,MECHANICAL,2,4,7.95,82.7,84.2,66.7,69.1,72.4,10.2,reading,fast,AutoCAD,intermediate,Robotics,Design Engineer,5,4,91.4,0.6,low,74,FEA Analysis,23-01-2026
+STU_00569,CIVIL,3,5,5.47,42.7,51.2,48.8,50.1,93.1,11.5,reading,medium,MATLAB,beginner,Construction Management,Project Manager,2,0,34.9,0.67,medium,46.2,AutoCAD Basics,05-02-2026
+STU_00434,MECHANICAL,1,1,7.68,81.3,77.2,80.5,60.3,58.1,16.5,video,fast,"SolidWorks, FEA, CATIA",intermediate,Design,Automotive Engineer,1,0,59,0.65,medium,61.4,FEA Analysis,15-05-2026
+STU_00368,MECHANICAL,3,6,8.81,71.3,88.6,82,68.9,78.9,13.2,reading,fast,"Fusion360, FEA, Python, Creo",advanced,Robotics,Automotive Engineer,8,0,92.6,0.69,low,73,Robotics & Automation,14-02-2026
+STU_00084,CSE,3,6,4.71,36.8,37.2,46.6,70.8,96.6,9,hands_on,slow,"Git, Python, TensorFlow, C++, SQL",beginner,Web,ML Engineer,7,6,50,0.67,medium,58.6,Data Structures,09-03-2026
+STU_00062,CSE,2,3,7.96,77.1,63.6,93.9,69.6,79.3,17.6,reading,fast,"SQL, TensorFlow, Linux",intermediate,Cloud,Frontend Developer,5,3,83,0.73,low,73.5,System Design,11-03-2026
+STU_00639,CIVIL,2,3,9.66,91.7,94.6,100,83.2,77.7,6.9,video,fast,"ArcGIS, Python",advanced,Geotechnical,Structural Engineer,6,3,100,0.81,low,86.2,Project Management,30-05-2026
+STU_00273,ELECTRICAL,1,2,9.78,85.8,100,100,68,90.1,20.7,video,medium,"Raspberry Pi, Arduino",advanced,IoT,IoT Developer,2,0,87.8,0.63,low,75,Advanced Control Systems,06-01-2026
+STU_00286,ELECTRICAL,2,3,6.43,47.9,59,67.3,61.8,69.4,12.8,hands_on,fast,"Raspberry Pi, C",beginner,Embedded Systems,VLSI Designer,1,2,69.9,0.73,low,54.9,Circuit Analysis,20-01-2026
+STU_00361,MECHANICAL,1,2,5.55,69,52.6,60.1,58.5,68.6,19.4,video,slow,"MATLAB, SolidWorks",beginner,Robotics,Automotive Engineer,3,1,47.1,0.64,medium,53.1,Engineering Drawing,19-06-2026
+STU_00355,MECHANICAL,4,8,7.93,77,59.2,81.6,71.8,86.2,21.3,video,medium,"FEA, CATIA",intermediate,Thermal,CAD Designer,5,6,61.5,0.69,low,77.6,FEA Analysis,30-01-2026
+STU_00457,MECHANICAL,2,4,5.91,41.8,51.1,56.5,61.2,88.2,7.9,video,medium,"Creo, ANSYS",beginner,Design,Manufacturing Engineer,2,0,64.3,0.7,medium,48.2,Engineering Drawing,23-05-2026
+STU_00279,ELECTRICAL,2,4,8.12,68.5,67.7,76.7,63.8,68.8,7.5,video,slow,"Simulink, MATLAB, AutoCAD",advanced,IoT,VLSI Designer,2,1,66.4,0.73,low,63.8,Advanced Control Systems,15-02-2026
+STU_00013,CSE,2,4,7.91,88.1,62.8,83,94.3,66.1,11.2,video,fast,React,intermediate,Cloud,DevOps Engineer,0,0,79,0.62,low,61,System Design,03-04-2026
+STU_00183,CSE,4,7,6.83,61.2,56.5,66.2,73.3,64.9,21.1,hands_on,medium,"Git, CSS, HTML, Java, JavaScript",intermediate,Web,Full Stack Developer,7,4,60.3,0.7,medium,67.2,System Design,17-02-2026
+STU_00369,MECHANICAL,1,1,5.2,49.6,60.5,54.4,57.8,100,15.3,hands_on,slow,"CATIA, MATLAB, SolidWorks",beginner,Thermal,Design Engineer,0,2,67.6,0.68,medium,50.3,Engineering Drawing,29-05-2026
+STU_00882,AIML,3,6,7.32,67.8,74,71.4,68.8,74.8,14.4,hands_on,fast,"SQL, R, Docker, OpenCV",intermediate,Data Science,AI Researcher,5,4,75.9,0.74,low,70.8,Deep Learning,28-01-2026
+STU_00616,CIVIL,2,3,9.57,87.2,84.7,100,73.4,76.1,9.4,reading,fast,"Civil 3D, SAP2000",advanced,Structural,Project Manager,2,1,91.6,0.47,low,72.8,Project Management,08-06-2026
+STU_00224,ELECTRICAL,1,2,6.21,39,63.7,48.3,76.8,78.2,9.2,reading,slow,"Simulink, MATLAB, LabVIEW",beginner,Power Systems,VLSI Designer,2,2,46.3,0.8,low,53.6,Circuit Analysis,18-01-2026
+STU_00573,CIVIL,3,6,6.87,52.4,52.5,57.4,53.4,51.5,12.8,video,medium,"STAAD Pro, Python, AutoCAD, Civil 3D",intermediate,Geotechnical,Environmental Engineer,0,1,55.5,0.69,medium,50.9,Structural Analysis,28-01-2026
+STU_00971,AIML,2,3,6.77,66,61.4,67.1,58.3,96.7,19,hands_on,medium,"Keras, Scikit-learn",intermediate,NLP,AI Product Manager,4,1,51.4,0.54,low,59.3,Deep Learning,05-06-2026
+STU_00654,ENTC,3,5,8.01,86,86.2,70.9,77.8,66.6,17.5,hands_on,fast,"Simulink, Raspberry Pi, MATLAB",advanced,Embedded Systems,Telecom Engineer,3,4,75.9,0.55,low,72.5,Advanced DSP,09-06-2026
+STU_00546,CIVIL,3,6,6.37,72,47.3,67.2,84.8,70.5,12.6,video,medium,"AutoCAD, MS Project, MATLAB, STAAD Pro, ArcGIS",beginner,Construction Management,Quantity Surveyor,1,4,51.8,0.67,low,60.6,AutoCAD Basics,22-02-2026
+STU_00583,CIVIL,4,7,7.13,56.6,77.5,63.3,47.9,76.7,14.2,hands_on,slow,"ETABS, Civil 3D, MS Project, Revit, ArcGIS",intermediate,Construction Management,Environmental Engineer,7,8,67.4,0.9,low,79.8,Structural Analysis,13-03-2026
+STU_00634,CIVIL,1,1,8.57,81.2,81.9,86,69,86.3,11.8,video,fast,"AutoCAD, STAAD Pro",advanced,Geotechnical,Quantity Surveyor,2,1,84.4,0.69,low,69.9,Project Management,31-05-2026
+STU_00177,CSE,3,5,9.68,90.2,73.6,89.9,57.9,100,13.1,video,medium,"SQL, JavaScript, C++, CSS",advanced,AI,Frontend Developer,1,2,85.8,0.78,low,76.7,Distributed Systems,24-04-2026
+STU_00666,ENTC,4,7,7.28,62.9,72.2,67,89.8,62.8,21.7,reading,medium,"C, Verilog, LabVIEW, Simulink, Raspberry Pi, Arduino",intermediate,Communication,Signal Processing Engineer,0,7,66.3,0.74,medium,69.7,VLSI Design,13-03-2026
+STU_00674,ENTC,1,1,9.26,91.4,83.4,96.5,74.1,87.7,15.7,video,medium,Python,advanced,IoT,Signal Processing Engineer,0,0,100,0.55,low,69.4,Advanced DSP,23-05-2026
+STU_00586,CIVIL,3,5,7.22,73.5,58.9,61,46.4,51.3,11.4,video,medium,"MATLAB, Python, AutoCAD",intermediate,Structural,Environmental Engineer,1,3,61.5,0.61,medium,60.3,Structural Analysis,26-04-2026
+STU_00874,AIML,3,6,6.28,60.6,39.4,49.2,60.4,80.5,12.8,reading,slow,"Docker, Pandas, Hugging Face, Python",beginner,Deep Learning,ML Engineer,2,5,64.5,0.48,low,57.6,Statistics,06-01-2026
+STU_00394,MECHANICAL,1,1,8.47,82.2,82.7,77.5,72.7,93,7.3,hands_on,medium,"MATLAB, Fusion360, Creo",advanced,Design,Automotive Engineer,1,1,77.3,0.58,low,67.2,Robotics & Automation,28-04-2026
+STU_00164,CSE,4,8,7.47,67.1,82.6,71.9,63.2,66.5,16.1,hands_on,fast,"React, TensorFlow, JavaScript",intermediate,Web,Cloud Architect,2,7,94.5,0.54,low,72.6,System Design,12-05-2026
+STU_00249,ELECTRICAL,1,2,6.61,71.9,48.2,54.1,78.3,73.4,13.8,video,medium,"PLC, Python",intermediate,Power Systems,Automation Engineer,1,0,58.3,0.41,low,49.6,Power Electronics,16-05-2026
+STU_00635,CIVIL,4,7,5.58,50,49.5,53.3,68.9,72.8,20.4,reading,slow,"Revit, SAP2000",beginner,Structural,Quantity Surveyor,9,4,39.2,0.59,medium,61.1,AutoCAD Basics,22-06-2026
+STU_00886,AIML,2,4,9.58,79.7,73,94,60,80.5,14.7,video,medium,"TensorFlow, Keras",advanced,Deep Learning,AI Product Manager,4,0,66.2,0.43,low,69.7,MLOps & Deployment,27-05-2026
+STU_00670,ENTC,4,8,7.5,70.2,76.8,77.7,55,90,19.6,hands_on,medium,"Verilog, FPGA, Raspberry Pi",intermediate,IoT,Embedded Systems Engineer,4,2,63.6,0.58,low,66.8,VLSI Design,16-02-2026
+STU_00376,MECHANICAL,2,4,6.22,66.2,51.7,53.4,44.4,79.2,24.2,video,slow,CATIA,beginner,Automotive,R&D Engineer,5,0,59.9,0.7,low,55.1,Engineering Drawing,04-05-2026
+STU_00413,MECHANICAL,4,7,6.05,63.5,58,60,54.9,67.4,23,reading,medium,"GD&T, ANSYS, Fusion360, Python, Creo, MATLAB",beginner,Automotive,Robotics Engineer,10,8,53.1,0.95,low,78.3,Engineering Drawing,21-03-2026
+STU_00075,CSE,3,5,4,32.4,37.6,43,59.3,80.2,10.2,reading,slow,"Kubernetes, Docker, Linux, Python",beginner,Cybersecurity,ML Engineer,5,2,31.6,0.49,high,42.8,Data Structures,24-03-2026
+STU_00114,CSE,4,7,7.61,82.7,74.4,70.1,79.6,92.3,7.9,video,fast,"JavaScript, Docker, React, TensorFlow, Java, Python",intermediate,Web,Backend Developer,12,0,81.7,0.81,low,74.4,System Design,22-06-2026
+STU_00599,CIVIL,2,3,5.99,66,54,63.2,61.2,68.4,14.2,video,medium,"ETABS, Revit",beginner,Geotechnical,Site Engineer,0,1,65.4,0.64,medium,51.4,AutoCAD Basics,19-02-2026
+STU_00962,AIML,1,2,7.38,62.9,48.2,65.8,72.9,90.2,8.1,video,medium,"Keras, R, OpenCV",intermediate,Deep Learning,ML Engineer,1,0,69.2,0.6,low,54.5,Deep Learning,08-03-2026
+STU_00391,MECHANICAL,2,4,6.13,70,47.2,70,64.1,93.9,7,reading,medium,ANSYS,beginner,Thermal,R&D Engineer,6,3,68.3,0.59,low,63.2,Engineering Drawing,01-04-2026
+STU_00105,CSE,1,1,9.39,98.9,89.9,91.1,78.6,85.8,6.1,video,medium,Git,advanced,Cybersecurity,DevOps Engineer,0,1,100,0.91,low,76.5,Distributed Systems,24-04-2026
+STU_00115,CSE,1,1,6.97,59.3,61.8,61.3,68.2,64.8,6.8,video,medium,"Git, SQL, CSS",intermediate,Web,Cloud Architect,0,1,76.7,0.57,medium,53.1,System Design,21-04-2026
+STU_00418,MECHANICAL,4,7,4.64,38,32.2,42.6,73.9,77.9,15.5,video,slow,"Python, AutoCAD",beginner,Manufacturing,Design Engineer,8,0,55.7,0.65,medium,45.5,Engineering Drawing,17-02-2026
+STU_00526,CIVIL,4,8,5.39,46.8,35.7,46.8,54.4,73.1,10.3,video,medium,Revit,beginner,Transportation,Structural Engineer,2,0,26.8,1,medium,47.1,AutoCAD Basics,20-03-2026
+STU_00458,MECHANICAL,1,2,6.02,62.5,50.2,52.8,65.3,63.9,23.1,video,fast,"AutoCAD, Python, Creo",beginner,Automotive,R&D Engineer,3,2,49.5,0.82,medium,56.1,Engineering Drawing,13-06-2026
+STU_00410,MECHANICAL,4,8,5.78,47.6,50.7,59.2,55.6,85.1,11.1,video,slow,"CATIA, MATLAB, SolidWorks, Fusion360, Creo, FEA",beginner,Thermal,Design Engineer,1,7,51.2,0.71,medium,61.8,Engineering Drawing,21-05-2026
+STU_00093,CSE,3,6,8.3,82.2,74.1,91.5,49.7,71.3,15.9,video,fast,"C++, HTML, Kubernetes, Linux",advanced,Cloud,Data Analyst,8,2,98.3,0.69,low,76.3,Distributed Systems,12-02-2026
+STU_00931,AIML,2,3,7.89,75.6,53.6,80.3,79.2,88,15.9,reading,fast,"NumPy, MLflow",intermediate,Computer Vision,NLP Engineer,4,0,72,0.85,low,65.3,Deep Learning,14-02-2026
+STU_00090,CSE,4,7,8.38,85.8,89,89,75.8,76,14.7,video,fast,"Kubernetes, Git, Java, HTML",advanced,Cybersecurity,Data Analyst,5,4,100,0.58,low,78.4,Distributed Systems,17-03-2026
+STU_00337,ELECTRICAL,3,6,4.76,33.3,34.1,44.7,91.4,71.7,14.9,reading,slow,"Python, AutoCAD, Arduino, LabVIEW",beginner,VLSI,IoT Developer,7,0,41.4,0.72,medium,44.9,Circuit Analysis,08-05-2026
+STU_00989,AIML,4,7,7,56.1,70.2,71.5,54.9,76.3,12.3,reading,medium,"TensorFlow, Pandas",intermediate,NLP,NLP Engineer,5,3,68.5,0.53,low,63.7,Deep Learning,19-06-2026
+STU_00922,AIML,3,6,4.55,52.9,48.6,40.9,82.4,92.5,15.3,reading,medium,"Python, SQL, PyTorch",beginner,NLP,AI Product Manager,0,3,38.5,0.64,medium,47.6,Statistics,13-05-2026
+STU_00934,AIML,1,2,9.02,81.6,94.9,91.7,65.8,94.7,12.9,video,medium,"Docker, Scikit-learn",advanced,Data Science,Data Scientist,0,0,89.7,0.7,low,69.7,MLOps & Deployment,09-04-2026
+STU_00606,CIVIL,3,6,9.37,82.8,94.2,90,86,78.9,19.1,reading,medium,AutoCAD,advanced,Transportation,Project Manager,8,3,100,0.79,low,84.8,Project Management,21-03-2026
+STU_00594,CIVIL,3,5,5.31,51.3,27.4,64.2,73.3,92.7,6.1,hands_on,slow,MATLAB,beginner,Transportation,Project Manager,4,0,60.1,1,medium,51.4,AutoCAD Basics,18-03-2026
+STU_00612,CIVIL,3,5,8.18,84.5,71.9,81.2,55.6,87.9,9.8,video,fast,"Civil 3D, Python",advanced,Construction Management,Site Engineer,0,0,84.7,0.65,low,63.4,Project Management,23-05-2026
+STU_00095,CSE,4,7,5.34,51,44.8,60.7,55.2,59.7,10.5,video,slow,"Linux, Java, Git",beginner,Cloud,Full Stack Developer,11,4,51.7,0.74,high,63.6,Data Structures,30-05-2026
+STU_00012,CSE,4,8,4.11,36.7,60.9,36.9,71.6,77.6,8.2,hands_on,medium,"Linux, Docker, C++",beginner,Data Science,ML Engineer,10,4,56.3,0.81,medium,57.6,Data Structures,13-06-2026
+STU_00397,MECHANICAL,3,6,6.47,54.4,61.7,51.8,72.4,81.7,4.6,hands_on,slow,"Fusion360, CATIA",beginner,Manufacturing,CAD Designer,3,6,76.1,0.89,low,66.9,Engineering Drawing,09-03-2026
+STU_00534,CIVIL,2,4,6.12,59,68.9,53.5,62,71.8,10,reading,medium,"ETABS, Revit, Civil 3D",beginner,Environmental,Project Manager,4,3,57,0.82,low,61.2,AutoCAD Basics,12-01-2026
+STU_00044,CSE,4,7,4.61,45.1,54.4,59.8,68.9,97.5,7.1,video,medium,Docker,beginner,AI,Cloud Architect,6,3,36.1,0.69,medium,55.8,Data Structures,15-02-2026
+STU_00043,CSE,2,4,10,93.9,100,100,84.4,66.4,17.4,video,medium,Git,advanced,Cybersecurity,Full Stack Developer,4,1,100,0.44,low,77.8,Distributed Systems,09-04-2026
+STU_00330,ELECTRICAL,1,2,8.38,96.5,89.7,79.8,55.1,98.1,9.3,hands_on,medium,"Raspberry Pi, Verilog",advanced,VLSI,Automation Engineer,0,0,77.1,0.87,low,70.2,Advanced Control Systems,12-01-2026
+STU_00168,CSE,1,2,6.53,58.3,52.2,74.7,64.1,92.6,21.6,hands_on,medium,"Linux, JavaScript",intermediate,Web,Backend Developer,3,2,71.7,0.64,low,59.1,System Design,11-01-2026
+STU_00498,MECHANICAL,3,6,9.27,79.9,67.1,79.6,51.5,94.5,14.6,hands_on,medium,"Creo, FEA",advanced,Robotics,CAD Designer,6,3,79.4,0.37,low,74.9,Robotics & Automation,08-04-2026
+STU_00877,AIML,1,2,8.07,70.1,85.4,81.1,62.5,90.2,14.9,reading,fast,"Hugging Face, R",advanced,ML,Data Scientist,2,0,79.4,0.82,low,66.1,MLOps & Deployment,15-02-2026
+STU_00598,CIVIL,4,8,8.46,85.1,58.1,84.8,60.3,97.8,17.1,reading,fast,"Revit, SAP2000",advanced,Environmental,Environmental Engineer,6,5,78.4,0.77,low,81,Project Management,17-01-2026
+STU_00757,ENTC,2,4,4.36,49.8,50.7,46.6,47.3,73.7,7.9,reading,medium,"Arduino, C, Cadence",beginner,IoT,Hardware Engineer,5,3,60.8,0.61,medium,51.1,Digital Electronics,12-05-2026
+STU_00101,CSE,2,4,9.38,86.5,79.5,92.9,72.7,88.7,17.2,video,fast,"Docker, React",advanced,Web,ML Engineer,6,4,96.8,0.62,low,83,Distributed Systems,23-02-2026
+STU_00427,MECHANICAL,2,4,8.41,86,77,81.5,73.9,81.5,4,reading,fast,"MATLAB, AutoCAD",advanced,Automotive,CAD Designer,3,4,70.3,0.84,low,77.5,Robotics & Automation,17-03-2026
+STU_00179,CSE,2,4,4.87,31.9,51.5,46.5,50.5,74.3,10.2,video,medium,"Node.js, HTML",beginner,AI,ML Engineer,3,2,46.5,0.9,medium,48.9,Data Structures,01-05-2026
+STU_00445,MECHANICAL,4,7,5.03,49.1,51.4,33.1,58.9,67.5,14.5,video,slow,"ANSYS, FEA, Fusion360, MATLAB, SolidWorks, CATIA",beginner,Automotive,CAD Designer,9,3,49.3,0.92,medium,58.5,Engineering Drawing,24-05-2026
+STU_00417,MECHANICAL,2,3,7.16,63,46.8,64.2,77.5,74.4,12.8,video,slow,"Creo, CATIA, SolidWorks",intermediate,Manufacturing,Manufacturing Engineer,2,0,67.9,0.59,low,53.6,FEA Analysis,13-06-2026
+STU_00871,AIML,4,7,9.21,77.3,95.3,100,76,80.5,16,reading,fast,MLflow,advanced,ML,Computer Vision Engineer,1,6,100,0.57,low,81.5,MLOps & Deployment,10-06-2026
+STU_00883,AIML,4,7,7.97,72.8,64.2,78.9,51.6,65,15.7,video,medium,"TensorFlow, R, PyTorch, Python, Keras, Pandas",intermediate,Computer Vision,NLP Engineer,4,8,77.1,0.51,low,77.5,Deep Learning,01-04-2026
+STU_00681,ENTC,1,1,5.3,32,67.5,46.7,66.5,67.1,17.5,hands_on,slow,"C, LabVIEW, MATLAB",beginner,Signal Processing,RF Engineer,3,1,45,0.5,medium,45.5,Digital Electronics,19-02-2026
+STU_00178,CSE,3,5,7.57,60.7,67.6,62.5,52.2,70.7,13.8,video,fast,"Linux, TensorFlow, CSS",intermediate,Web,ML Engineer,9,5,59.3,0.6,low,73.4,System Design,31-05-2026
+STU_00396,MECHANICAL,2,3,7.52,90.2,78.4,70.7,60.7,76.9,12.8,video,medium,"SolidWorks, GD&T, ANSYS",intermediate,Automotive,R&D Engineer,2,1,90.9,0.73,low,66.1,FEA Analysis,27-05-2026
+STU_00912,AIML,1,2,9.93,100,89.5,94.8,78.9,97.4,17.6,hands_on,fast,Pandas,advanced,Data Science,AI Product Manager,3,2,93.9,0.91,low,84.2,MLOps & Deployment,14-02-2026
+STU_00794,ENTC,3,5,8.32,72.7,87.7,74.8,78.2,51.4,26.1,video,fast,"LabVIEW, Arduino, Python, VHDL, Raspberry Pi",advanced,IoT,Telecom Engineer,0,2,93.4,0.66,medium,65.3,Advanced DSP,02-01-2026
+STU_00961,AIML,3,6,4.08,33.6,28.2,40,86.3,44.4,16.2,video,slow,"Pandas, R, PyTorch",beginner,ML,AI Product Manager,2,1,20,0.77,high,38,Statistics,08-06-2026
+STU_00685,ENTC,2,3,5.88,70.4,46.9,74.5,73.2,79.1,16.4,video,slow,"FPGA, Simulink, Cadence",beginner,Signal Processing,Telecom Engineer,5,0,89.2,0.55,medium,54.8,Digital Electronics,24-03-2026
+STU_00384,MECHANICAL,1,2,6.54,70.3,47.7,57.2,63.2,92.9,15.9,reading,medium,Creo,intermediate,Manufacturing,CAD Designer,2,1,48.7,0.65,low,55.8,FEA Analysis,03-04-2026
+STU_00957,AIML,1,2,6.28,64.8,74.1,65.5,69.2,66.2,16.6,reading,fast,"Pandas, Keras, R",beginner,NLP,Computer Vision Engineer,2,0,89.7,0.64,low,54.2,Statistics,08-04-2026
+STU_00752,ENTC,2,4,10,92.9,86.5,84.9,73.6,99.4,12.8,video,fast,"Python, LabVIEW",advanced,Embedded Systems,Hardware Engineer,4,0,64.3,0.8,low,78,Advanced DSP,12-06-2026
+STU_00258,ELECTRICAL,2,4,6.62,63.2,65.1,85.9,54.7,95.6,19,video,medium,PLC,intermediate,VLSI,Control Engineer,4,4,74.2,0.96,low,70.8,Power Electronics,08-03-2026
+STU_00539,CIVIL,2,4,5.93,48.9,73,64.1,68.3,94.2,6.4,hands_on,medium,"MS Project, Revit",beginner,Environmental,Transport Planner,1,4,48.7,0.37,high,56.2,AutoCAD Basics,13-02-2026
+STU_00336,ELECTRICAL,1,2,6.12,60.6,58,55.1,66,78.9,3.4,reading,medium,"LabVIEW, PLC",beginner,Embedded Systems,VLSI Designer,2,0,62.5,0.55,low,50.2,Circuit Analysis,26-03-2026
+STU_00016,CSE,3,5,7.48,63.3,71.1,72.8,59.4,100,16.4,hands_on,slow,"Linux, Git, Java, HTML",intermediate,Web,ML Engineer,5,0,57.2,0.8,low,64.3,System Design,31-05-2026
+STU_00325,ELECTRICAL,1,2,7.88,51.8,75.8,66,77.3,83.3,10.3,reading,medium,"Arduino, Python, LabVIEW",intermediate,VLSI,Embedded Engineer,2,1,66.8,0.42,low,58,Power Electronics,09-02-2026
+STU_00759,ENTC,4,7,8.98,82.6,96.5,89.5,58.1,65.5,18.1,reading,medium,"LabVIEW, Cadence, Verilog",advanced,Embedded Systems,VLSI Engineer,9,3,93.5,0.73,low,83.5,Advanced DSP,06-02-2026
+STU_00223,ELECTRICAL,2,3,6.27,65.6,57.8,57.1,83.9,95,11,video,fast,"VHDL, LabVIEW, AutoCAD",beginner,Control Systems,VLSI Designer,2,3,41.5,0.85,low,61.4,Circuit Analysis,04-04-2026
+STU_00180,CSE,1,2,4.22,35.6,43.6,40.4,59,74.2,10,video,slow,SQL,beginner,Cybersecurity,DevOps Engineer,1,1,50.6,0.7,medium,40.1,Data Structures,24-03-2026
+STU_00984,AIML,3,5,5.23,46.1,46.2,66.9,80.7,90.3,19.8,video,medium,MLflow,beginner,Data Science,AI Researcher,0,3,43.1,0.52,medium,49.6,Statistics,26-01-2026
+STU_00023,CSE,4,8,9.91,100,83.6,98.4,81.1,78.8,8.6,video,fast,React,advanced,Data Science,ML Engineer,11,5,86.8,0.8,low,95.9,Distributed Systems,15-01-2026
+STU_00357,MECHANICAL,1,2,7.12,51,80.4,77.2,68.6,80.7,19.4,video,fast,"GD&T, AutoCAD, SolidWorks",intermediate,Manufacturing,CAD Designer,1,2,71.8,0.84,low,62.2,FEA Analysis,19-04-2026
+STU_00667,ENTC,1,2,8.06,84.4,50.4,74.5,56.9,63,12.9,reading,slow,"Python, Simulink, Verilog",advanced,IoT,RF Engineer,1,2,73.6,0.81,medium,65.6,Advanced DSP,19-05-2026
+STU_00862,AIML,2,3,6.49,59.9,56.4,60,56.3,60,17.6,video,medium,"Hugging Face, OpenCV",beginner,AI,AI Researcher,6,2,65.7,0.94,medium,62.5,Statistics,05-01-2026
+STU_00341,ELECTRICAL,1,2,7.91,73.9,71.4,77.4,37.6,86.2,14.6,video,fast,"Python, Arduino, VHDL",intermediate,IoT,Power Systems Engineer,1,0,72,1,low,65,Power Electronics,11-04-2026
+STU_00432,MECHANICAL,4,7,6.54,69.6,69.5,64.8,80.1,64.5,19.6,reading,slow,"AutoCAD, Python, CATIA",intermediate,Design,CAD Designer,1,0,69.5,0.65,medium,54.2,FEA Analysis,23-02-2026
+STU_00552,CIVIL,3,5,7.42,72.1,69.6,77.4,49.8,84.1,17.1,reading,slow,"ArcGIS, MATLAB, Python",intermediate,Geotechnical,Project Manager,9,1,60.6,0.47,low,67.7,Structural Analysis,20-03-2026
+STU_00834,AIML,2,4,7.02,63,68.9,71,72.7,66.4,7.2,reading,medium,"SQL, MLflow",intermediate,AI,AI Product Manager,3,2,69.1,0.67,low,61.5,Deep Learning,14-01-2026
+STU_00204,ELECTRICAL,4,7,7.92,80.9,82.2,86.5,100,82.7,11.5,video,fast,"LabVIEW, Arduino, Raspberry Pi, Verilog",intermediate,Power Systems,Control Engineer,5,6,82.9,0.43,low,78.2,Power Electronics,12-01-2026
+STU_00631,CIVIL,1,1,6.24,69.3,73,50,79.7,68.3,18.3,hands_on,slow,"SAP2000, ArcGIS, STAAD Pro",beginner,Environmental,Environmental Engineer,3,0,63.4,0.7,low,54.8,AutoCAD Basics,03-05-2026
+STU_00094,CSE,3,5,6.73,45.1,34.7,61.8,62,65.7,17.5,hands_on,slow,"Docker, Java, Git",intermediate,AI,Backend Developer,3,6,49.6,0.62,low,61.1,System Design,23-06-2026
+STU_00559,CIVIL,2,3,10,100,97.4,100,59.3,70.3,2,video,fast,"STAAD Pro, MATLAB, Civil 3D, Python",advanced,Geotechnical,Project Manager,4,4,100,0.93,low,89.6,Project Management,11-05-2026
+STU_00069,CSE,2,3,7.74,71.6,80.7,69.3,76.6,75.1,12.1,reading,medium,"Linux, Java",intermediate,Web,ML Engineer,3,3,81,0.77,low,69.4,System Design,02-06-2026
+STU_00623,CIVIL,1,1,8.79,82.3,100,88.6,64.1,60.9,16,video,fast,"MATLAB, ArcGIS, Python",advanced,Geotechnical,Structural Engineer,1,0,98.6,0.61,medium,67.7,Project Management,31-03-2026
+STU_00285,ELECTRICAL,2,4,6.99,81.2,57.8,73,54.8,70.9,9.8,video,slow,"PLC, Raspberry Pi, MATLAB",intermediate,IoT,VLSI Designer,6,4,64.6,0.62,low,70,Power Electronics,09-01-2026
+STU_00845,AIML,2,4,6.23,51.2,39.9,56.4,57.8,86,25,reading,slow,Pandas,beginner,ML,Data Scientist,5,3,41.3,0.75,low,58.8,Statistics,21-01-2026
+STU_00435,MECHANICAL,2,4,8.47,94.7,89.4,76.5,68.3,77.4,6.1,reading,fast,FEA,advanced,Robotics,CAD Designer,3,3,77.5,0.62,low,75.3,Robotics & Automation,27-01-2026
+STU_00154,CSE,3,5,6.68,69.7,65.6,65.9,48.9,84.2,11.3,hands_on,slow,"Docker, JavaScript",intermediate,Data Science,Backend Developer,1,1,55.4,0.27,low,53.6,System Design,05-02-2026
+STU_00076,CSE,1,1,5.21,43.3,61.7,46.5,99.6,83.9,14.9,hands_on,medium,Node.js,beginner,Data Science,DevOps Engineer,3,0,41.9,0.81,medium,48.2,Data Structures,18-02-2026
+STU_00731,ENTC,1,2,5.85,51.4,58.5,60.3,31.5,90.3,21.2,video,medium,VHDL,beginner,Embedded Systems,Hardware Engineer,2,0,46.2,0.55,medium,49.2,Digital Electronics,10-04-2026
+STU_00447,MECHANICAL,3,5,9.34,89.6,94.5,80.8,54.1,88.2,16.1,reading,fast,"ANSYS, Python, Fusion360",advanced,Design,Manufacturing Engineer,7,0,89.4,0.76,low,78,Robotics & Automation,01-03-2026
+STU_00189,CSE,1,1,8.93,69.6,73.5,81.3,71.4,68.3,16.1,reading,medium,"Java, Python, Linux",advanced,Data Science,Backend Developer,1,0,70.1,0.7,low,64.1,Distributed Systems,25-03-2026
+STU_00272,ELECTRICAL,3,6,6.23,56.7,38.7,57.3,42.8,85.5,18.4,video,slow,"Simulink, Raspberry Pi, AutoCAD, Arduino",beginner,VLSI,Embedded Engineer,2,0,45,0.72,low,50.3,Circuit Analysis,04-01-2026
+STU_00237,ELECTRICAL,4,7,5.05,37.4,60.7,47.2,86.4,71.6,5.5,reading,slow,"LabVIEW, PLC, Arduino, MATLAB",beginner,Power Systems,Control Engineer,0,4,37.3,0.89,high,52,Circuit Analysis,27-02-2026
+STU_00488,MECHANICAL,4,8,10,100,100,100,55.8,61.9,16.2,video,fast,"AutoCAD, SolidWorks, Creo, FEA, Fusion360, CATIA",advanced,Automotive,Manufacturing Engineer,11,7,93.2,0.85,medium,100,Robotics & Automation,07-06-2026
+STU_00118,CSE,4,8,8.22,77.2,75.8,73.1,64.6,57.7,13.5,reading,medium,"Java, SQL, TensorFlow",advanced,AI,DevOps Engineer,0,7,65.5,0.53,medium,73.3,Distributed Systems,20-01-2026
+STU_00944,AIML,1,2,8.05,75.7,71.6,90.7,51,79.4,13.5,video,medium,"OpenCV, MLflow, Python",advanced,Deep Learning,ML Engineer,3,2,87.6,0.68,low,69.5,MLOps & Deployment,06-06-2026
+STU_00513,CIVIL,1,2,4.8,42.2,43.6,51.1,59.8,74.7,13.9,hands_on,slow,MATLAB,beginner,Structural,Quantity Surveyor,3,1,47.1,0.71,medium,46,AutoCAD Basics,26-02-2026
+STU_00826,AIML,2,4,6.07,43.8,48.6,61.7,85.1,91.5,15.1,video,medium,"NumPy, TensorFlow, OpenCV",beginner,Deep Learning,ML Engineer,2,0,48.1,0.74,low,49.8,Statistics,12-01-2026
+STU_00592,CIVIL,3,6,7.73,82.6,76.6,72.9,57.3,87.6,4.6,video,medium,"MATLAB, Civil 3D, ETABS, AutoCAD, MS Project",intermediate,Geotechnical,Transport Planner,0,2,83.8,0.54,low,64.3,Structural Analysis,07-04-2026
+STU_00127,CSE,4,7,7.86,77.7,64.2,76.6,51,76.7,9.5,reading,slow,"JavaScript, CSS, SQL",intermediate,Cybersecurity,Cloud Architect,5,0,65.5,0.89,low,67,System Design,11-06-2026
+STU_00117,CSE,3,6,4,20,20,36.7,97.3,94.6,16.8,hands_on,medium,"JavaScript, Java, Python",beginner,Cybersecurity,Full Stack Developer,6,1,31.5,0.83,medium,41.7,Data Structures,03-02-2026
+STU_00474,MECHANICAL,1,1,5.2,38.8,51.9,51.2,79.5,68.5,14.2,video,slow,CATIA,beginner,Design,Design Engineer,0,2,33.6,0.81,medium,47.3,Engineering Drawing,11-06-2026
+STU_00694,ENTC,2,3,6.08,55.2,53.2,61.4,73.8,95.4,11.7,video,medium,"MATLAB, Arduino, FPGA, VHDL",beginner,Signal Processing,Embedded Systems Engineer,2,4,52.3,0.5,low,57.8,Digital Electronics,22-04-2026
+STU_00058,CSE,3,5,7.53,67.9,63.1,73.1,41.5,80.8,17.9,reading,medium,"Node.js, CSS, React, Linux, Git",intermediate,Cybersecurity,DevOps Engineer,9,2,53.2,0.87,low,72.1,System Design,24-03-2026
+STU_00864,AIML,3,6,4.92,57.2,56.5,39.3,54,93.3,8.3,hands_on,slow,"PyTorch, Keras, OpenCV",beginner,ML,Computer Vision Engineer,6,3,56.1,0.61,medium,55.7,Statistics,14-03-2026
+STU_00913,AIML,3,5,4,37.6,32.3,38.4,68.8,84.9,9.9,hands_on,slow,"Pandas, Docker, Scikit-learn, Python",beginner,Computer Vision,Computer Vision Engineer,5,6,41.8,0.85,medium,54.5,Statistics,06-06-2026
+STU_00370,MECHANICAL,4,8,8.05,82.7,83.6,81.1,64.2,71.1,15.7,hands_on,fast,"GD&T, Fusion360, ANSYS, FEA, CATIA",advanced,Manufacturing,Robotics Engineer,11,4,91.8,0.67,low,82.3,Robotics & Automation,04-02-2026
+STU_00269,ELECTRICAL,3,6,7.93,72.6,82.5,79.5,71.8,83.6,6.3,video,fast,"Arduino, PLC, Raspberry Pi, C, AutoCAD",intermediate,VLSI,Control Engineer,6,0,85.8,0.79,low,69,Power Electronics,18-05-2026
+STU_00047,CSE,3,5,9.96,88.9,96.6,95.7,65.3,85.4,17.8,reading,fast,TensorFlow,advanced,Cloud,Backend Developer,4,2,88.4,0.61,low,80.8,Distributed Systems,23-03-2026
+STU_00350,ELECTRICAL,4,7,6.45,64.1,54.7,65.7,91.2,87.8,13.8,hands_on,medium,"VHDL, AutoCAD, LabVIEW, C, Verilog, Python",beginner,Control Systems,IoT Developer,8,3,59.7,0.65,low,65.9,Circuit Analysis,19-02-2026
+STU_00196,CSE,1,2,4.72,31.2,31.9,36.2,84.5,52.4,29.7,video,slow,Git,beginner,Data Science,Full Stack Developer,0,0,43.7,0.73,high,35.6,Data Structures,12-01-2026
+STU_01000,AIML,3,5,9.21,91.8,71.5,96.9,83.6,54,10.5,video,medium,"Pandas, R, Docker, Keras, OpenCV",advanced,ML,NLP Engineer,0,3,91.7,0.8,medium,74.9,MLOps & Deployment,11-04-2026
+STU_00835,AIML,1,2,7.13,87,53,54.4,72,73.5,15.6,video,slow,Python,intermediate,ML,AI Researcher,1,0,70.6,0.89,low,58.8,Deep Learning,04-03-2026
+STU_00737,ENTC,4,7,6.06,62.1,48.1,62.9,77.2,98.7,11.7,video,medium,Simulink,beginner,Embedded Systems,Hardware Engineer,4,0,44.8,0.62,low,53.7,Digital Electronics,28-02-2026
+STU_00264,ELECTRICAL,3,5,7.58,71,72.6,83.3,80.9,80.3,18.7,video,fast,"AutoCAD, VHDL, C",intermediate,IoT,Power Systems Engineer,7,2,65.3,0.76,low,71.6,Power Electronics,01-06-2026
+STU_00444,MECHANICAL,2,3,4,40.1,32.7,36.4,76.4,92.1,12.6,video,slow,"Python, SolidWorks",beginner,Automotive,Robotics Engineer,5,0,33,0.78,medium,42.3,Engineering Drawing,21-05-2026
+STU_00676,ENTC,4,7,8.11,76.3,82.1,66.8,39.4,82.2,16.5,video,medium,"Python, MATLAB, VHDL, Simulink, Arduino",advanced,Communication,Signal Processing Engineer,4,6,95.7,0.72,low,78,Advanced DSP,31-03-2026
+STU_00305,ELECTRICAL,3,6,7.96,69.5,76.4,81.2,43.4,91.9,12.3,reading,fast,"Simulink, Python, PLC",intermediate,IoT,IoT Developer,0,1,80,0.88,low,65.5,Power Electronics,19-02-2026
+STU_00342,ELECTRICAL,2,3,5.87,70.8,46.6,53,66.2,88.1,15,hands_on,medium,"Arduino, Python, MATLAB",beginner,IoT,Embedded Engineer,6,3,43.9,0.62,medium,60.8,Circuit Analysis,28-04-2026
+STU_00967,AIML,3,6,7.01,61.5,66.5,62.1,83.3,76.6,12.1,video,slow,"SQL, Hugging Face",intermediate,AI,ML Engineer,3,4,54.1,0.74,low,65.3,Deep Learning,09-05-2026
+STU_00150,CSE,4,8,6.94,52.2,58.6,69.5,92.1,100,20,video,medium,"JavaScript, Kubernetes, SQL, React, Python, C++",intermediate,Cybersecurity,Frontend Developer,5,7,70.3,0.79,low,73.4,System Design,20-01-2026
+STU_00125,CSE,1,1,6.37,54.7,49.2,56.8,53.3,78.4,10.2,video,slow,"Python, Git, React",beginner,Web,Frontend Developer,3,2,55.9,0.47,low,53.5,Data Structures,08-02-2026
+STU_00787,ENTC,3,6,10,84.5,89.4,94.6,55.8,88.3,18.1,hands_on,fast,"MATLAB, C, Simulink, LabVIEW",advanced,Embedded Systems,Signal Processing Engineer,2,2,77.9,0.81,low,79.6,Advanced DSP,03-01-2026
+STU_00051,CSE,4,7,8.96,67.7,84.5,76.3,62.2,70.9,9.7,video,fast,"Docker, SQL, TensorFlow, C++, Git, Node.js",advanced,Data Science,Data Analyst,0,6,76.7,0.58,low,74.5,Distributed Systems,01-06-2026
+STU_00354,MECHANICAL,2,4,9.8,86.6,75.1,100,87.1,86.1,9.9,hands_on,fast,"SolidWorks, Python, CATIA, FEA",advanced,Robotics,R&D Engineer,2,2,86.7,0.68,low,77,Robotics & Automation,25-02-2026
+STU_00928,AIML,2,4,9.63,79.4,97.8,84.9,45.6,72.9,16,reading,medium,"R, Docker",advanced,Deep Learning,AI Researcher,5,0,82.7,0.65,low,74.2,MLOps & Deployment,31-05-2026
+STU_00143,CSE,3,6,8.13,70.2,64.7,67.8,44.4,100,8.5,video,slow,Docker,advanced,Data Science,Full Stack Developer,5,1,65.4,0.66,low,66.8,Distributed Systems,12-01-2026
+STU_00471,MECHANICAL,3,6,5.08,55.4,55.9,56.1,66.5,94.9,11.6,video,medium,"AutoCAD, ANSYS, FEA",beginner,Design,Robotics Engineer,4,2,65.4,0.69,medium,54.4,Engineering Drawing,23-01-2026
+STU_00400,MECHANICAL,2,4,4.32,23.9,47.2,27.2,68.3,53.1,12.4,reading,slow,GD&T,beginner,Robotics,Automotive Engineer,6,1,49.2,0.75,high,42.1,Engineering Drawing,28-04-2026
+STU_00626,CIVIL,3,6,6.04,77.6,59.5,55.8,41.5,94.7,7.3,video,medium,"ArcGIS, ETABS, AutoCAD, SAP2000",beginner,Structural,Quantity Surveyor,9,3,54.3,0.65,low,67.5,AutoCAD Basics,25-03-2026
+STU_00321,ELECTRICAL,2,4,7.41,69.6,80.6,63.1,59.9,68.7,18.2,reading,medium,"Arduino, Python",intermediate,IoT,IoT Developer,2,1,80.1,0.77,low,62.2,Power Electronics,17-01-2026
+STU_00020,CSE,2,4,6.59,60,45.8,61.5,72.6,67.4,14.8,video,medium,"C++, CSS, Git, HTML",intermediate,AI,DevOps Engineer,6,4,56.3,0.53,low,62.2,System Design,26-01-2026
+STU_00810,AIML,2,3,5.68,48.4,44.3,51.5,99.6,91.8,19.8,hands_on,slow,"Pandas, MLflow, R",beginner,ML,Computer Vision Engineer,5,1,52.4,0.72,medium,52.7,Statistics,12-01-2026
+STU_00791,ENTC,4,8,4.43,45.8,30.9,52.5,67.1,79,12.6,hands_on,slow,"MATLAB, Cadence, Raspberry Pi, Verilog, Arduino",beginner,Signal Processing,Signal Processing Engineer,3,0,50.8,0.82,medium,43.6,Digital Electronics,19-04-2026
+STU_00809,AIML,3,6,6.3,50.3,62.3,46.3,70.8,54.2,12.7,reading,slow,"TensorFlow, Docker, PyTorch, OpenCV",beginner,AI,ML Engineer,9,5,57.4,0.62,medium,65.2,Statistics,18-02-2026
+STU_00408,MECHANICAL,4,8,7.65,61.3,72.1,72.5,69.4,73.6,4,video,medium,"ANSYS, FEA, Python, CATIA, Fusion360, MATLAB",intermediate,Design,Automotive Engineer,1,1,64.7,0.65,low,59.8,FEA Analysis,11-02-2026
+STU_00538,CIVIL,2,3,4.8,37.6,45.7,51.4,76.9,100,2.8,reading,slow,"Revit, MS Project, SAP2000",beginner,Structural,Quantity Surveyor,4,0,51,0.62,medium,45,AutoCAD Basics,13-03-2026
+STU_00621,CIVIL,4,7,5.84,75.1,75.4,50.6,87,73.2,14.6,reading,fast,"ETABS, Python, MS Project",beginner,Geotechnical,Site Engineer,5,7,66.4,0.6,medium,70,AutoCAD Basics,08-02-2026
+STU_00039,CSE,3,6,5.56,35.4,47.1,49.1,69.8,82.1,23.4,reading,slow,"Node.js, SQL, JavaScript",beginner,Cybersecurity,Full Stack Developer,4,4,53.4,0.61,medium,53.8,Data Structures,02-02-2026
+STU_00176,CSE,3,6,4,20,20,30,84.5,76.4,18.8,hands_on,medium,"TensorFlow, HTML, Kubernetes",beginner,Cybersecurity,Frontend Developer,7,2,39.5,0.9,medium,43.8,Data Structures,24-05-2026
+STU_00246,ELECTRICAL,2,4,5.38,50.7,44.1,58,85.8,71,15.2,hands_on,slow,"Arduino, Verilog, VHDL",beginner,Embedded Systems,Control Engineer,5,1,55.9,0.77,medium,52.2,Circuit Analysis,14-01-2026
+STU_00829,AIML,4,7,6.94,66.7,30.8,55.2,79.3,79.8,8.9,reading,medium,"TensorFlow, Docker, OpenCV, SQL",intermediate,Data Science,AI Researcher,2,1,44.6,0.41,medium,51.5,Deep Learning,24-03-2026
+STU_00668,ENTC,1,2,7.16,71.6,69.9,77.2,77.3,78.4,9.5,hands_on,slow,Verilog,intermediate,IoT,Embedded Systems Engineer,0,1,66.4,0.62,low,59,VLSI Design,22-02-2026
+STU_00755,ENTC,1,1,7.9,80.5,87.6,83.6,73.6,78.1,9.1,reading,medium,"Cadence, FPGA",intermediate,Communication,Signal Processing Engineer,3,1,91.3,0.95,low,71.3,VLSI Design,05-04-2026
+STU_00859,AIML,2,3,7.08,54.7,73.9,67.7,74.7,100,3.3,video,slow,"Python, Keras, OpenCV, Scikit-learn",intermediate,AI,AI Product Manager,5,4,58.4,0.67,low,68.3,Deep Learning,07-06-2026
+STU_00155,CSE,2,3,7.49,77.9,60,62.4,73.6,66,15.5,video,slow,"Git, Docker, Linux",intermediate,Web,Data Analyst,0,0,74.4,0.88,low,58.5,System Design,21-03-2026
+STU_00288,ELECTRICAL,2,4,6.18,38.7,49.6,57.2,57.1,66.8,10.7,video,medium,MATLAB,beginner,VLSI,VLSI Designer,5,3,51.4,0.67,low,56.1,Circuit Analysis,12-02-2026
+STU_00603,CIVIL,1,1,7.49,88.7,66,68.5,69.4,90.9,6.5,video,medium,"STAAD Pro, MS Project, MATLAB",intermediate,Construction Management,Quantity Surveyor,3,2,54.7,0.61,low,66.9,Structural Analysis,02-03-2026
+STU_00570,CIVIL,3,5,6.58,68.7,55.6,80,74.3,73.2,10.3,hands_on,medium,"STAAD Pro, Revit",intermediate,Transportation,Transport Planner,3,6,67.1,0.79,low,70.2,Structural Analysis,18-02-2026
+STU_00744,ENTC,2,4,6.63,69.3,56.4,64.4,71.5,68.7,13.7,video,fast,"Cadence, LabVIEW, Raspberry Pi",intermediate,Embedded Systems,Hardware Engineer,2,3,48.2,0.79,low,61.7,VLSI Design,06-05-2026
+STU_00018,CSE,2,3,5.42,51,55.1,55.6,77.9,78.2,21.3,reading,slow,"TensorFlow, React",beginner,Data Science,DevOps Engineer,1,3,51.3,1,medium,55.9,Data Structures,15-04-2026
+STU_00128,CSE,3,6,8.82,72.6,78.2,91.9,69.7,100,16,video,fast,"CSS, Kubernetes, TensorFlow, Node.js",advanced,Data Science,Cloud Architect,2,2,82.8,0.65,low,71.9,Distributed Systems,21-01-2026
+STU_00323,ELECTRICAL,3,6,5.65,60.2,56.2,53.2,56.1,67.8,20.2,video,fast,"MATLAB, AutoCAD, C, PLC",beginner,Power Systems,Automation Engineer,0,4,64.3,0.69,medium,55.2,Circuit Analysis,10-05-2026
+STU_00256,ELECTRICAL,3,6,4.06,56.2,45.1,37.1,74.4,46.4,14,reading,slow,"Simulink, Verilog",beginner,VLSI,IoT Developer,1,2,49.4,0.84,high,44.6,Circuit Analysis,22-04-2026
+STU_00658,ENTC,3,6,6.4,80.1,58.3,66.1,81.9,70.7,9,video,fast,"Raspberry Pi, Simulink, Arduino, C, MATLAB",beginner,Communication,Hardware Engineer,9,5,70.7,0.43,low,70.5,Digital Electronics,05-02-2026
+STU_00965,AIML,2,4,4.56,41.6,40.1,40,64.5,84,13.9,video,medium,"SQL, Hugging Face, NumPy",beginner,NLP,AI Researcher,4,0,43.7,0.73,medium,43.4,Statistics,11-02-2026
+STU_00191,CSE,1,1,7.95,84.8,79.2,76.7,73.4,59.1,8.4,reading,fast,SQL,intermediate,Cloud,Cloud Architect,0,2,68.3,0.72,medium,66.3,System Design,25-02-2026
+STU_00116,CSE,1,1,4.87,45,36.9,63.6,80.1,69.7,25.3,reading,slow,"Node.js, CSS, Python",beginner,Web,DevOps Engineer,0,0,58.3,0.65,medium,41.4,Data Structures,22-02-2026
+STU_00617,CIVIL,4,8,7.48,57.1,51.8,80.2,60.7,91.6,13.2,video,slow,"STAAD Pro, AutoCAD, ArcGIS, Python",intermediate,Environmental,Quantity Surveyor,6,3,61.4,0.77,low,68.5,Structural Analysis,09-04-2026
+STU_00607,CIVIL,3,6,7.29,62.8,89.6,69,64.7,68,19.5,reading,medium,"Civil 3D, AutoCAD, Python, SAP2000",intermediate,Environmental,Structural Engineer,3,2,82.5,0.63,low,63.8,Structural Analysis,23-02-2026
+STU_00181,CSE,3,6,9.83,87.9,78.4,82.9,49,81.2,16.5,hands_on,fast,"HTML, Linux, TensorFlow, Python, C++",advanced,Cybersecurity,Cloud Architect,2,0,67.3,0.83,low,73.2,Distributed Systems,12-04-2026
+STU_00302,ELECTRICAL,3,5,7.26,53.3,49.6,61.5,80.5,59.8,2,video,slow,"MATLAB, Python, Verilog, AutoCAD",intermediate,Embedded Systems,Automation Engineer,7,2,50.3,0.78,medium,62.7,Power Electronics,06-04-2026
+STU_00760,ENTC,1,2,5.91,46.3,51.3,64.4,60.1,59.1,8.7,video,slow,"Simulink, Cadence, MATLAB",beginner,Embedded Systems,RF Engineer,3,2,63.9,0.74,high,53.6,Digital Electronics,19-05-2026
+STU_00713,ENTC,2,4,6.09,54.6,58,69.9,44.8,78.3,17.1,video,slow,"Cadence, C, Verilog, Raspberry Pi",beginner,VLSI,Telecom Engineer,6,3,62.8,0.9,low,64.2,Digital Electronics,23-02-2026
+STU_00724,ENTC,3,5,5.95,51.4,56.7,47,83.4,74.9,15.4,video,slow,"VHDL, Cadence, FPGA, Verilog, C",beginner,Embedded Systems,Telecom Engineer,5,5,42.4,0.55,medium,60.2,Digital Electronics,13-04-2026
+STU_00686,ENTC,4,7,5.09,48.5,30.9,50.4,88.3,79.8,12.5,video,medium,"Cadence, C, Simulink, VHDL",beginner,VLSI,RF Engineer,4,6,37.1,0.83,medium,59,Digital Electronics,17-05-2026
+STU_00980,AIML,4,8,8.33,78.8,67.8,75.2,82.9,77.4,15.9,hands_on,medium,"OpenCV, TensorFlow, Scikit-learn",advanced,Data Science,AI Researcher,2,1,72.8,0.52,low,64.2,MLOps & Deployment,22-02-2026
+STU_00518,CIVIL,4,8,7.08,66.3,59.7,75.5,89.6,62.4,4.7,video,slow,"Python, STAAD Pro",intermediate,Geotechnical,Quantity Surveyor,4,1,65.9,0.7,medium,60.8,Structural Analysis,09-01-2026
+STU_00985,AIML,3,6,5.74,44,35.9,47.4,65.1,81.2,15.3,hands_on,medium,Hugging Face,beginner,Data Science,ML Engineer,3,1,34.2,0.8,medium,49.2,Statistics,31-05-2026
+STU_00046,CSE,3,5,7.19,56.2,69.1,62.3,58.5,76.7,8.8,reading,slow,"SQL, Linux, Git, C++, TensorFlow",intermediate,Cybersecurity,Frontend Developer,3,6,57,0.52,low,67.2,System Design,13-06-2026
+STU_00910,AIML,3,5,7.94,66.2,88.3,86,69.9,62.8,7.9,video,fast,"Keras, Hugging Face, OpenCV",intermediate,NLP,ML Engineer,4,5,81.2,0.63,medium,74.6,Deep Learning,13-05-2026
+STU_00158,CSE,2,3,7.82,79.3,63.3,82.2,67.6,58.6,19.8,hands_on,medium,"Kubernetes, Java, CSS",intermediate,Web,Full Stack Developer,4,2,67.6,0.58,medium,66.6,System Design,02-02-2026
+STU_00852,AIML,1,2,7.18,66.9,69.8,64,70.8,66.9,20.4,reading,slow,TensorFlow,intermediate,Deep Learning,NLP Engineer,1,2,60.6,0.87,low,62,Deep Learning,13-04-2026
+STU_00172,CSE,3,6,8.62,64.2,90.1,79.9,66.9,82,15,reading,fast,"Linux, Node.js",advanced,Data Science,Cloud Architect,6,1,85.2,0.63,low,70.9,Distributed Systems,24-06-2026
+STU_00017,CSE,2,4,5.77,59.6,42.2,59.1,73,87.9,23.5,video,medium,HTML,beginner,AI,ML Engineer,6,2,51.2,0.59,medium,56.7,Data Structures,19-01-2026
+STU_00512,CIVIL,3,5,7.04,57.5,43.7,58.9,74.2,98.1,11.1,video,medium,"Python, Revit",intermediate,Construction Management,Project Manager,2,2,37.5,0.82,low,59.1,Structural Analysis,21-05-2026
+STU_00049,CSE,4,7,6.52,50.2,65.1,59.8,50.9,70.2,8.6,video,fast,"Docker, React, TensorFlow, Python",intermediate,Data Science,DevOps Engineer,7,0,75.2,0.83,low,58.4,System Design,01-04-2026
+STU_00972,AIML,3,5,5.63,39,46,54.5,67.2,81.1,8.7,video,slow,"SQL, Keras, PyTorch, OpenCV",beginner,NLP,AI Product Manager,3,1,52.4,0.61,medium,47.9,Statistics,27-04-2026
+STU_00941,AIML,2,3,7.95,63,73.7,82.1,89.7,63.6,11.9,hands_on,medium,"TensorFlow, PyTorch, Pandas",intermediate,AI,Computer Vision Engineer,4,1,69,0.9,medium,67.1,Deep Learning,13-05-2026
+STU_00516,CIVIL,4,8,10,100,93.8,95.1,67.9,79.6,28.6,reading,medium,"Civil 3D, MS Project, ETABS",advanced,Transportation,Structural Engineer,4,0,94.5,0.53,low,77.2,Project Management,08-04-2026
+STU_00953,AIML,2,4,9.14,88.1,100,76,58.2,63.7,16.2,video,medium,"Python, Scikit-learn",advanced,Data Science,NLP Engineer,5,3,89.8,0.68,medium,79.2,MLOps & Deployment,30-01-2026
+STU_00481,MECHANICAL,2,3,7.74,61.4,65.5,72.8,48.8,69.1,17.3,video,medium,"Python, AutoCAD, MATLAB",intermediate,Automotive,Design Engineer,3,1,80.8,0.64,low,61.1,FEA Analysis,06-04-2026
+STU_00284,ELECTRICAL,3,6,4.17,51.9,36.7,39.7,64.4,100,22.1,hands_on,medium,"Raspberry Pi, LabVIEW, Verilog, PLC",beginner,IoT,Automation Engineer,9,6,65,0.68,medium,60.7,Circuit Analysis,02-04-2026
+STU_00719,ENTC,4,7,7.36,75.6,60.4,72,76.2,53.2,24.6,reading,medium,"MATLAB, Arduino",intermediate,Communication,Telecom Engineer,11,7,66.5,0.4,medium,78.3,VLSI Design,10-02-2026
+STU_00878,AIML,1,2,6.91,53.1,65.9,71.4,51.5,73.9,19.7,hands_on,fast,"OpenCV, Docker",intermediate,Computer Vision,ML Engineer,1,2,75,0.67,low,57.8,Deep Learning,07-03-2026
+STU_00226,ELECTRICAL,4,7,7.26,51.5,63,56.3,72.4,88.6,11.9,reading,slow,"Simulink, C, Arduino",intermediate,Embedded Systems,Power Systems Engineer,10,5,30.9,0.73,low,73.2,Power Electronics,12-02-2026
+STU_00027,CSE,1,2,5.59,25.2,40.9,51.3,53,97.6,6.8,video,medium,Java,beginner,Data Science,Backend Developer,2,0,34.7,0.72,medium,43.8,Data Structures,31-03-2026
+STU_00955,AIML,4,7,7.32,76.2,64.2,81.8,66.5,86.1,17.7,video,medium,"PyTorch, Hugging Face, SQL, Keras",intermediate,AI,AI Product Manager,4,0,67.8,0.39,low,60.2,Deep Learning,19-05-2026
+STU_00438,MECHANICAL,3,5,4.22,30.1,40.2,47.8,75.8,49.5,24.2,video,slow,MATLAB,beginner,Design,Design Engineer,8,1,42.3,0.58,high,44.2,Engineering Drawing,19-03-2026
+STU_00952,AIML,3,6,4,37,26.6,32.6,51.8,100,20,video,medium,"R, Pandas, TensorFlow, Scikit-learn, PyTorch",beginner,Computer Vision,Data Scientist,4,5,30.1,0.64,medium,48.9,Statistics,22-05-2026
+STU_00365,MECHANICAL,1,1,6.2,49.6,57.2,53.9,54.6,81.1,15.1,reading,slow,FEA,beginner,Automotive,R&D Engineer,2,0,61.4,0.64,low,49.6,Engineering Drawing,21-06-2026
+STU_00230,ELECTRICAL,4,7,9.9,91.8,83,87.3,74.3,83,21,video,fast,"Arduino, MATLAB, Verilog, Raspberry Pi, Simulink, LabVIEW",advanced,Power Systems,IoT Developer,2,8,93.9,0.47,low,87.4,Advanced Control Systems,10-02-2026
+STU_00038,CSE,3,6,7.19,77,75,82.4,58.8,88.5,14.9,reading,fast,"Node.js, TensorFlow, Docker, Kubernetes, HTML",intermediate,Cloud,DevOps Engineer,1,5,100,0.58,low,70.1,System Design,26-03-2026
+STU_00966,AIML,3,6,8.89,83.4,97,86.8,83.7,85.3,4.8,video,fast,"Python, TensorFlow, OpenCV, Scikit-learn, NumPy",advanced,Computer Vision,AI Product Manager,8,6,100,0.72,low,89,MLOps & Deployment,29-05-2026
+STU_00375,MECHANICAL,4,7,6.08,56.9,56,49.3,65.8,51.9,14.9,hands_on,slow,"Fusion360, ANSYS",beginner,Manufacturing,Design Engineer,8,4,68.4,0.48,medium,60.7,Engineering Drawing,24-02-2026
+STU_00470,MECHANICAL,1,1,6.95,71.4,69,64.4,65.6,84.1,20.4,video,slow,"Fusion360, Creo",intermediate,Automotive,Design Engineer,0,0,69.5,0.63,low,55.4,FEA Analysis,21-05-2026
+STU_00968,AIML,4,8,7.4,59.6,51.8,74.2,85.8,65.7,21.9,hands_on,slow,OpenCV,intermediate,NLP,AI Product Manager,8,8,64.7,0.7,low,78,Deep Learning,23-04-2026
+STU_00851,AIML,4,8,10,100,100,95,64.3,90.6,9.8,video,fast,"NumPy, Docker, TensorFlow, SQL, Keras",advanced,NLP,AI Researcher,10,0,92.3,0.79,low,86.9,MLOps & Deployment,08-06-2026
+STU_00705,ENTC,3,6,8.03,80.2,61.3,84.1,61.3,78.1,13.5,video,medium,"Simulink, Raspberry Pi",advanced,Embedded Systems,Embedded Systems Engineer,1,6,62.5,0.53,low,72.9,Advanced DSP,01-05-2026
+STU_00842,AIML,1,2,7.08,54.3,65.4,60.8,71.5,77.2,14.5,reading,slow,"Scikit-learn, Keras",intermediate,ML,AI Product Manager,0,0,54.7,0.62,low,52.1,Deep Learning,10-03-2026
+STU_00195,CSE,4,8,7.34,71.8,66.2,76,63.6,82.5,13.9,video,medium,"HTML, TensorFlow, Java",intermediate,AI,Cloud Architect,10,6,82.6,0.69,low,80,System Design,07-06-2026
+STU_00855,AIML,4,8,6.11,54.7,60.1,62.6,91.1,79,19.9,video,medium,"R, PyTorch",beginner,Data Science,Data Scientist,5,0,54.8,0.65,low,54.3,Statistics,03-06-2026
+STU_00865,AIML,4,7,9.19,98.4,91.1,93,44.4,51.6,12.9,reading,medium,TensorFlow,advanced,AI,ML Engineer,10,0,96.6,0.53,medium,78.6,MLOps & Deployment,07-06-2026
+STU_00504,CIVIL,1,1,5.52,52.3,51.8,53.5,96.7,100,10.6,reading,medium,"AutoCAD, ArcGIS, MATLAB",beginner,Construction Management,Environmental Engineer,2,1,68.8,0.76,medium,51.5,AutoCAD Basics,01-04-2026
+STU_00970,AIML,2,3,7.64,92.5,70,72.7,58.4,79.5,17.1,reading,medium,"TensorFlow, NumPy, Keras",intermediate,Computer Vision,ML Engineer,2,3,90.4,0.48,low,67.8,Deep Learning,04-06-2026
+STU_00831,AIML,4,7,9.04,81,88.2,94.6,77.6,60.9,23.6,reading,fast,"Scikit-learn, SQL, TensorFlow, OpenCV, MLflow",advanced,Computer Vision,Computer Vision Engineer,12,3,81.5,0.66,medium,85.2,MLOps & Deployment,23-01-2026
+STU_00580,CIVIL,4,7,4,43,42,40.6,66.7,100,12.7,reading,medium,"MATLAB, Civil 3D",beginner,Environmental,Environmental Engineer,3,1,47,0.6,medium,42.7,AutoCAD Basics,02-05-2026
+STU_00969,AIML,3,5,5.99,66.9,51.3,55.6,79.9,55.4,6.4,video,slow,"NumPy, Scikit-learn",beginner,Deep Learning,Data Scientist,7,2,57.8,0.74,high,59.9,Statistics,30-01-2026
+STU_00163,CSE,1,1,6.74,74.1,60,81.8,81,72.6,20.4,video,medium,"HTML, C++",intermediate,AI,ML Engineer,2,1,72.6,0.83,low,61.4,System Design,07-06-2026
+STU_00909,AIML,2,4,7.32,62.3,66.4,75,63.2,100,24,hands_on,medium,"R, Docker, NumPy",intermediate,Computer Vision,AI Researcher,5,3,66.6,0.61,low,67.5,Deep Learning,06-03-2026
+STU_00153,CSE,2,4,9.01,81.5,73.7,82.7,81.1,100,21.7,video,medium,"Java, Docker, Node.js, JavaScript",advanced,Cloud,Full Stack Developer,0,4,74.4,0.53,low,73.2,Distributed Systems,19-05-2026
+STU_00802,AIML,4,8,6.7,59.8,60.1,60,84.1,69.2,10.3,hands_on,medium,"MLflow, Keras",intermediate,ML,Data Scientist,4,1,81.2,0.85,low,59,Deep Learning,09-03-2026
+STU_00994,AIML,3,5,5.69,59.7,47.2,56.8,69.5,81.7,18.3,hands_on,slow,Keras,beginner,ML,AI Researcher,8,1,41.9,0.41,high,54.6,Statistics,10-02-2026
+STU_00756,ENTC,3,5,8.09,57.9,58.6,78.1,71.2,93.8,13.9,hands_on,fast,"LabVIEW, Raspberry Pi, VHDL, C",advanced,Communication,RF Engineer,0,3,56.2,0.67,low,64,Advanced DSP,13-04-2026
+STU_00112,CSE,2,3,6.78,69.1,67.1,65.2,72.4,100,13.7,hands_on,fast,React,intermediate,Cloud,ML Engineer,1,2,69.1,0.86,low,62.5,System Design,21-03-2026
+STU_00227,ELECTRICAL,1,1,7.78,81.4,60.8,78.3,82.3,56.7,15.6,hands_on,medium,"Arduino, MATLAB",intermediate,Embedded Systems,Control Engineer,1,2,68.5,0.69,medium,64.2,Power Electronics,13-05-2026
+STU_00689,ENTC,3,5,7.27,62,65.9,71.1,58.2,60.3,23,video,medium,"VHDL, C, Simulink",intermediate,VLSI,RF Engineer,9,4,60,0.69,medium,71.7,VLSI Design,23-04-2026
+STU_00104,CSE,2,3,6.11,64.3,67.6,59.8,86.9,63.3,6.7,reading,slow,"Git, Docker, JavaScript, Linux",beginner,Data Science,ML Engineer,3,4,66.1,0.86,medium,63.5,Data Structures,26-02-2026
+STU_00422,MECHANICAL,2,4,6.45,67.5,42.6,63.5,74.7,100,11.6,video,slow,GD&T,beginner,Manufacturing,Automotive Engineer,3,2,61.1,0.43,low,56.4,Engineering Drawing,24-03-2026
+STU_00420,MECHANICAL,4,7,7.67,81.2,46.7,56.2,62,91.2,6.2,hands_on,medium,"Fusion360, AutoCAD, Python",intermediate,Thermal,Manufacturing Engineer,0,4,31.3,0.79,low,65.9,FEA Analysis,11-04-2026
+STU_00751,ENTC,2,4,9.63,96.9,91.9,88.2,41.1,80.5,10.1,video,medium,"Cadence, MATLAB",advanced,IoT,RF Engineer,3,4,84.3,0.63,low,82.8,Advanced DSP,24-02-2026
+STU_00587,CIVIL,3,5,9.23,81,65.7,81.7,60.8,70.1,10.5,video,fast,"MATLAB, ETABS",advanced,Transportation,Environmental Engineer,6,1,69.6,0.64,low,72.5,Project Management,21-03-2026
+STU_00781,ENTC,1,2,5.55,46.1,54.4,53.4,61.3,83.1,22.6,video,slow,MATLAB,beginner,IoT,Signal Processing Engineer,1,2,67.7,0.41,medium,47.6,Digital Electronics,02-04-2026
+STU_00673,ENTC,2,3,8.18,76.2,48.6,72,82.4,68.3,12.9,reading,slow,Python,advanced,Signal Processing,VLSI Engineer,3,4,55.2,0.97,low,72.1,Advanced DSP,15-04-2026
+STU_00120,CSE,1,1,6.76,61.8,69.8,57.4,73.3,77.8,16.8,hands_on,medium,"SQL, Linux, Java",intermediate,Cybersecurity,Cloud Architect,2,2,65.2,0.9,low,61.2,System Design,28-03-2026
+STU_00054,CSE,1,2,7.46,74.1,62.5,72,68.6,67.7,12.1,hands_on,fast,Kubernetes,intermediate,AI,Data Analyst,1,0,79.6,0.61,low,57.4,System Design,02-02-2026
+STU_00152,CSE,1,1,5.23,42.1,29.2,49.3,66.5,96.2,17.2,hands_on,medium,React,beginner,Cloud,Full Stack Developer,3,0,30,0.98,medium,47.5,Data Structures,01-02-2026
+STU_00404,MECHANICAL,4,7,7.87,68.7,49.5,74.3,79.5,84.2,12.9,video,fast,"ANSYS, Fusion360, AutoCAD, SolidWorks, CATIA, Python",intermediate,Manufacturing,CAD Designer,8,8,63.9,0.6,low,80.5,FEA Analysis,22-03-2026
+STU_00946,AIML,4,7,6.86,57.4,64.7,69.8,59.2,87.4,14.3,video,fast,"Python, Docker",intermediate,AI,Data Scientist,8,6,74.4,0.67,low,73.7,Deep Learning,24-06-2026
+STU_00208,ELECTRICAL,1,2,8.82,80.2,81.5,77.2,64.2,85.4,20,reading,fast,"Raspberry Pi, C, LabVIEW",advanced,VLSI,Embedded Engineer,0,2,78.2,0.63,low,68.9,Advanced Control Systems,22-05-2026
+STU_00659,ENTC,4,8,6.64,58.5,45.2,73.8,69.2,95.2,12.7,video,slow,"C, Cadence",intermediate,Signal Processing,Embedded Systems Engineer,11,6,50.4,0.74,low,75.8,VLSI Design,16-04-2026
+STU_00844,AIML,3,5,5.83,48.4,60.9,53.5,69.8,79.9,15,reading,slow,"MLflow, NumPy, PyTorch, TensorFlow",beginner,Deep Learning,NLP Engineer,8,0,54,0.78,medium,56,Statistics,09-05-2026
+STU_00763,ENTC,1,1,5.65,46.5,45.6,74,78.1,91.2,16.5,video,slow,"LabVIEW, Simulink, FPGA",beginner,VLSI,Embedded Systems Engineer,2,0,39.3,0.76,medium,50,Digital Electronics,16-03-2026
+STU_00009,CSE,2,4,6.78,73.5,56.5,58,62,89,15.6,reading,slow,"React, SQL, JavaScript, HTML",intermediate,Web,Data Analyst,3,0,57.4,0.78,low,58.1,System Design,13-01-2026
+STU_00808,AIML,4,7,8.62,74.3,71.3,66.7,69.8,77,19.7,video,medium,"Python, Hugging Face, Keras, PyTorch, NumPy, MLflow",advanced,Data Science,AI Researcher,11,8,74.4,0.9,low,90.7,MLOps & Deployment,04-06-2026
+STU_00037,CSE,1,2,8.24,71.9,76.8,79.6,63.2,80.7,14.1,reading,fast,"SQL, React",advanced,Data Science,ML Engineer,3,2,77.1,0.58,low,68,Distributed Systems,18-02-2026
+STU_00453,MECHANICAL,2,3,6.59,61.7,78.4,67.9,81.7,61.3,17.8,reading,slow,CATIA,intermediate,Design,R&D Engineer,2,3,68.8,0.62,medium,60.9,FEA Analysis,11-04-2026
+STU_00652,ENTC,4,7,9.59,82.2,85.2,91.3,59.6,98.3,14.7,hands_on,fast,Simulink,advanced,Signal Processing,RF Engineer,5,5,59.2,0.75,low,86.2,Advanced DSP,13-04-2026
+STU_00254,ELECTRICAL,2,3,7.43,76.5,62.9,71.2,64.5,89.7,18.6,hands_on,slow,C,intermediate,Embedded Systems,Embedded Engineer,2,1,57.7,0.71,low,62.8,Power Electronics,11-01-2026
+STU_00304,ELECTRICAL,3,5,4,31.3,20,30.1,73.4,73.9,14.9,reading,slow,AutoCAD,beginner,VLSI,Power Systems Engineer,6,5,20,0.67,medium,48.1,Circuit Analysis,05-05-2026
+STU_00747,ENTC,1,2,6.08,46.5,44.4,72.7,57.7,74.1,12.2,video,slow,"MATLAB, Python, Arduino",beginner,IoT,Signal Processing Engineer,1,0,50.3,0.79,low,49.5,Digital Electronics,30-01-2026
+STU_00572,CIVIL,2,3,6.82,73.2,70.3,71.1,62.9,83.4,12.7,hands_on,slow,"SAP2000, ETABS, AutoCAD",intermediate,Structural,Site Engineer,1,1,77.1,0.41,low,56.8,Structural Analysis,28-02-2026
+STU_00624,CIVIL,1,2,7.33,67.9,44.5,69.8,79.6,70.4,14.3,hands_on,medium,MATLAB,intermediate,Environmental,Transport Planner,1,2,53.2,0.75,low,59.6,Structural Analysis,02-01-2026
+STU_00733,ENTC,4,8,7.92,70.9,77,79.9,76.5,92.1,16,reading,medium,"MATLAB, Python, Verilog, C, Cadence",intermediate,Embedded Systems,Hardware Engineer,12,2,62.2,0.63,low,77,VLSI Design,27-03-2026
+STU_00892,AIML,1,2,5.43,50,54.6,52.7,73.2,99.2,11.5,video,slow,"MLflow, SQL, Scikit-learn",beginner,ML,ML Engineer,1,2,35.3,0.82,medium,52.7,Statistics,05-04-2026
+STU_00263,ELECTRICAL,3,6,8.29,76.2,89.7,80.4,57.7,94.8,17.5,reading,medium,"AutoCAD, Simulink",advanced,Embedded Systems,VLSI Designer,1,3,77.7,0.63,low,71.4,Advanced Control Systems,14-03-2026
+STU_00611,CIVIL,1,2,6.19,47.1,59.7,51.9,80.8,100,9.7,video,slow,"SAP2000, Civil 3D, MS Project",beginner,Geotechnical,Environmental Engineer,1,1,58.2,0.59,low,50.7,AutoCAD Basics,14-02-2026
+STU_00298,ELECTRICAL,2,4,4.11,25.4,56.2,44.7,69.3,93.2,9.8,hands_on,slow,"AutoCAD, Raspberry Pi",beginner,Power Systems,Embedded Engineer,3,0,47.5,0.73,medium,41.2,Circuit Analysis,24-06-2026
+STU_00415,MECHANICAL,2,3,8.42,77.3,77.4,65.7,36.4,82.7,13.5,video,slow,"Fusion360, MATLAB, AutoCAD, Creo",advanced,Automotive,R&D Engineer,4,1,68.3,0.74,low,68.7,Robotics & Automation,02-01-2026
+STU_00151,CSE,2,3,8,70.1,76.6,77.5,62.6,86.4,18.8,video,slow,"Java, Python",advanced,Web,DevOps Engineer,4,3,75.6,0.92,low,73.4,Distributed Systems,24-05-2026
+STU_00789,ENTC,4,7,4.95,55.5,44.6,48.2,73.7,92,5.7,hands_on,slow,"LabVIEW, Simulink, Arduino",beginner,Communication,Hardware Engineer,1,4,55.3,0.66,medium,52.7,Digital Electronics,15-04-2026
+STU_00641,CIVIL,3,6,7.25,67,75,75.6,84,77,15.5,video,medium,"Python, ArcGIS, Revit, MS Project, AutoCAD",intermediate,Construction Management,Structural Engineer,6,4,68.2,0.73,low,72,Structural Analysis,22-03-2026
+STU_00890,AIML,1,1,6.71,53,49.7,54.6,92.5,84.4,15.5,video,medium,"Pandas, Docker, NumPy",intermediate,Deep Learning,NLP Engineer,0,2,41.9,0.79,low,54.6,Deep Learning,22-03-2026
+STU_00551,CIVIL,4,7,8.21,76.9,61.7,74.2,78.1,65.4,2,video,slow,ETABS,advanced,Transportation,Structural Engineer,0,3,68.7,0.68,low,65.8,Project Management,14-05-2026
+STU_00887,AIML,4,7,7.48,66,52.9,74.7,83.3,81.3,9.8,video,medium,"Python, R",intermediate,NLP,ML Engineer,4,6,65,0.5,low,70.2,Deep Learning,31-01-2026
+STU_00489,MECHANICAL,3,5,8.9,73.1,84.7,86.3,62.3,68.7,22,video,fast,"SolidWorks, Fusion360, ANSYS, AutoCAD, Python",advanced,Automotive,Design Engineer,7,2,83.6,0.8,low,77.2,Robotics & Automation,25-06-2026
+STU_00148,CSE,3,6,8.61,81.9,83.1,79.5,75.8,76.5,16.1,video,medium,"Git, React, TensorFlow",advanced,Cybersecurity,Backend Developer,7,2,72.6,0.63,low,75.5,Distributed Systems,25-04-2026
+STU_00147,CSE,3,6,6.43,61.3,54.4,60.9,75.1,98,16,video,medium,"CSS, Docker, Java, SQL, TensorFlow",beginner,Cybersecurity,Data Analyst,2,4,46.9,0.77,low,62.6,Data Structures,17-03-2026
+STU_00721,ENTC,3,5,7.23,73.6,58.7,56.9,69.9,81.4,21.4,video,slow,Python,intermediate,Embedded Systems,VLSI Engineer,4,3,50.4,0.87,low,67.1,VLSI Design,06-06-2026
+STU_00932,AIML,2,3,9.6,100,93,94.9,49.6,74.6,9,reading,fast,"MLflow, PyTorch, Pandas, Hugging Face",advanced,NLP,ML Engineer,6,3,91.3,0.54,low,83.7,MLOps & Deployment,07-04-2026
+STU_00740,ENTC,2,4,8.95,73.8,80.8,86.6,46,94.7,14.7,reading,fast,"Python, MATLAB, Arduino, Simulink",advanced,Embedded Systems,Embedded Systems Engineer,4,1,84.2,0.9,low,74.4,Advanced DSP,19-03-2026
+STU_00660,ENTC,1,2,6.32,73.5,55.5,50.9,83.9,71.9,11,video,fast,"Arduino, Cadence",beginner,Signal Processing,VLSI Engineer,3,2,42.3,0.96,low,60.8,Digital Electronics,24-05-2026
+STU_00349,ELECTRICAL,1,2,5.77,57.6,59.8,55.4,61.8,96.4,17.3,reading,slow,Simulink,beginner,Control Systems,Automation Engineer,0,1,48.4,0.46,high,48.9,Circuit Analysis,10-04-2026
+STU_00464,MECHANICAL,4,8,4.52,44.9,50.2,39.1,33,84.3,7.9,video,slow,"MATLAB, Fusion360, ANSYS",beginner,Automotive,R&D Engineer,9,0,24.6,0.28,high,45.2,Engineering Drawing,13-05-2026
+STU_00326,ELECTRICAL,2,4,7.99,79.2,84.6,78.6,69.8,67.4,10.4,video,medium,"C, Raspberry Pi, PLC",intermediate,VLSI,Embedded Engineer,4,4,92.7,0.92,low,76.7,Power Electronics,31-01-2026
+STU_00187,CSE,2,3,7.04,69.3,45.5,74.1,48.1,90.4,19.6,reading,fast,"TensorFlow, Java, Node.js",intermediate,Cloud,Frontend Developer,4,1,52.1,0.64,low,60.4,System Design,26-02-2026
+STU_00124,CSE,1,1,5.75,55.9,82.4,53,87.7,98.1,11.2,reading,medium,"Python, Kubernetes",beginner,Cloud,Cloud Architect,2,0,69.5,0.94,medium,55.5,Data Structures,15-06-2026
+STU_00854,AIML,2,4,5.24,55.6,65.6,62.6,76.5,85.7,22.5,hands_on,fast,"Scikit-learn, SQL, NumPy, TensorFlow",beginner,Deep Learning,AI Researcher,4,3,64.6,0.8,medium,59.2,Statistics,24-02-2026
+STU_00609,CIVIL,4,8,9.42,98,89.6,89.6,64,74.3,6.3,hands_on,medium,"STAAD Pro, MS Project, Civil 3D, ETABS, MATLAB",advanced,Construction Management,Quantity Surveyor,5,7,95,0.69,low,90.5,Project Management,08-01-2026
+STU_00144,CSE,3,5,7.71,76.5,63.8,70.4,71.4,75,22,hands_on,medium,"TensorFlow, Git, Node.js, C++",intermediate,Web,ML Engineer,7,0,75.1,0.81,low,66.9,System Design,17-03-2026
+STU_00959,AIML,3,5,8.78,74.7,89.7,97,49.1,82.9,16.9,hands_on,medium,"Python, TensorFlow, Pandas, OpenCV, NumPy",advanced,Deep Learning,Data Scientist,7,3,66.5,0.82,low,81.6,MLOps & Deployment,05-01-2026
+STU_00198,CSE,3,6,7.01,79.2,75.9,75.8,63.3,91.5,18.7,video,fast,"HTML, SQL, CSS, TensorFlow, Python",intermediate,Data Science,Data Analyst,2,5,69.2,0.76,low,72.3,System Design,23-06-2026
+STU_00610,CIVIL,1,2,8.15,74.9,67.5,78.7,76.9,64.3,14.4,reading,slow,AutoCAD,advanced,Geotechnical,Site Engineer,2,1,76,0.59,medium,63.4,Project Management,28-05-2026
+STU_00280,ELECTRICAL,2,3,7.73,70.6,64.7,75.7,57.8,84.9,5.1,hands_on,slow,Verilog,intermediate,IoT,IoT Developer,1,4,66.7,0.75,low,68.6,Power Electronics,18-02-2026
+STU_00294,ELECTRICAL,2,4,8.17,70.9,87.6,86.2,85.7,70.8,12.9,reading,medium,"Arduino, VHDL, Python, LabVIEW",advanced,VLSI,Automation Engineer,2,0,65.2,0.64,low,64.5,Advanced Control Systems,14-06-2026
+STU_00401,MECHANICAL,1,1,5.7,52.2,56.8,44.5,75.1,45.5,10.9,video,slow,"CATIA, Creo, SolidWorks",beginner,Robotics,R&D Engineer,2,0,46.3,0.79,high,47.2,Engineering Drawing,21-05-2026
+STU_00123,CSE,4,7,5.31,52.3,51.3,47.9,66.4,78.5,13.3,hands_on,slow,"Git, Java",beginner,Cybersecurity,DevOps Engineer,10,4,60.1,1,medium,65.6,Data Structures,12-03-2026
+STU_00184,CSE,1,1,8.13,83.2,78.5,73.3,72.3,64.3,14.5,hands_on,fast,C++,advanced,Data Science,Cloud Architect,3,1,78,0.67,medium,67,Distributed Systems,12-05-2026
+STU_00203,ELECTRICAL,2,4,7.17,76.8,52.8,46.8,70.2,99.6,20.2,hands_on,medium,"AutoCAD, C, Raspberry Pi, Python",intermediate,Power Systems,IoT Developer,2,2,60.9,0.63,low,60.3,Power Electronics,08-04-2026
+STU_00439,MECHANICAL,1,1,7.29,62,69.3,65.1,63.1,69.8,6.8,hands_on,medium,"AutoCAD, MATLAB",intermediate,Design,Robotics Engineer,1,0,66.9,0.79,low,57,FEA Analysis,10-01-2026
+STU_00247,ELECTRICAL,4,7,7.34,70,53.8,74.2,78.6,68.8,14.2,reading,slow,"Raspberry Pi, Arduino, C, MATLAB",intermediate,Power Systems,VLSI Designer,1,2,72.8,0.67,low,60.5,Power Electronics,01-06-2026
+STU_00416,MECHANICAL,3,6,7.25,64.8,56.6,73,65.4,84.3,11.6,video,slow,"CATIA, ANSYS, Creo, Fusion360",intermediate,Automotive,Manufacturing Engineer,4,0,58.3,0.71,low,59.7,FEA Analysis,19-04-2026
+STU_00933,AIML,4,8,6.2,59,42.1,50.1,72.3,68.4,19.4,reading,medium,"Keras, Pandas, PyTorch, NumPy, OpenCV, SQL",beginner,AI,ML Engineer,0,2,52.7,0.79,low,52,Statistics,01-03-2026
+STU_00766,ENTC,2,4,8.54,81,86.4,91.1,64,96.2,3.3,video,fast,"C, MATLAB, Python, Arduino",advanced,Embedded Systems,Hardware Engineer,3,1,93.8,0.57,low,71,Advanced DSP,03-06-2026
+STU_00907,AIML,4,7,6.86,66.7,55.6,68.7,63.6,67.2,16.9,video,fast,PyTorch,intermediate,Data Science,ML Engineer,9,5,78.6,0.81,low,73.5,Deep Learning,02-05-2026
+STU_00836,AIML,1,2,4.57,45.8,50.1,59.7,79.5,77.3,9.5,reading,medium,Docker,beginner,ML,NLP Engineer,1,2,46.2,0.61,medium,46.5,Statistics,16-05-2026
+STU_00888,AIML,1,1,8.61,66.7,77.9,86.1,64,74.7,7.9,video,fast,"Scikit-learn, OpenCV",advanced,AI,AI Researcher,0,2,82.6,0.6,low,66,MLOps & Deployment,28-05-2026
+STU_00130,CSE,1,1,8.33,70.8,79.2,73.4,66.8,89,12.5,reading,medium,"C++, HTML",advanced,Cloud,Cloud Architect,3,0,77.1,0.75,low,65.8,Distributed Systems,27-02-2026
+STU_00638,CIVIL,1,2,6.56,70.1,73.9,61.9,81.2,82.3,14.3,hands_on,medium,"SAP2000, Revit, Civil 3D",intermediate,Construction Management,Site Engineer,0,1,77.7,0.71,low,57,Structural Analysis,29-04-2026
+STU_00403,MECHANICAL,3,5,9.83,82.7,100,94.8,64.2,68.6,12.7,video,fast,"FEA, CATIA",advanced,Thermal,CAD Designer,4,6,100,0.82,low,89,Robotics & Automation,02-03-2026
+STU_00785,ENTC,4,8,6.77,69.3,60.1,77.2,85.6,67.3,14.3,video,medium,"Python, MATLAB, Arduino",intermediate,Communication,RF Engineer,1,6,62.4,0.65,low,67.3,VLSI Design,26-02-2026
+STU_00771,ENTC,4,8,8,73.1,88.3,75,64.4,96.9,13.8,reading,fast,"Python, MATLAB, Arduino, Simulink",advanced,VLSI,Hardware Engineer,10,0,71.5,0.57,low,71.8,Advanced DSP,03-04-2026
+STU_00736,ENTC,1,2,5.66,47.2,63.1,62.4,78.4,81.7,12.8,video,medium,MATLAB,beginner,Embedded Systems,Embedded Systems Engineer,0,0,45.6,0.99,medium,50.6,Digital Electronics,03-06-2026
+STU_00914,AIML,1,1,9.43,85.3,86,74.6,61.6,75.7,19.3,hands_on,fast,"Pandas, TensorFlow",advanced,AI,NLP Engineer,1,1,75.9,0.82,low,72.1,MLOps & Deployment,24-06-2026
+STU_00220,ELECTRICAL,2,4,4.74,57.2,27.4,44.4,60.1,83.1,14.1,reading,slow,"VHDL, Raspberry Pi, LabVIEW",beginner,Power Systems,Embedded Engineer,1,3,36.6,0.77,medium,48.8,Circuit Analysis,12-03-2026
+STU_00642,CIVIL,1,1,7.63,57.2,74.9,76.1,59.8,62.6,21.4,hands_on,medium,"STAAD Pro, ArcGIS",intermediate,Construction Management,Quantity Surveyor,2,1,74.3,0.67,medium,60.4,Structural Analysis,22-04-2026
+STU_00916,AIML,3,6,8.06,82.8,80.6,74.8,62.4,81.8,16.9,video,fast,"NumPy, Hugging Face, Python, MLflow",advanced,Deep Learning,Data Scientist,5,2,93.4,0.88,low,74,MLOps & Deployment,09-05-2026
+STU_00753,ENTC,2,4,8,81.2,84.3,81.3,58.5,90.2,12,video,fast,"Verilog, C, VHDL",advanced,IoT,Embedded Systems Engineer,3,3,67.4,0.39,low,70.2,Advanced DSP,22-06-2026
+STU_00807,AIML,1,2,7.2,54.6,76.5,62.4,69.1,92,18.6,reading,medium,"R, Pandas",intermediate,Computer Vision,ML Engineer,3,0,64.8,0.65,low,57.8,Deep Learning,06-03-2026
+STU_00920,AIML,4,8,5.05,55.9,54.4,45.8,49.6,96.4,21.1,video,medium,"TensorFlow, PyTorch, Keras, R",beginner,Data Science,AI Researcher,8,5,27.2,0.63,medium,62.7,Statistics,30-04-2026
+STU_00625,CIVIL,2,3,6.39,72.4,71,59.5,74,84.4,17.2,hands_on,medium,"STAAD Pro, MS Project, AutoCAD, SAP2000",beginner,Structural,Environmental Engineer,2,4,50.7,0.85,low,65.8,AutoCAD Basics,28-01-2026
+STU_00875,AIML,1,2,6.33,54.8,62.6,70.1,59.7,76.8,12.6,video,slow,PyTorch,beginner,Deep Learning,AI Researcher,1,0,43,0.65,low,51.8,Statistics,20-01-2026
+STU_00761,ENTC,2,4,6.65,66.9,54.6,67.2,59.2,67.2,10.8,video,slow,Verilog,intermediate,Embedded Systems,Hardware Engineer,0,1,59.1,0.69,low,54.4,VLSI Design,25-03-2026
+STU_00387,MECHANICAL,3,5,6.09,58.2,56.1,57.6,59.3,81.8,22.3,reading,fast,CATIA,beginner,Automotive,CAD Designer,2,0,58.7,0.85,low,53,Engineering Drawing,24-02-2026
+STU_00973,AIML,1,2,6.58,61,60.4,56.9,64.4,78,7.1,video,medium,"MLflow, R, TensorFlow",intermediate,ML,ML Engineer,3,0,54.8,0.76,low,55.1,Deep Learning,12-02-2026
+STU_00510,CIVIL,4,7,4.06,26.6,54.7,38.9,63.8,88.7,8.4,video,medium,"Revit, Civil 3D, MATLAB, Python, SAP2000",beginner,Transportation,Transport Planner,6,0,32.4,0.71,medium,43.1,AutoCAD Basics,15-03-2026
+STU_00268,ELECTRICAL,1,1,6.13,56.6,49.2,49.5,44.4,82.2,6.2,reading,slow,"VHDL, Verilog",beginner,VLSI,Automation Engineer,2,1,52.7,0.66,low,51.5,Circuit Analysis,26-04-2026
+STU_00820,AIML,2,3,7.78,73.5,75,76.8,80,85.7,24.4,hands_on,fast,"Python, Pandas, PyTorch",intermediate,ML,NLP Engineer,5,4,97.2,0.71,low,73.9,Deep Learning,18-02-2026
+STU_00442,MECHANICAL,3,5,5.98,46.5,30,58.4,75.3,81.1,4.3,video,medium,"FEA, AutoCAD",beginner,Automotive,Design Engineer,4,4,41.5,0.37,high,53.5,Engineering Drawing,11-01-2026
+STU_00497,MECHANICAL,1,2,6.21,59.2,63.3,57.6,65.2,66.7,19.6,reading,slow,MATLAB,beginner,Thermal,R&D Engineer,0,0,57.1,0.92,low,52.1,Engineering Drawing,24-05-2026
+STU_00113,CSE,3,5,9.01,86.7,70.2,95,54.2,81.6,10.2,video,medium,"Node.js, SQL, Java, C++, Python",advanced,AI,Full Stack Developer,8,1,83.3,0.75,low,78.1,Distributed Systems,07-04-2026
+STU_00692,ENTC,4,8,4.24,27.9,45,42.8,52.6,64.9,26.8,reading,slow,"FPGA, Raspberry Pi, VHDL, Cadence, Arduino",beginner,Embedded Systems,Telecom Engineer,9,1,56.1,0.7,high,46.9,Digital Electronics,28-03-2026
+STU_00233,ELECTRICAL,4,8,7.89,75.3,88.3,73.6,76,64.9,12.1,video,medium,"Raspberry Pi, Verilog, Python, Simulink, VHDL",intermediate,Embedded Systems,Control Engineer,5,7,86,0.83,medium,81.7,Power Electronics,08-06-2026
+STU_00870,AIML,4,8,7.83,76.9,71.5,74.4,78.9,100,7,reading,medium,Docker,intermediate,Computer Vision,NLP Engineer,2,6,73.2,0.52,low,73.8,Deep Learning,14-02-2026
+STU_00608,CIVIL,2,3,7.41,75.1,78.2,87.6,58.8,62.7,9.5,reading,medium,"AutoCAD, ETABS, STAAD Pro, Civil 3D",intermediate,Geotechnical,Environmental Engineer,5,3,66.9,0.9,medium,73.2,Structural Analysis,27-03-2026
+STU_00672,ENTC,3,5,9.04,92.6,83.9,69.3,73.5,90.6,13.6,video,fast,"Python, LabVIEW, Verilog",advanced,Signal Processing,Embedded Systems Engineer,3,6,99.4,0.83,low,84.2,Advanced DSP,02-06-2026
+STU_00374,MECHANICAL,3,6,8.04,61.7,79.3,85.4,66.5,72.5,13.2,video,fast,"SolidWorks, GD&T, MATLAB, CATIA, FEA",advanced,Design,Automotive Engineer,5,6,71.8,0.5,low,75.5,Robotics & Automation,30-03-2026
+STU_00982,AIML,4,7,5.94,59.6,67.8,57.6,70.5,79.4,14,reading,fast,"TensorFlow, MLflow, Docker",beginner,NLP,NLP Engineer,7,4,50.8,0.87,medium,67,Statistics,23-01-2026
+STU_00843,AIML,1,2,7.71,64.5,60.6,75.6,67.6,88,9.5,reading,slow,Python,intermediate,Deep Learning,ML Engineer,2,0,49.1,0.62,low,59,Deep Learning,02-04-2026
+STU_00234,ELECTRICAL,2,3,6.54,48.4,57,68.8,74.9,84,14.2,hands_on,slow,"Verilog, Arduino",intermediate,Power Systems,Control Engineer,0,1,58.1,0.6,low,51.7,Power Electronics,06-04-2026
+STU_00786,ENTC,4,8,9.91,97.9,100,90,57.7,63.5,9.6,hands_on,fast,"Python, Raspberry Pi, Cadence, Verilog, FPGA",advanced,Communication,Hardware Engineer,9,4,67.5,0.78,medium,91.4,Advanced DSP,22-05-2026
+STU_00677,ENTC,2,3,8.17,79.7,94,64.4,73,100,15.4,video,medium,Python,advanced,Signal Processing,Telecom Engineer,5,0,95.9,0.61,low,68.4,Advanced DSP,05-02-2026
+STU_00318,ELECTRICAL,2,4,5.76,40.3,58.6,45.8,59,60.4,11.5,video,slow,"Verilog, MATLAB",beginner,Embedded Systems,VLSI Designer,2,1,58,0.78,high,48.6,Circuit Analysis,13-02-2026
+STU_00649,CIVIL,1,2,7.43,68.3,72.1,82.3,98,75.3,7,reading,fast,"SAP2000, ETABS",intermediate,Geotechnical,Transport Planner,3,2,78.3,0.9,low,67.7,Structural Analysis,26-01-2026
+STU_00411,MECHANICAL,1,2,4.52,53.3,51.4,44.1,70.9,74.5,20.8,hands_on,slow,SolidWorks,beginner,Robotics,Robotics Engineer,1,0,47.6,0.73,medium,43.1,Engineering Drawing,17-06-2026
+STU_00899,AIML,2,4,6.95,59.6,68.7,60.8,88,69.9,10.9,video,medium,"OpenCV, Hugging Face, TensorFlow",intermediate,ML,NLP Engineer,0,0,78.3,0.63,low,52.5,Deep Learning,03-03-2026
+STU_00710,ENTC,3,6,6.79,46.2,69.8,64.6,47.4,100,13.7,video,medium,"Simulink, FPGA, Verilog, Python, Raspberry Pi",intermediate,Signal Processing,RF Engineer,1,2,51.4,0.49,low,55.6,VLSI Design,10-01-2026
+STU_00359,MECHANICAL,1,2,10,100,84.6,99.4,52.5,69.7,9.4,video,fast,FEA,advanced,Manufacturing,R&D Engineer,3,1,100,0.64,low,78.3,Robotics & Automation,26-04-2026
+STU_00259,ELECTRICAL,2,3,7.67,70.2,82.8,80.3,60.5,62.2,13,video,medium,"Arduino, MATLAB, Verilog",intermediate,VLSI,Control Engineer,4,0,69.8,0.69,medium,63.9,Power Electronics,09-03-2026
+STU_00745,ENTC,3,6,10,92.2,99.4,81,86,87.3,11.6,video,fast,LabVIEW,advanced,IoT,Embedded Systems Engineer,3,6,100,0.66,low,87.8,Advanced DSP,22-04-2026
+STU_00628,CIVIL,3,6,6.68,58.8,48.7,58.7,69,88.9,13.1,video,slow,"STAAD Pro, AutoCAD, Revit, Python",intermediate,Geotechnical,Environmental Engineer,4,5,43.3,0.71,low,65.1,Structural Analysis,17-06-2026
+STU_00633,CIVIL,1,2,8.85,80.4,96.6,82.1,51,71.8,17.1,reading,fast,"Python, ETABS",advanced,Environmental,Project Manager,0,2,100,0.72,low,71.3,Project Management,05-01-2026
+STU_00283,ELECTRICAL,2,4,6.84,60.4,46.8,62.4,88.4,93,13.7,hands_on,fast,Verilog,intermediate,VLSI,IoT Developer,0,2,66,0.65,low,55.6,Power Electronics,19-03-2026
+STU_00377,MECHANICAL,4,7,7.48,63.3,78.1,73.4,68.2,66.3,20.5,video,medium,"AutoCAD, CATIA, FEA, SolidWorks",intermediate,Design,Robotics Engineer,2,2,78.2,0.62,low,62.6,FEA Analysis,11-06-2026
+STU_00385,MECHANICAL,1,2,5.87,63.6,42.1,69,77.9,91.1,11.7,video,slow,"GD&T, Creo",beginner,Design,R&D Engineer,2,2,56.7,0.49,medium,53.7,Engineering Drawing,12-04-2026
+STU_00225,ELECTRICAL,4,7,7.33,82.4,50.9,79.9,69.3,67.2,7.3,video,medium,"Raspberry Pi, PLC, Python",intermediate,VLSI,Embedded Engineer,7,7,69.2,0.84,low,80.2,Power Electronics,30-05-2026
+STU_00954,AIML,1,1,8.58,64.9,71.2,84.9,62.4,68.4,19.1,hands_on,medium,"SQL, Pandas, TensorFlow",advanced,AI,AI Researcher,3,1,60.8,0.65,low,66,MLOps & Deployment,05-01-2026
+STU_00815,AIML,1,2,5.83,44,50.9,65.1,67.7,85.5,22.3,video,slow,"Python, Hugging Face",beginner,ML,AI Researcher,1,1,56,0.62,medium,49.2,Statistics,14-01-2026
+STU_00473,MECHANICAL,3,5,8.67,80.3,77.1,81.5,30,80.5,11.6,video,fast,Creo,advanced,Design,Design Engineer,4,3,95.6,0.7,low,74.9,Robotics & Automation,04-02-2026
+STU_00348,ELECTRICAL,2,3,6.84,64,53,60.6,52.6,89.7,3.5,reading,medium,VHDL,intermediate,Power Systems,IoT Developer,0,2,70.7,0.91,low,59.1,Power Electronics,26-04-2026
+STU_00506,CIVIL,3,6,8.2,78.7,73.2,69.4,54.5,86.5,14.1,video,medium,"STAAD Pro, ETABS, MATLAB, Python, ArcGIS",advanced,Environmental,Project Manager,4,0,72.4,0.64,low,65.4,Project Management,29-01-2026
+STU_00640,CIVIL,2,4,4.09,23.2,29.2,31.6,77.7,79.4,7.6,video,medium,"AutoCAD, MS Project, Python, ArcGIS",beginner,Geotechnical,Environmental Engineer,6,3,36.8,0.48,high,42.6,AutoCAD Basics,29-05-2026
+STU_00988,AIML,2,3,6.72,63.3,79.8,70.1,67.7,100,7.2,video,slow,"Pandas, Scikit-learn",intermediate,Deep Learning,AI Product Manager,3,3,60,0.96,low,68.2,Deep Learning,11-06-2026
+STU_00929,AIML,4,7,8.75,75.4,89.2,85.5,37.7,83.1,16,reading,fast,"Docker, TensorFlow, R, SQL, OpenCV, PyTorch",advanced,AI,AI Researcher,7,1,83.6,0.83,low,76.5,MLOps & Deployment,25-05-2026
+STU_00906,AIML,3,6,7.29,70.8,68,61.1,59.7,75.8,13.4,video,slow,"PyTorch, NumPy",intermediate,NLP,Data Scientist,0,5,51.8,0.87,low,67.9,Deep Learning,02-05-2026
+STU_00620,CIVIL,4,7,8.3,75.9,90.8,64.3,66.2,60.8,11.6,hands_on,fast,"MATLAB, Civil 3D, SAP2000",advanced,Environmental,Structural Engineer,5,0,74,0.65,medium,66.3,Project Management,02-02-2026
+STU_00856,AIML,4,8,4.78,49.3,45.1,53.7,70.2,73.8,24.7,hands_on,slow,"R, Scikit-learn, Python, MLflow",beginner,AI,AI Product Manager,6,4,48.4,0.87,medium,58,Statistics,06-03-2026
+STU_00804,AIML,2,4,6.83,70.1,66.6,58.5,91.8,59.4,7,video,medium,"Scikit-learn, PyTorch, SQL",intermediate,AI,Computer Vision Engineer,1,0,64.2,1,medium,57.5,Deep Learning,14-01-2026
+STU_00646,CIVIL,3,5,6.88,52.1,54.7,52.4,55.9,63.8,19,video,slow,"AutoCAD, STAAD Pro, MS Project, Revit, Python",intermediate,Construction Management,Site Engineer,1,4,46.1,0.72,medium,58.6,Structural Analysis,27-02-2026
+STU_00847,AIML,3,5,5.23,57.4,42.7,62.7,63.4,85.2,21,video,medium,"Python, MLflow, Hugging Face, SQL",beginner,ML,Data Scientist,9,4,42.2,0.62,medium,62.3,Statistics,20-01-2026
+STU_00557,CIVIL,4,7,5.42,44.3,56.8,51.5,76.3,91.1,17.5,hands_on,medium,"SAP2000, ArcGIS, MS Project, MATLAB, AutoCAD",beginner,Geotechnical,Structural Engineer,2,8,53.6,0.55,medium,61.8,AutoCAD Basics,30-01-2026
+STU_00958,AIML,4,8,6.27,55.4,31.9,64.2,57.9,58.7,17.8,video,slow,"Pandas, TensorFlow, Scikit-learn, Keras, Docker, NumPy",beginner,Computer Vision,NLP Engineer,0,4,39.7,0.65,medium,54.2,Statistics,03-04-2026
+STU_00578,CIVIL,4,7,9.78,98.9,85,97.5,52.4,83.4,12.2,video,fast,MS Project,advanced,Structural,Environmental Engineer,1,8,94.1,0.8,low,91.6,Project Management,04-02-2026
+STU_00796,ENTC,1,2,5.17,41.6,29.9,55.2,93.2,77.5,24.8,video,medium,MATLAB,beginner,Communication,Embedded Systems Engineer,3,1,43.1,0.64,medium,45.5,Digital Electronics,06-04-2026
+STU_00086,CSE,3,6,5.9,50.6,67.5,67.6,61.2,68,16.4,reading,medium,Docker,beginner,AI,DevOps Engineer,2,5,56.4,0.79,medium,62.1,Data Structures,18-03-2026
+STU_00243,ELECTRICAL,3,5,8.92,78.9,80.3,72,74.2,84.9,13.7,video,fast,"MATLAB, Arduino, LabVIEW, Verilog, Python",advanced,Embedded Systems,IoT Developer,6,1,88.3,0.65,low,72.6,Advanced Control Systems,20-04-2026
+STU_00699,ENTC,2,4,5.42,43.1,38.6,38.5,61.3,61.2,24.5,video,medium,"LabVIEW, Arduino, FPGA",beginner,VLSI,RF Engineer,2,0,39.8,0.69,high,42.4,Digital Electronics,19-01-2026
+STU_00160,CSE,1,2,4.52,52.4,58,34.4,55.9,85.4,24.3,hands_on,medium,"Node.js, HTML",beginner,Data Science,DevOps Engineer,0,1,48.5,0.59,medium,42.8,Data Structures,10-06-2026
+STU_00525,CIVIL,1,1,6.59,69.5,70,72.3,67.8,70.8,6.2,video,fast,"MATLAB, ArcGIS, SAP2000",intermediate,Construction Management,Site Engineer,0,0,78.8,0.76,low,55.6,Structural Analysis,06-02-2026
+STU_00036,CSE,3,6,7.91,76.5,68.1,71.5,56,77.8,12.6,hands_on,medium,"SQL, Node.js, Linux, JavaScript, Python",intermediate,AI,Frontend Developer,2,4,75.3,0.58,low,68.9,System Design,09-03-2026
+STU_00541,CIVIL,2,3,5.1,51.5,48.1,43.2,68.1,59.6,19.8,video,slow,"Python, AutoCAD",beginner,Geotechnical,Structural Engineer,0,3,45.5,0.87,high,49.8,AutoCAD Basics,10-05-2026
+STU_00171,CSE,3,5,7.67,75.3,81.4,75.1,65.1,86.1,23.5,hands_on,fast,SQL,intermediate,Data Science,Frontend Developer,0,4,75.9,0.55,low,67.8,System Design,02-05-2026
+STU_00655,ENTC,4,7,6.62,55.2,67.4,71.8,63.6,59,9.9,hands_on,slow,"Arduino, Python, Verilog, VHDL",intermediate,IoT,VLSI Engineer,6,2,68.7,0.79,medium,62.9,VLSI Design,14-05-2026
+STU_00891,AIML,4,8,6.89,55.4,64.9,62.3,58.8,86.8,6.3,video,slow,"R, Hugging Face, TensorFlow, NumPy",intermediate,Computer Vision,ML Engineer,0,3,66.5,0.8,low,60,Deep Learning,13-01-2026
+STU_00858,AIML,2,3,6.04,57.5,66.3,55.2,72.9,78.2,9.1,video,medium,"NumPy, Pandas, PyTorch, Scikit-learn",beginner,Deep Learning,NLP Engineer,3,3,37.1,0.76,low,59.4,Statistics,18-05-2026
+STU_00848,AIML,2,3,7.35,58.6,57.9,69.2,61.1,79.8,6.2,video,medium,"Keras, TensorFlow, R",intermediate,AI,NLP Engineer,2,1,84,0.5,low,56.5,Deep Learning,17-03-2026
+STU_00945,AIML,1,1,4.29,30.8,39.4,50.7,47.1,68.4,11.2,hands_on,slow,TensorFlow,beginner,AI,NLP Engineer,1,2,36.5,0.81,medium,43,Statistics,31-03-2026
+STU_00734,ENTC,2,3,10,100,100,100,71.6,77.6,5.3,hands_on,medium,C,advanced,Signal Processing,Signal Processing Engineer,4,3,100,0.88,low,87.7,Advanced DSP,08-04-2026
+STU_00096,CSE,4,7,6.74,51.4,75.8,62.8,81.4,82.1,16.3,video,medium,React,intermediate,Data Science,Frontend Developer,9,3,69,0.77,low,68.6,System Design,15-06-2026
+STU_00564,CIVIL,3,5,6.15,55.1,56.9,50.4,76.5,100,9,video,medium,"AutoCAD, Python",beginner,Transportation,Project Manager,4,5,50.7,0.73,low,63.7,AutoCAD Basics,12-06-2026
+STU_00241,ELECTRICAL,2,3,5.97,49.8,51.5,67.9,84.1,62.4,18.1,hands_on,medium,"Simulink, Arduino, PLC",beginner,VLSI,Embedded Engineer,2,1,64.5,0.53,high,49.7,Circuit Analysis,03-02-2026
+STU_00743,ENTC,2,4,6.35,49.5,68.9,48,74.5,74.1,8.1,video,medium,"Python, LabVIEW, Simulink, Cadence",beginner,Signal Processing,VLSI Engineer,1,3,57.5,0.47,low,53.6,Digital Electronics,20-02-2026
+STU_00575,CIVIL,2,4,7.21,70.2,55.4,59.7,72.4,73.4,15,video,medium,SAP2000,intermediate,Environmental,Transport Planner,2,2,61.6,0.55,low,58.8,Structural Analysis,11-02-2026
+STU_00691,ENTC,4,8,8.44,82.6,74.5,78.6,71.5,64,12.2,video,medium,Verilog,advanced,Signal Processing,Signal Processing Engineer,0,4,70,0.57,medium,69.9,Advanced DSP,08-04-2026
+STU_00461,MECHANICAL,4,8,6.96,74.8,74.9,56.1,65,73.9,16.4,video,medium,"AutoCAD, MATLAB, Creo, SolidWorks",intermediate,Manufacturing,Manufacturing Engineer,1,2,75.5,0.57,low,59.6,FEA Analysis,23-04-2026
+STU_00554,CIVIL,3,6,8.71,94.9,86.5,85.3,98,65.3,12.2,hands_on,medium,"SAP2000, Revit",advanced,Structural,Structural Engineer,5,4,76.6,0.84,low,82.2,Project Management,02-02-2026
+STU_00889,AIML,1,1,4,40.5,28.8,46.8,73.1,82.1,13.4,video,medium,"Python, Keras",beginner,Computer Vision,ML Engineer,2,2,38,0.66,medium,42.3,Statistics,05-01-2026
+STU_00207,ELECTRICAL,1,2,8.24,80.9,76.7,81.6,61,48.7,13.3,hands_on,fast,"MATLAB, Raspberry Pi, Python",advanced,Power Systems,Automation Engineer,1,0,94,0.84,medium,64.5,Advanced Control Systems,08-02-2026
+STU_00393,MECHANICAL,2,3,9.85,90.1,76.7,93,64,89.5,16.3,hands_on,fast,"ANSYS, Creo, SolidWorks",advanced,Design,Design Engineer,4,2,74.8,0.73,low,79.8,Robotics & Automation,29-03-2026
+STU_00795,ENTC,4,7,4.13,23.9,39.9,40.3,56.7,91.5,18,video,slow,"MATLAB, LabVIEW, C",beginner,Signal Processing,RF Engineer,6,7,44.5,0.7,medium,55.6,Digital Electronics,20-02-2026
+STU_00398,MECHANICAL,2,4,6.07,61.8,59.9,63.5,70.3,84.1,21.2,video,medium,"ANSYS, SolidWorks, GD&T",beginner,Thermal,CAD Designer,5,3,67.4,0.54,low,60.4,Engineering Drawing,07-06-2026
+STU_00767,ENTC,3,6,9.1,80.2,92.2,93.8,75.7,65.6,11.6,reading,medium,Raspberry Pi,advanced,Communication,VLSI Engineer,8,5,88.7,0.69,low,86.1,Advanced DSP,01-02-2026
+STU_00849,AIML,2,4,6.51,75.5,46.9,76.1,77.1,83,9.1,video,medium,TensorFlow,intermediate,ML,AI Product Manager,6,3,71.9,0.59,low,65.2,Deep Learning,08-03-2026
+STU_00218,ELECTRICAL,3,5,8.46,77.3,81.3,76,93.1,58.7,14.9,video,fast,"LabVIEW, Verilog, VHDL",advanced,Embedded Systems,Power Systems Engineer,1,1,98.4,0.7,medium,65.6,Advanced Control Systems,21-04-2026
+STU_00005,CSE,2,4,8.16,75.2,73.1,67.7,59.4,72.5,19.3,video,medium,"Java, HTML, Kubernetes",advanced,Cybersecurity,Frontend Developer,3,2,75.4,0.44,low,64.9,Distributed Systems,11-02-2026
+STU_00769,ENTC,1,2,7.56,71.3,88.4,82,78.8,72,16.7,hands_on,medium,"FPGA, MATLAB",intermediate,Signal Processing,Signal Processing Engineer,3,1,78.2,0.67,low,65.7,VLSI Design,19-04-2026
+STU_00643,CIVIL,1,2,5.05,58.4,49.3,46.1,74.1,68.2,21.5,video,slow,"ArcGIS, Revit",beginner,Construction Management,Site Engineer,2,2,64.8,0.63,medium,49.2,AutoCAD Basics,18-06-2026
+STU_00930,AIML,4,8,6.09,42.4,59,70.6,56.1,68.9,10.4,reading,medium,"Hugging Face, OpenCV, R, Python, NumPy, PyTorch",beginner,NLP,AI Product Manager,7,4,58.6,0.54,low,61.4,Statistics,03-01-2026
+STU_00613,CIVIL,2,4,6.87,57.2,65.4,76,58.7,92.1,21.5,hands_on,medium,"AutoCAD, Civil 3D",intermediate,Construction Management,Environmental Engineer,4,2,58,0.48,low,60.7,Structural Analysis,08-02-2026
+STU_00739,ENTC,4,8,8.52,76.5,71,79.2,71.8,74.2,15.6,video,fast,"VHDL, MATLAB",advanced,VLSI,Embedded Systems Engineer,1,2,80,0.82,low,69,Advanced DSP,01-06-2026
+STU_00547,CIVIL,2,3,7.14,73.2,57,52.7,67.7,81.5,15.2,video,medium,"Python, Revit, MATLAB, SAP2000",intermediate,Environmental,Project Manager,4,3,57.7,0.72,low,64.6,Structural Analysis,12-03-2026
+STU_00726,ENTC,2,3,7.28,78.5,79.7,77.1,89.8,77,17.2,video,medium,"MATLAB, VHDL",intermediate,IoT,RF Engineer,1,2,72.6,1,low,68.1,VLSI Design,01-02-2026
+STU_00684,ENTC,4,8,7.44,62.4,72.7,76.3,53.9,89.1,5.1,reading,slow,"FPGA, Raspberry Pi, MATLAB, Verilog, Python",intermediate,VLSI,Hardware Engineer,1,2,64.7,0.66,low,62.6,VLSI Design,08-03-2026
+STU_00099,CSE,1,1,8.31,69.1,76.3,78.8,54.1,96,18.4,reading,fast,"Python, TensorFlow",advanced,Cloud,Backend Developer,3,1,72.5,0.7,low,67.6,Distributed Systems,02-03-2026
+STU_00805,AIML,4,7,6.64,50.4,71.4,70.6,77.5,70.4,10.5,reading,slow,"Scikit-learn, NumPy",intermediate,NLP,NLP Engineer,0,8,51.2,0.71,low,68.3,Deep Learning,20-04-2026
+STU_00728,ENTC,1,2,4.49,46.5,37,51.3,59.6,65.3,13.7,video,slow,Raspberry Pi,beginner,Signal Processing,RF Engineer,3,0,44.1,0.82,medium,43.7,Digital Electronics,05-03-2026
+STU_00574,CIVIL,1,2,6.8,71,60.9,60.8,64.6,85,21.1,video,fast,STAAD Pro,intermediate,Environmental,Quantity Surveyor,0,0,58,0.71,low,54.6,Structural Analysis,01-02-2026
+STU_00407,MECHANICAL,4,8,8.21,68.6,79.4,71.3,60.4,80.3,15.5,video,slow,"CATIA, GD&T, ANSYS, Creo, Fusion360",advanced,Robotics,R&D Engineer,10,8,61.2,0.86,low,88.6,Robotics & Automation,05-05-2026
+STU_00503,CIVIL,4,8,6.69,62.6,48.1,82.1,53.2,65.6,11.8,video,slow,"ArcGIS, MATLAB, STAAD Pro",intermediate,Construction Management,Transport Planner,1,3,77.1,0.7,low,59.8,Structural Analysis,01-05-2026
+STU_00048,CSE,1,2,5.9,48.8,74.5,74.4,65,84.9,15.6,video,medium,TensorFlow,beginner,Web,ML Engineer,3,1,96.7,0.87,medium,57.9,Data Structures,26-03-2026
+STU_00033,CSE,2,4,7.32,59.9,87.4,61.4,53.4,91.9,18,video,slow,"React, TensorFlow, C++, HTML",intermediate,Web,Cloud Architect,6,1,75.8,0.79,low,66.3,System Design,16-04-2026
+STU_00780,ENTC,1,1,6.93,59.3,62.2,69.2,82.3,61.9,12.4,reading,medium,"Cadence, C, Simulink",intermediate,Communication,Signal Processing Engineer,1,2,65,0.42,medium,55.1,VLSI Design,26-01-2026
+STU_00840,AIML,2,4,7.56,83.5,67.5,67.1,78.7,89.1,14.8,hands_on,medium,"Hugging Face, Docker, SQL",intermediate,NLP,Data Scientist,0,2,79.5,0.69,low,64,Deep Learning,15-06-2026
+STU_00201,ELECTRICAL,2,3,5.94,48.5,51.8,43.6,70.6,78,9.9,video,slow,"Verilog, Arduino, Simulink, AutoCAD",beginner,Embedded Systems,Control Engineer,3,4,54.6,0.84,medium,57.9,Circuit Analysis,04-06-2026
+STU_00135,CSE,2,3,7.24,70.9,79.3,76.1,50.2,47.4,18.7,video,fast,"Linux, Java, TensorFlow",intermediate,Data Science,Cloud Architect,0,2,61.8,0.67,medium,61,System Design,22-01-2026
+STU_00028,CSE,1,2,8.73,95.9,86.7,81.7,73.5,80.4,11,video,fast,"TensorFlow, CSS, React",advanced,Data Science,ML Engineer,2,2,88.8,0.64,low,73.8,Distributed Systems,27-01-2026
+STU_00881,AIML,3,5,5.43,56.7,59.1,57.6,43.8,67.6,13.9,reading,medium,"SQL, Scikit-learn, Pandas, PyTorch, MLflow",beginner,Data Science,AI Product Manager,4,3,62.7,0.82,medium,58,Statistics,27-01-2026
+STU_00231,ELECTRICAL,3,5,8.28,77.7,83.3,96.7,100,85.3,13.1,hands_on,fast,"Raspberry Pi, PLC, C, Python",advanced,VLSI,Embedded Engineer,9,1,91.2,0.83,low,78.1,Advanced Control Systems,26-04-2026
+STU_00490,MECHANICAL,4,7,5.4,48.1,51.4,47.2,67.9,57.7,8.4,video,slow,"MATLAB, Python, Creo, SolidWorks, GD&T",beginner,Robotics,R&D Engineer,7,7,55.6,0.79,high,65.1,Engineering Drawing,08-01-2026
+STU_00773,ENTC,3,5,7.17,63.7,62.5,75.9,50.8,62.6,5.9,hands_on,slow,"Arduino, VHDL, Verilog, FPGA",intermediate,Embedded Systems,Telecom Engineer,4,5,71.1,0.72,medium,69.2,VLSI Design,02-06-2026
+STU_00379,MECHANICAL,3,6,6.68,54.4,51,68,61.4,81.8,9.6,video,slow,"Fusion360, ANSYS, CATIA, Creo",intermediate,Automotive,Robotics Engineer,2,6,59.6,0.9,low,67.2,FEA Analysis,30-05-2026
+STU_00289,ELECTRICAL,4,7,4,26.6,36,20,62,71.7,20.9,hands_on,slow,"Arduino, LabVIEW, AutoCAD, PLC",beginner,VLSI,Embedded Engineer,12,0,23.7,0.76,medium,44.8,Circuit Analysis,17-03-2026
+STU_00419,MECHANICAL,1,1,7.26,62.4,63.3,67.8,72.3,100,10.4,video,slow,"AutoCAD, CATIA, SolidWorks",intermediate,Manufacturing,Design Engineer,3,0,60.3,0.69,low,59.2,FEA Analysis,29-03-2026
+STU_00675,ENTC,2,3,4.32,26.8,24.4,34.3,56.9,66.5,16.6,reading,slow,"MATLAB, C",beginner,IoT,Embedded Systems Engineer,6,1,23.4,0.67,medium,40.9,Digital Electronics,18-05-2026
+STU_00392,MECHANICAL,4,7,4.94,51.8,35.3,35.3,66.9,77,16.7,reading,slow,"SolidWorks, FEA, MATLAB, Python, Fusion360, Creo",beginner,Robotics,R&D Engineer,4,3,50.3,0.69,medium,50.4,Engineering Drawing,05-06-2026
+STU_00593,CIVIL,4,7,8.93,88.9,84.6,73.5,57.7,86.1,14.8,reading,medium,Revit,advanced,Environmental,Environmental Engineer,8,5,94.1,0.76,low,85.8,Project Management,12-02-2026
+STU_00499,MECHANICAL,4,8,5.47,49.3,45.6,53,87.6,75.3,14.3,reading,slow,"GD&T, Creo",beginner,Robotics,Automotive Engineer,2,4,51.2,1,medium,57.4,Engineering Drawing,21-06-2026
+STU_00139,CSE,1,1,7.87,92.4,69.1,82.4,71.6,93.6,21.8,video,fast,"React, Linux, SQL",intermediate,AI,Cloud Architect,2,0,81.6,0.59,low,65.2,System Design,19-03-2026
+STU_00063,CSE,3,5,5.96,68.2,66.6,66.3,61.9,66.1,13.4,video,slow,"Java, TensorFlow, Linux",beginner,Web,Backend Developer,3,5,67.6,0.86,medium,66.3,Data Structures,04-05-2026
+STU_00472,MECHANICAL,1,2,6.27,59.2,59.4,58.4,67.5,100,19.9,video,medium,"MATLAB, GD&T, ANSYS",beginner,Automotive,CAD Designer,2,0,66.2,0.72,low,53.7,Engineering Drawing,24-01-2026
+STU_00648,CIVIL,1,2,6.96,66.6,41.8,54.8,75.4,90.4,9.4,hands_on,slow,"STAAD Pro, Python",intermediate,Construction Management,Transport Planner,0,2,52,0.74,low,56.4,Structural Analysis,11-01-2026
+STU_00129,CSE,2,3,7.15,72.7,76.6,63.5,52,56,16.5,video,slow,"C++, React, TensorFlow, Java",intermediate,Cloud,Data Analyst,3,2,59.9,0.38,medium,60,System Design,02-02-2026
+STU_00977,AIML,1,1,4.61,45.3,47,46.7,64.4,89.2,14.3,reading,slow,"R, PyTorch",beginner,Computer Vision,AI Product Manager,2,0,53.4,0.43,medium,40.8,Statistics,01-03-2026
+STU_00521,CIVIL,2,4,6.35,61.2,67.7,78.7,77.9,91.9,11.5,video,slow,"STAAD Pro, MATLAB, MS Project, SAP2000",beginner,Environmental,Environmental Engineer,0,0,58.9,0.71,low,54.6,AutoCAD Basics,04-04-2026
+STU_00839,AIML,2,3,7.24,67.3,79,69.4,50.5,97.6,15.9,hands_on,slow,"MLflow, Scikit-learn",intermediate,NLP,Computer Vision Engineer,0,1,66,0.51,low,58.6,Deep Learning,11-04-2026
+STU_00963,AIML,3,6,7.39,71.9,79.4,63.8,59.8,80.2,26,reading,fast,"Keras, MLflow, Python",intermediate,Computer Vision,Data Scientist,5,0,63.1,1,low,66.3,Deep Learning,20-01-2026
+STU_00065,CSE,1,2,7,57.9,44.9,60.2,64.7,45.6,13.7,reading,medium,Node.js,intermediate,Cybersecurity,ML Engineer,0,2,52,0.8,medium,54.5,System Design,14-03-2026
+STU_00813,AIML,4,8,8.36,85.5,82,81.8,78.6,88.5,9.3,video,medium,"Keras, SQL, MLflow, OpenCV",advanced,Deep Learning,Data Scientist,2,0,81.3,0.74,low,68.1,MLOps & Deployment,10-02-2026
+STU_00015,CSE,2,4,7.73,55.6,70.3,72.2,77.4,63.2,7.4,reading,fast,"CSS, Linux",intermediate,Data Science,DevOps Engineer,1,4,71.3,0.74,medium,65.3,System Design,21-02-2026
+STU_00157,CSE,2,4,6.74,45.3,73.5,71.8,64.6,78.8,16.6,hands_on,medium,Kubernetes,intermediate,AI,Data Analyst,1,2,47.9,0.62,low,56.7,System Design,12-02-2026
+STU_00041,CSE,3,6,4.43,41.1,41.6,39.9,75.5,65.2,13.3,video,slow,"Git, Kubernetes, Docker",beginner,Web,Data Analyst,7,6,42.1,0.78,medium,57.7,Data Structures,13-02-2026
+STU_00493,MECHANICAL,2,3,9.59,94.7,100,95.1,62,72.6,15.2,video,fast,"Creo, Python, CATIA, SolidWorks",advanced,Thermal,CAD Designer,5,4,83.7,0.68,low,85.9,Robotics & Automation,05-05-2026
+STU_00380,MECHANICAL,2,3,7.76,75.9,71.4,75.8,64.1,76,15.1,video,slow,"FEA, SolidWorks, CATIA, Fusion360",intermediate,Automotive,Manufacturing Engineer,0,0,64.4,0.55,low,58.7,FEA Analysis,21-02-2026
+STU_00188,CSE,2,3,5.28,46,56.2,59.6,84.7,71.3,13,video,medium,"SQL, TensorFlow, Linux",beginner,Cybersecurity,Cloud Architect,4,1,37.1,0.58,medium,49.7,Data Structures,05-03-2026
+STU_00764,ENTC,1,2,8.35,88.8,88.1,96.1,63,64.8,12.2,video,medium,Verilog,advanced,IoT,VLSI Engineer,1,1,100,0.43,medium,67.3,Advanced DSP,08-04-2026
+STU_00217,ELECTRICAL,4,8,5.41,52.3,59.7,61.4,55.8,68.3,7.7,hands_on,medium,"Arduino, Raspberry Pi",beginner,Control Systems,Power Systems Engineer,6,2,55.5,0.77,medium,57.3,Circuit Analysis,10-04-2026
+STU_00792,ENTC,3,6,7.67,68.3,75.4,69.7,68,74.7,11.7,hands_on,slow,"FPGA, Raspberry Pi, VHDL, Cadence, Verilog",intermediate,IoT,Embedded Systems Engineer,2,0,64.2,0.77,low,61.2,VLSI Design,04-04-2026
+STU_00053,CSE,3,5,4.66,34.7,45.7,36.6,46.3,58.5,14.2,hands_on,slow,"CSS, Java, Git, Python",beginner,Data Science,ML Engineer,5,1,41.6,0.56,high,42.9,Data Structures,16-06-2026
+STU_00879,AIML,1,2,6.18,63.4,42.3,47.6,70.7,85.6,12.5,reading,slow,"Keras, PyTorch, Scikit-learn",beginner,Deep Learning,ML Engineer,1,0,57.9,0.59,low,48.2,Statistics,25-03-2026
+STU_00338,ELECTRICAL,4,7,6.53,75.4,81.9,54.1,55.7,74.6,9.2,video,medium,"MATLAB, Arduino, Python, Simulink, Raspberry Pi, VHDL",intermediate,IoT,Embedded Engineer,1,4,75.5,0.59,low,63.1,Power Electronics,11-05-2026
+STU_00749,ENTC,3,5,6.75,57.1,58.5,61.3,60.5,92.7,16.3,reading,slow,Verilog,intermediate,IoT,VLSI Engineer,2,2,61.5,0.82,low,59.6,VLSI Design,23-02-2026
+STU_00720,ENTC,3,6,7.25,66.7,77.3,74.6,71.6,83.4,13.5,reading,slow,"Arduino, VHDL, MATLAB",intermediate,Embedded Systems,RF Engineer,6,4,90.6,0.48,low,69.9,VLSI Design,05-03-2026
+STU_00725,ENTC,2,3,7.9,68.5,68.9,82.2,60.5,76.6,14.1,video,medium,"C, Cadence",intermediate,Embedded Systems,Telecom Engineer,0,0,54,0.48,low,57.7,VLSI Design,21-05-2026
+STU_00296,ELECTRICAL,3,6,9.04,86.8,98.3,78.4,89,89.2,12.8,video,medium,Arduino,advanced,Control Systems,IoT Developer,6,6,99.2,0.53,low,85.6,Advanced Control Systems,31-05-2026
+STU_00702,ENTC,1,2,7.45,76.4,76.7,69.2,72.9,77.6,9.7,video,slow,C,intermediate,VLSI,VLSI Engineer,3,0,87,0.71,low,62.4,VLSI Design,05-04-2026
+STU_00252,ELECTRICAL,3,6,7.89,76.6,69.7,73.3,71.9,79,2.9,reading,slow,"VHDL, MATLAB, AutoCAD, LabVIEW",intermediate,VLSI,Embedded Engineer,3,3,70.9,0.57,low,68.1,Power Electronics,13-06-2026
+STU_00727,ENTC,4,8,9.98,97.8,100,95.7,60.1,88.5,14.4,video,medium,"Python, MATLAB, Cadence, C, Verilog, LabVIEW",advanced,Signal Processing,Hardware Engineer,8,3,99.7,0.57,low,88.3,Advanced DSP,24-04-2026
+STU_00462,MECHANICAL,4,7,6.5,77.6,60.9,68.4,64.3,91.8,2,hands_on,fast,"Creo, AutoCAD, FEA, Python",intermediate,Robotics,Automotive Engineer,9,8,68.8,0.68,low,80.5,FEA Analysis,15-05-2026
+STU_00456,MECHANICAL,2,3,9.34,92.9,76.2,87.3,64.4,65.9,15.8,video,fast,"FEA, Python, Fusion360",advanced,Design,Manufacturing Engineer,1,1,80.1,0.8,low,72.6,Robotics & Automation,29-05-2026
+STU_00997,AIML,2,4,5.16,54.4,46.6,62.1,74,72.2,13.9,video,slow,"Hugging Face, SQL, PyTorch, Pandas",beginner,AI,ML Engineer,0,4,55,0.59,medium,52,Statistics,17-04-2026
+STU_00816,AIML,2,4,7.54,68,56.8,80.5,63.4,80.2,8.8,reading,medium,"Hugging Face, OpenCV, NumPy",intermediate,Deep Learning,ML Engineer,5,4,72.8,0.59,low,69.5,Deep Learning,09-03-2026
+STU_00863,AIML,3,5,6.02,50.9,65.1,62.3,70.5,73.9,18.8,reading,fast,"Hugging Face, R, SQL, Docker",beginner,Deep Learning,AI Researcher,8,3,65.9,0.6,low,62.1,Statistics,14-05-2026
+STU_00270,ELECTRICAL,3,6,5.4,49.4,48.4,54.1,85.2,91,7.4,video,slow,Arduino,beginner,Power Systems,Automation Engineer,4,6,56.9,0.9,medium,63.4,Circuit Analysis,04-06-2026
+STU_00202,ELECTRICAL,1,2,4.36,34.7,31.5,48.7,65.7,74.8,4,video,medium,"Raspberry Pi, Simulink, AutoCAD",beginner,VLSI,Power Systems Engineer,2,1,44.7,0.51,high,39.1,Circuit Analysis,04-01-2026
+STU_00162,CSE,2,3,6.09,67.7,59.8,61.4,100,81.6,10.2,reading,medium,"TensorFlow, JavaScript, SQL",beginner,Web,Cloud Architect,2,4,58.7,0.87,low,63.3,Data Structures,24-05-2026
+STU_00556,CIVIL,1,1,5.66,49,56.8,52,50.6,78.9,19.2,hands_on,medium,"MS Project, SAP2000",beginner,Structural,Quantity Surveyor,2,2,52.3,0.82,medium,53.4,AutoCAD Basics,17-03-2026
+STU_00730,ENTC,2,4,4,20,20,23.5,63,68.1,8.7,video,slow,"C, Simulink, Arduino",beginner,IoT,Embedded Systems Engineer,4,3,20,0.87,medium,41.5,Digital Electronics,20-04-2026
+STU_00402,MECHANICAL,3,6,6.61,57.5,67.3,66.8,61.1,72.2,17.5,video,fast,"Python, ANSYS, Fusion360",intermediate,Automotive,Manufacturing Engineer,6,5,58.7,0.69,low,68.4,FEA Analysis,06-04-2026
+STU_00703,ENTC,3,6,9.59,91.3,96.1,100,72.8,81.7,8.4,hands_on,medium,"LabVIEW, Verilog, Raspberry Pi, MATLAB, Simulink",advanced,VLSI,Embedded Systems Engineer,8,3,84.2,0.75,low,87.7,Advanced DSP,06-04-2026
+STU_00477,MECHANICAL,4,7,5.3,51.3,49.8,41,71,63.8,12.7,video,slow,"CATIA, AutoCAD, FEA, Python, ANSYS, Creo",beginner,Thermal,R&D Engineer,4,8,57.7,0.82,high,64.1,Engineering Drawing,21-05-2026
+STU_00822,AIML,4,7,8.13,68,64.6,72.8,70.9,95.8,3.8,video,fast,"Python, PyTorch, Scikit-learn, TensorFlow, Pandas, MLflow",advanced,Data Science,Computer Vision Engineer,0,0,66.3,0.5,low,58.1,MLOps & Deployment,28-01-2026
+STU_00772,ENTC,1,2,7.1,68,73.3,81.1,76,69.4,19.9,video,fast,"MATLAB, VHDL, Verilog",intermediate,Communication,Telecom Engineer,1,0,71.1,0.51,low,56.5,VLSI Design,31-01-2026
+STU_00106,CSE,1,2,6.18,59.6,58.2,53.8,59.9,77.7,19.9,video,medium,CSS,beginner,Data Science,Full Stack Developer,2,1,62.6,0.64,low,53,Data Structures,02-06-2026
+STU_00566,CIVIL,3,5,6.76,61.3,73.6,58.2,58.3,90.1,13.8,reading,fast,"STAAD Pro, MS Project, AutoCAD, Civil 3D",intermediate,Environmental,Site Engineer,9,0,78.2,0.6,low,62.2,Structural Analysis,07-02-2026
+STU_00390,MECHANICAL,1,2,8.21,69,56.3,74.6,80,94.7,17.6,reading,medium,GD&T,advanced,Robotics,Manufacturing Engineer,0,2,70.9,0.76,low,64.4,Robotics & Automation,11-05-2026
+STU_00002,CSE,1,2,6.17,60,38.9,48,61.3,65.8,15.6,video,slow,"Python, Linux, HTML",beginner,Data Science,DevOps Engineer,1,1,39.9,0.49,medium,47.4,Data Structures,31-05-2026
+STU_00938,AIML,2,4,4.73,37.7,45.7,38.7,55.7,53.2,20.1,video,slow,NumPy,beginner,ML,AI Product Manager,5,4,36.7,0.72,high,51.1,Statistics,08-05-2026
+STU_00983,AIML,2,3,7.56,63,64.8,70.2,49.6,57.7,11,reading,medium,"Docker, TensorFlow, Scikit-learn",intermediate,Data Science,ML Engineer,2,1,71.2,0.6,medium,58.5,Deep Learning,10-05-2026
+STU_00562,CIVIL,1,2,8.52,83.2,75.8,73.3,37.4,76,12.4,video,fast,"MS Project, STAAD Pro, Civil 3D",advanced,Structural,Structural Engineer,3,2,81.3,0.68,low,70.6,Project Management,11-03-2026
+STU_00081,CSE,3,5,8.25,79.8,74.5,78,64.3,80.7,11.6,hands_on,fast,"Kubernetes, React, Docker",advanced,Cybersecurity,Cloud Architect,2,3,90,0.57,low,69.7,Distributed Systems,18-05-2026
+STU_00206,ELECTRICAL,3,5,7.98,72.1,74.3,70,58.2,72.3,18.4,hands_on,medium,"LabVIEW, PLC, Verilog, C",intermediate,Power Systems,Automation Engineer,8,3,74.8,0.73,low,74.1,Power Electronics,17-02-2026
+STU_00035,CSE,4,8,5.84,54.6,47.6,51.4,70.8,60.6,7,hands_on,slow,"JavaScript, CSS, HTML, TensorFlow",beginner,AI,Full Stack Developer,3,6,44,0.67,high,60.3,Data Structures,26-03-2026
+STU_00776,ENTC,2,3,7.13,71.8,58.1,67.7,69.5,66.5,25.6,video,slow,"Python, Raspberry Pi, MATLAB, Verilog",intermediate,Communication,RF Engineer,5,4,51.8,0.51,low,66.2,VLSI Design,17-02-2026
+STU_00509,CIVIL,2,4,5.55,50.8,39.4,58.8,95.9,77.8,16.5,reading,medium,ETABS,beginner,Structural,Structural Engineer,1,3,50.5,0.59,medium,50.9,AutoCAD Basics,13-04-2026
+STU_00428,MECHANICAL,4,8,6.64,52.1,52.2,50.9,66.8,70.8,9.2,reading,slow,"Fusion360, MATLAB, ANSYS",intermediate,Thermal,Robotics Engineer,2,7,51.1,0.75,low,65.1,FEA Analysis,17-03-2026
+STU_00455,MECHANICAL,3,6,6.02,34.8,43.4,54,75,76.8,13.7,video,medium,"SolidWorks, Creo",beginner,Design,CAD Designer,9,6,48.2,0.67,low,64.6,Engineering Drawing,10-06-2026
+STU_00367,MECHANICAL,2,3,6.24,62.6,62.7,69.9,52.9,86.8,17,hands_on,fast,"AutoCAD, Python",beginner,Manufacturing,Manufacturing Engineer,5,3,63.6,0.75,low,64.2,Engineering Drawing,12-03-2026
+STU_00092,CSE,3,6,6.6,62.4,76.2,61.7,71.3,85.3,14.9,reading,slow,"Node.js, Java",intermediate,AI,Frontend Developer,7,0,62.3,0.73,low,61.5,System Design,29-05-2026
+STU_00340,ELECTRICAL,4,7,4.39,40.8,40.6,57.2,51.4,84.1,21.4,reading,slow,"AutoCAD, MATLAB, Verilog, Simulink, Python, LabVIEW",beginner,Control Systems,IoT Developer,8,5,68.9,0.64,medium,57.7,Circuit Analysis,28-01-2026
+STU_00898,AIML,3,5,6.86,53.9,72.4,66.9,57,81.7,13.7,reading,slow,"TensorFlow, PyTorch, Scikit-learn, NumPy, SQL",intermediate,NLP,Computer Vision Engineer,8,1,70.7,0.67,low,63.4,Deep Learning,13-04-2026
+STU_00565,CIVIL,4,8,8.01,54.1,90.4,84.1,47.1,70.7,21.8,reading,medium,"SAP2000, ArcGIS, Revit, AutoCAD",advanced,Structural,Project Manager,7,1,90.7,0.84,low,70.5,Project Management,03-06-2026
+STU_00346,ELECTRICAL,2,4,5.91,56.8,52.2,39.3,92.6,91.1,12.1,reading,medium,"Arduino, Verilog, Simulink",beginner,VLSI,IoT Developer,4,3,49.6,0.52,medium,55.2,Circuit Analysis,22-06-2026
+STU_00777,ENTC,4,8,9.19,76.5,90.8,97,67.6,100,5.4,video,medium,"Cadence, Verilog, Simulink, Raspberry Pi, LabVIEW",advanced,VLSI,Hardware Engineer,1,2,95,0.87,low,76.5,Advanced DSP,03-06-2026
+STU_00242,ELECTRICAL,2,4,8.69,68.3,68.1,86.4,71.3,84.6,15.7,reading,fast,"LabVIEW, PLC, VHDL, Python",advanced,VLSI,VLSI Designer,0,0,78.2,0.5,low,61,Advanced Control Systems,14-04-2026
+STU_00014,CSE,3,6,4.69,33.2,46.5,37.3,86.6,68.6,12.4,video,medium,Java,beginner,Cybersecurity,Cloud Architect,1,6,47.1,0.52,medium,49.1,Data Structures,17-05-2026
+STU_00316,ELECTRICAL,4,8,8.15,54.4,73.9,72.4,48.4,63.2,14.5,video,fast,"C, Raspberry Pi, Arduino, LabVIEW, Simulink",advanced,IoT,Embedded Engineer,10,6,80.2,0.75,medium,79.9,Advanced Control Systems,16-05-2026
+STU_00601,CIVIL,3,6,5.14,40.8,42.8,48.8,78,74.1,6.1,video,medium,"MATLAB, SAP2000, AutoCAD",beginner,Geotechnical,Structural Engineer,0,6,55.5,0.57,medium,52.1,AutoCAD Basics,22-01-2026
+STU_00388,MECHANICAL,4,7,4.96,35.4,29.4,41,82.3,89.4,15.2,hands_on,slow,"AutoCAD, ANSYS, Creo, Python, FEA, Fusion360",beginner,Manufacturing,Automotive Engineer,9,6,20,0.67,medium,59.4,Engineering Drawing,23-01-2026
+STU_00274,ELECTRICAL,1,2,9.35,88,74.7,99.4,61.6,74,15.7,hands_on,fast,Arduino,advanced,Control Systems,Embedded Engineer,0,1,100,0.83,low,72.7,Advanced Control Systems,13-01-2026
+STU_00167,CSE,4,7,8.94,67.8,78.7,95.8,67.7,66,11.5,video,fast,"HTML, JavaScript, Linux, CSS, Java",advanced,Cybersecurity,Data Analyst,7,8,89.2,0.78,low,88.5,Distributed Systems,13-03-2026
+STU_00841,AIML,4,8,7.7,73.5,66.8,80,39.6,100,5.5,video,medium,"OpenCV, NumPy, Python",intermediate,ML,AI Researcher,2,8,67.2,0.69,low,78.7,Deep Learning,28-01-2026
+STU_00993,AIML,2,4,5.52,35.8,60,51.9,61.7,68,12.8,hands_on,slow,"PyTorch, OpenCV, Keras",beginner,AI,AI Product Manager,0,3,56.1,0.78,medium,50.3,Statistics,24-01-2026
+STU_00647,CIVIL,4,7,6.05,57.9,65.3,52.8,77.7,67.8,11.6,hands_on,slow,MATLAB,beginner,Environmental,Site Engineer,11,8,64,0.6,low,75,AutoCAD Basics,04-06-2026
+STU_00819,AIML,2,3,4,20,20,20,52.1,84.7,17.2,video,slow,"NumPy, PyTorch, R, TensorFlow",beginner,NLP,Data Scientist,3,1,26.8,0.84,medium,36.6,Statistics,15-02-2026
+STU_00485,MECHANICAL,3,5,5.81,58.4,51.5,63.1,74.4,51.9,11.4,hands_on,medium,"AutoCAD, MATLAB, CATIA",beginner,Robotics,Manufacturing Engineer,3,2,52,0.77,high,54.9,Engineering Drawing,12-03-2026
+STU_00981,AIML,2,4,8.55,97.5,68.9,86.8,52.3,79.9,18.9,reading,fast,"Python, R",advanced,AI,AI Researcher,1,2,63.7,0.67,low,71.5,MLOps & Deployment,27-05-2026
+STU_00505,CIVIL,3,5,7.24,71.1,64.4,80.3,80.9,53.1,13.9,video,slow,"ETABS, Python, AutoCAD, MS Project, Revit",intermediate,Construction Management,Site Engineer,9,0,83.2,0.67,medium,65.2,Structural Analysis,18-06-2026
+STU_00832,AIML,2,3,6.46,53.4,43,59.5,77.2,75.7,18.2,video,medium,NumPy,beginner,Computer Vision,NLP Engineer,1,0,43.7,0.63,low,48.7,Statistics,16-01-2026
+STU_00244,ELECTRICAL,2,3,7.54,73.3,71.7,77,63.6,76.4,18.1,video,fast,"Simulink, C, PLC",intermediate,IoT,VLSI Designer,6,2,69.6,0.46,low,66.9,Power Electronics,24-06-2026
+STU_00567,CIVIL,3,5,6.64,64.2,49.4,62.8,50.8,86.3,17.6,hands_on,medium,"AutoCAD, ETABS",intermediate,Environmental,Environmental Engineer,5,0,41.5,0.9,low,59.1,Structural Analysis,16-03-2026
+STU_00876,AIML,4,7,8.48,83.2,74.5,75.6,83.2,72,15.5,hands_on,fast,R,advanced,AI,NLP Engineer,1,7,79.4,0.92,low,80.7,MLOps & Deployment,10-06-2026
+STU_00563,CIVIL,4,8,5.99,52.7,65,74.2,66.8,81.9,18.8,reading,slow,"Revit, SAP2000",beginner,Geotechnical,Project Manager,8,7,55.9,0.76,medium,73.5,AutoCAD Basics,11-01-2026
+STU_00687,ENTC,4,7,6.32,68.1,55.2,54.5,80.4,91.1,10,video,medium,Raspberry Pi,beginner,Signal Processing,Hardware Engineer,3,6,54,0.5,low,64.7,Digital Electronics,20-01-2026
+STU_00190,CSE,4,8,7.82,69.7,72.1,74.6,63.6,74.9,22,reading,slow,"Java, Linux, Git, Python",intermediate,Cybersecurity,Backend Developer,8,6,77.7,0.66,low,78.9,System Design,27-04-2026
+STU_00783,ENTC,2,4,8.15,70,76.8,82.7,82,77.3,12.9,video,medium,"C, Raspberry Pi",advanced,IoT,Signal Processing Engineer,1,3,78.4,0.53,low,67.1,Advanced DSP,09-02-2026
+STU_00700,ENTC,3,6,8.17,81.4,84.6,71.4,64.4,87.2,11.4,reading,fast,"Arduino, Raspberry Pi, C, VHDL",advanced,Signal Processing,Embedded Systems Engineer,3,2,79.1,0.76,low,71.3,Advanced DSP,14-02-2026
+STU_00476,MECHANICAL,4,7,8.58,79.7,77.5,79.8,71.5,60,20.4,video,fast,"CATIA, MATLAB, FEA, AutoCAD, Creo",advanced,Thermal,Automotive Engineer,10,1,72.3,0.81,medium,76.5,Robotics & Automation,23-02-2026
+STU_00682,ENTC,4,8,7.23,64.9,50.6,63.7,70.1,54.4,6.6,video,medium,"FPGA, C, Arduino",intermediate,Signal Processing,Signal Processing Engineer,10,4,59.7,0.62,medium,69.8,VLSI Design,26-02-2026
+STU_00511,CIVIL,4,7,8.69,82.4,81.2,85.2,70.4,65.6,14.2,reading,medium,"AutoCAD, STAAD Pro, MS Project, Civil 3D, Revit, ETABS",advanced,Environmental,Project Manager,4,4,72.2,0.71,low,77.4,Project Management,26-01-2026
+STU_00059,CSE,2,4,7.38,75.1,92.8,73.4,71,72.5,9.8,video,fast,"React, Kubernetes, Node.js, SQL",intermediate,Cloud,ML Engineer,3,2,88.7,0.57,low,66.4,System Design,16-02-2026
+STU_00475,MECHANICAL,1,1,7.93,72.8,76.9,86,64.6,79.7,8.6,reading,medium,"MATLAB, Creo, Python",intermediate,Robotics,Robotics Engineer,2,0,69.9,0.71,low,64.1,FEA Analysis,07-06-2026
+STU_00561,CIVIL,3,5,6.69,60.5,71.9,67.1,70.6,62.7,12.1,hands_on,medium,"Civil 3D, ArcGIS, ETABS, STAAD Pro",intermediate,Geotechnical,Quantity Surveyor,6,1,75.5,0.71,medium,61.3,Structural Analysis,31-05-2026
+STU_00857,AIML,2,4,6.61,66.4,61.1,44.5,68.2,92.8,16.6,video,medium,Pandas,intermediate,Data Science,NLP Engineer,6,3,61.8,0.44,low,61.4,Deep Learning,15-05-2026
+STU_00748,ENTC,1,1,8.33,69.3,92,80.6,88.8,51.1,15,video,fast,Simulink,advanced,VLSI,Telecom Engineer,1,1,99.8,0.65,medium,64.7,Advanced DSP,06-03-2026
+STU_00253,ELECTRICAL,1,2,8.16,70.6,64.5,76.1,73.8,83,17,hands_on,fast,Python,advanced,IoT,VLSI Designer,2,2,91,0.53,low,64.6,Advanced Control Systems,24-06-2026
+STU_00022,CSE,1,2,8.2,81.2,80.1,73.4,77.1,68.7,12.8,video,medium,"Docker, Kubernetes",advanced,Cybersecurity,Frontend Developer,3,2,73.4,0.71,low,69.7,Distributed Systems,23-05-2026
+STU_00314,ELECTRICAL,2,3,6.85,49.8,78.6,66,73.3,89.4,8.9,hands_on,slow,"PLC, Simulink, Raspberry Pi",intermediate,Control Systems,Embedded Engineer,3,1,69.5,0.66,low,58.6,Power Electronics,08-03-2026
+STU_00460,MECHANICAL,2,4,6.14,60.2,34.1,57.7,69.9,74.7,20.5,reading,slow,"ANSYS, GD&T, Fusion360, Python",beginner,Robotics,Manufacturing Engineer,6,3,54.9,0.9,low,61.4,Engineering Drawing,06-05-2026
+STU_00161,CSE,3,5,7.14,57.1,54.3,60.9,56.6,79.5,22.1,video,fast,"CSS, Git, Java, Python",intermediate,Web,DevOps Engineer,6,3,60.7,0.66,low,64.1,System Design,29-04-2026
+STU_00277,ELECTRICAL,3,5,7.7,81.6,68.1,78.2,77.8,77.6,16.3,video,fast,"AutoCAD, Simulink, MATLAB, Python, LabVIEW",intermediate,Control Systems,VLSI Designer,8,6,70.8,0.67,low,80.6,Power Electronics,05-05-2026
+STU_00956,AIML,3,6,7.56,74.9,68.1,69.4,92.1,60.3,17.7,hands_on,slow,"Pandas, OpenCV, Scikit-learn",intermediate,AI,AI Researcher,9,3,65.1,0.65,medium,72.2,Deep Learning,20-04-2026
+STU_00192,CSE,1,2,10,96.1,96,80.4,61.5,68.5,10.9,video,medium,"Python, Java, Git",advanced,AI,Frontend Developer,3,0,89.2,0.63,low,74.8,Distributed Systems,04-02-2026
+STU_00386,MECHANICAL,2,3,6.36,67.5,46.1,56.6,66.2,61.3,17,reading,slow,"Python, GD&T",beginner,Design,Automotive Engineer,2,2,49.5,0.67,medium,55.2,Engineering Drawing,28-05-2026
+STU_00806,AIML,1,1,5.03,45.4,43.9,47,73.6,78.9,12.6,video,slow,"MLflow, SQL",beginner,ML,AI Researcher,0,0,47.3,0.55,medium,40.4,Statistics,11-01-2026
+STU_00414,MECHANICAL,3,5,6.64,69.9,74.1,62.6,63.3,77.3,15.7,reading,fast,"MATLAB, Python, Creo, ANSYS",intermediate,Manufacturing,R&D Engineer,0,0,77.8,0.7,low,54.9,FEA Analysis,14-05-2026
+STU_00492,MECHANICAL,4,8,6.62,63.8,58.8,50.3,70.5,90.8,12.1,video,slow,"GD&T, Fusion360, Creo",intermediate,Design,Automotive Engineer,3,3,71.1,0.89,low,62.8,FEA Analysis,21-05-2026
+STU_00344,ELECTRICAL,4,7,8.1,76.2,71,89.9,78.7,84.9,7.6,reading,fast,"AutoCAD, VHDL, Python, Verilog, PLC",advanced,VLSI,Power Systems Engineer,2,6,66.2,0.74,low,77.5,Advanced Control Systems,04-06-2026
+STU_00770,ENTC,4,7,7.44,83.1,69.5,77.5,85.5,90.4,7,hands_on,fast,"Python, FPGA, Arduino, LabVIEW, VHDL",intermediate,VLSI,VLSI Engineer,12,0,81.1,0.83,low,74.3,VLSI Design,19-03-2026
+STU_00309,ELECTRICAL,3,5,8.84,67.3,71.8,83.7,71.7,77.3,20.1,reading,fast,LabVIEW,advanced,Power Systems,Automation Engineer,2,4,54.8,0.72,low,73.2,Advanced Control Systems,03-01-2026
+STU_00662,ENTC,1,2,8.31,65.4,97.2,82.6,68,91.1,25.8,video,fast,Simulink,advanced,Communication,RF Engineer,3,0,67.3,0.67,low,67,Advanced DSP,31-01-2026
+STU_00131,CSE,2,4,6.3,53.6,47.4,60.7,57.2,78.3,14,video,medium,Linux,beginner,Data Science,Cloud Architect,5,4,64.8,0.77,low,62.4,Data Structures,10-01-2026
+STU_00664,ENTC,2,3,4.78,38.3,33.9,38.2,63.3,82.6,7.4,video,medium,"Arduino, MATLAB, Cadence",beginner,Signal Processing,RF Engineer,4,2,32.8,0.69,medium,46.3,Digital Electronics,18-01-2026
+STU_00872,AIML,3,6,6.7,54,60,73.1,74.8,85.7,14.7,hands_on,medium,Python,intermediate,NLP,ML Engineer,9,1,67.6,0.58,low,62.6,Deep Learning,08-01-2026
+STU_00100,CSE,3,6,6.7,66.1,61.3,63.1,64.6,99.6,17.2,hands_on,medium,"Python, SQL, CSS",intermediate,Web,ML Engineer,7,0,57.8,0.79,low,62.3,System Design,19-06-2026
+STU_00373,MECHANICAL,3,5,9,66.8,62.1,77.6,75,84,19.3,video,medium,AutoCAD,advanced,Robotics,Design Engineer,8,5,56.8,0.35,low,76.7,Robotics & Automation,12-03-2026
+STU_00088,CSE,2,4,6.5,51.3,55,64.1,89.5,71.8,15.1,video,slow,"React, Node.js, HTML, Git",intermediate,Data Science,Backend Developer,1,3,56.6,0.88,low,58.5,System Design,13-06-2026
+STU_00459,MECHANICAL,3,6,7.02,68.1,76,68.8,82.3,90.3,18.6,hands_on,medium,"AutoCAD, MATLAB",intermediate,Design,Robotics Engineer,9,1,66.4,0.54,low,66.7,FEA Analysis,02-06-2026
+STU_00331,ELECTRICAL,1,2,7.23,71.8,59.8,79.8,80.7,84.4,15.8,reading,medium,"LabVIEW, C",intermediate,Control Systems,Automation Engineer,0,1,88.1,0.7,low,59.6,Power Electronics,29-03-2026
+STU_00215,ELECTRICAL,3,6,7.26,68.9,69.9,67.9,85.9,58.8,9.9,video,medium,Verilog,intermediate,IoT,IoT Developer,9,3,67.9,0.45,medium,68.3,Power Electronics,25-03-2026
+STU_00467,MECHANICAL,1,1,9.14,82.7,82.5,94.3,66.1,70.3,22.3,reading,fast,"Creo, GD&T, ANSYS",advanced,Automotive,Robotics Engineer,3,0,77.9,0.71,low,71.1,Robotics & Automation,13-02-2026
+STU_00122,CSE,2,4,4.93,40.6,55.3,46.3,83,69.9,15.4,video,slow,"React, C++",beginner,AI,Backend Developer,6,3,39,1,medium,56.5,Data Structures,29-04-2026
+STU_00615,CIVIL,2,4,6.26,57.6,64.6,63.9,65.4,78.8,12.1,hands_on,fast,"ETABS, ArcGIS, Civil 3D",beginner,Transportation,Environmental Engineer,6,1,47.3,0.74,low,59.6,AutoCAD Basics,03-06-2026
+STU_00021,CSE,1,2,7.7,79,80.9,62.7,56.7,84.2,16.6,hands_on,fast,C++,intermediate,Cybersecurity,DevOps Engineer,3,0,79.4,1,low,66.5,System Design,13-04-2026
+STU_00701,ENTC,2,3,7.64,82.5,74.4,83.7,77.3,97.3,20.8,reading,fast,"MATLAB, Arduino",intermediate,Signal Processing,Embedded Systems Engineer,6,2,93.7,0.92,low,75.2,VLSI Design,26-01-2026
+STU_00072,CSE,3,5,7.29,63.8,72.2,69.9,81.2,79.4,14.8,video,slow,"CSS, Linux, Docker, Git",intermediate,Cybersecurity,ML Engineer,9,0,65,0.69,low,65.5,System Design,21-04-2026
+STU_00107,CSE,3,5,7.3,85.8,59.2,76,54.6,62.5,19.8,reading,medium,Kubernetes,intermediate,Data Science,Full Stack Developer,3,3,69,0.75,medium,67.9,System Design,26-04-2026
+STU_00271,ELECTRICAL,1,2,7.91,86.9,81,74.5,80.5,79.7,14.1,hands_on,fast,AutoCAD,intermediate,Control Systems,VLSI Designer,0,2,77.3,0.93,low,69.6,Power Electronics,18-03-2026
+STU_00861,AIML,4,7,6.2,79.9,63.4,65.5,81.7,60.9,22.8,reading,medium,"PyTorch, Hugging Face, R, OpenCV",beginner,AI,ML Engineer,3,3,44.5,0.58,medium,61.3,Statistics,18-04-2026
+STU_00436,MECHANICAL,2,4,4,32.5,20,39.3,76.6,80.7,12.4,reading,slow,"GD&T, Fusion360",beginner,Robotics,R&D Engineer,4,2,36.5,0.8,medium,42.8,Engineering Drawing,06-04-2026
+STU_00103,CSE,1,2,7.61,72.6,94.3,86.9,73.2,78.5,14.6,video,fast,React,intermediate,Cloud,ML Engineer,1,1,90.7,0.55,low,64.3,System Design,14-01-2026

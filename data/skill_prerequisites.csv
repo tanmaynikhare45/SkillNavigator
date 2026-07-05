@@ -1,0 +1,226 @@
+relationship_id,skill_id,skill_name,prerequisite_skill_id,prerequisite_skill_name,prerequisite_type,minimum_level_required,dependency_strength,reason,estimated_prerequisite_hours,applicable_roles
+PR_0001,SK_101,Python Programming,SK_000,Basic Computer Skills,mandatory,beginner,0.7,Students need basic computer operation skills before programming,10,"ML Engineer,Data Scientist,Software Engineer,Frontend Developer,DevOps Engineer,Cybersecurity Analyst"
+PR_0002,SK_102,Mathematics for ML,SK_101,Python Programming,recommended,beginner,0.6,Python helps implement and verify mathematical concepts,50,"ML Engineer,Data Scientist"
+PR_0003,SK_102,Mathematics for ML,SK_000,High School Mathematics,mandatory,beginner,0.9,Linear algebra and calculus build on high school maths,10,"ML Engineer,Data Scientist"
+PR_0004,SK_103,Statistics & Probability,SK_102,Mathematics for ML,mandatory,beginner,0.95,Probability theory requires understanding of algebra and calculus,40,"ML Engineer,Data Scientist"
+PR_0005,SK_103,Statistics & Probability,SK_101,Python Programming,recommended,beginner,0.55,Python is used to apply statistical calculations,50,"ML Engineer,Data Scientist"
+PR_0006,SK_104,SQL Basics,SK_101,Python Programming,recommended,beginner,0.4,Programming mindset helps understand SQL query logic,50,"ML Engineer,Data Scientist,Software Engineer"
+PR_0007,SK_104,SQL Basics,SK_000,Basic Computer Skills,mandatory,beginner,0.6,Basic computer literacy is needed to use database tools,10,"ML Engineer,Data Scientist,Software Engineer"
+PR_0008,SK_105,Data Analysis with Pandas,SK_101,Python Programming,mandatory,intermediate,0.98,Pandas is a Python library; Python must be known first,50,"ML Engineer,Data Scientist"
+PR_0009,SK_105,Data Analysis with Pandas,SK_104,SQL Basics,recommended,beginner,0.55,SQL knowledge helps understand data querying concepts in Pandas,20,"ML Engineer,Data Scientist"
+PR_0010,SK_105,Data Analysis with Pandas,SK_103,Statistics & Probability,recommended,beginner,0.65,Statistics knowledge helps interpret EDA results meaningfully,40,"ML Engineer,Data Scientist"
+PR_0011,SK_106,Data Visualization,SK_105,Data Analysis with Pandas,mandatory,beginner,0.92,Visualization requires cleaned dataframes from Pandas,30,"ML Engineer,Data Scientist"
+PR_0012,SK_106,Data Visualization,SK_103,Statistics & Probability,recommended,beginner,0.6,Statistical understanding helps choose the right chart type,40,"ML Engineer,Data Scientist"
+PR_0013,SK_107,Machine Learning Fundamentals,SK_103,Statistics & Probability,mandatory,intermediate,0.97,ML algorithms are built on probability and statistics,40,"ML Engineer,Data Scientist"
+PR_0014,SK_107,Machine Learning Fundamentals,SK_105,Data Analysis with Pandas,mandatory,beginner,0.93,Data preparation with Pandas is needed before training models,30,"ML Engineer,Data Scientist"
+PR_0015,SK_107,Machine Learning Fundamentals,SK_102,Mathematics for ML,mandatory,beginner,0.9,Linear algebra and calculus underpin ML algorithms,40,"ML Engineer,Data Scientist"
+PR_0016,SK_107,Machine Learning Fundamentals,SK_106,Data Visualization,recommended,beginner,0.65,Visualization helps interpret model performance and data distribution,20,"ML Engineer,Data Scientist"
+PR_0017,SK_108,Feature Engineering,SK_107,Machine Learning Fundamentals,mandatory,beginner,0.92,Feature engineering requires understanding of how ML models use inputs,60,"ML Engineer,Data Scientist"
+PR_0018,SK_108,Feature Engineering,SK_105,Data Analysis with Pandas,mandatory,intermediate,0.88,Feature creation heavily relies on Pandas data manipulation,30,"ML Engineer,Data Scientist"
+PR_0019,SK_108,Feature Engineering,SK_103,Statistics & Probability,mandatory,intermediate,0.8,Statistical techniques like normalization and encoding require stats knowledge,40,"ML Engineer,Data Scientist"
+PR_0020,SK_109,Supervised Learning (Advanced),SK_107,Machine Learning Fundamentals,mandatory,intermediate,0.97,Advanced algorithms extend foundational ML concepts,60,"ML Engineer,Data Scientist"
+PR_0021,SK_109,Supervised Learning (Advanced),SK_108,Feature Engineering,mandatory,beginner,0.85,Advanced models require engineered features for good performance,25,"ML Engineer,Data Scientist"
+PR_0022,SK_109,Supervised Learning (Advanced),SK_104,SQL Basics,recommended,beginner,0.45,SQL helps pull training data from databases,20,"ML Engineer,Data Scientist"
+PR_0023,SK_110,Unsupervised Learning,SK_107,Machine Learning Fundamentals,mandatory,intermediate,0.9,Unsupervised learning builds on the same framework as supervised learning,60,"ML Engineer,Data Scientist"
+PR_0024,SK_110,Unsupervised Learning,SK_103,Statistics & Probability,mandatory,intermediate,0.85,Clustering algorithms rely on distance metrics and probability,40,"ML Engineer,Data Scientist"
+PR_0025,SK_110,Unsupervised Learning,SK_108,Feature Engineering,recommended,beginner,0.7,Good features improve clustering and dimensionality reduction results,25,"ML Engineer,Data Scientist"
+PR_0026,SK_111,Model Evaluation & MLflow,SK_109,Supervised Learning (Advanced),mandatory,beginner,0.88,Model tracking is only useful once you have trained models to compare,40,ML Engineer
+PR_0027,SK_111,Model Evaluation & MLflow,SK_107,Machine Learning Fundamentals,mandatory,intermediate,0.82,Understanding evaluation metrics requires ML foundations,60,ML Engineer
+PR_0028,SK_112,Deep Learning Basics,SK_107,Machine Learning Fundamentals,mandatory,intermediate,0.95,Deep learning is an extension of ML; foundations are required,60,"ML Engineer,Data Scientist"
+PR_0029,SK_112,Deep Learning Basics,SK_102,Mathematics for ML,mandatory,intermediate,0.92,Backpropagation requires calculus and linear algebra,40,"ML Engineer,Data Scientist"
+PR_0030,SK_112,Deep Learning Basics,SK_103,Statistics & Probability,mandatory,intermediate,0.88,Loss functions and regularization rely on statistical concepts,40,"ML Engineer,Data Scientist"
+PR_0031,SK_112,Deep Learning Basics,SK_109,Supervised Learning (Advanced),recommended,intermediate,0.72,Understanding supervised learning helps frame DL as a special case,40,"ML Engineer,Data Scientist"
+PR_0032,SK_113,CNNs for Computer Vision,SK_112,Deep Learning Basics,mandatory,intermediate,0.97,CNNs are deep neural networks requiring DL foundations,50,ML Engineer
+PR_0033,SK_113,CNNs for Computer Vision,SK_106,Data Visualization,alternative,intermediate,0.6,Image visualization skills help debug CNN outputs,20,ML Engineer
+PR_0034,SK_114,NLP & Transformers,SK_112,Deep Learning Basics,mandatory,intermediate,0.96,Transformers are deep learning architectures,50,"ML Engineer,Data Scientist"
+PR_0035,SK_114,NLP & Transformers,SK_103,Statistics & Probability,mandatory,intermediate,0.8,Language models rely on probability distributions,40,"ML Engineer,Data Scientist"
+PR_0036,SK_114,NLP & Transformers,SK_113,CNNs for Computer Vision,optional,intermediate,0.4,CV experience is optional but helps understand attention mechanisms,45,ML Engineer
+PR_0037,SK_115,MLOps & Deployment,SK_112,Deep Learning Basics,mandatory,intermediate,0.88,MLOps deploys trained models; models must exist first,50,ML Engineer
+PR_0038,SK_115,MLOps & Deployment,SK_111,Model Evaluation & MLflow,mandatory,beginner,0.85,MLflow tracking is a key part of the MLOps workflow,25,ML Engineer
+PR_0039,SK_115,MLOps & Deployment,SK_505,Docker Fundamentals,recommended,beginner,0.75,Docker is used to containerize and deploy ML models,30,"ML Engineer,DevOps Engineer"
+PR_0040,SK_116,End-to-End ML Project,SK_115,MLOps & Deployment,mandatory,intermediate,0.93,Projects require knowledge of the full deployment pipeline,40,"ML Engineer,Data Scientist"
+PR_0041,SK_116,End-to-End ML Project,SK_114,NLP & Transformers,recommended,intermediate,0.6,NLP specialization adds value to applied ML projects,50,ML Engineer
+PR_0042,SK_116,End-to-End ML Project,SK_113,CNNs for Computer Vision,recommended,intermediate,0.6,CV skills can be incorporated into the project domain,45,ML Engineer
+PR_0043,SK_117,LeetCode DSA Practice,SK_305,Data Structures,mandatory,intermediate,0.9,LeetCode problems require solid DSA foundations,60,"ML Engineer,Software Engineer"
+PR_0044,SK_117,LeetCode DSA Practice,SK_306,Algorithms & Complexity,mandatory,intermediate,0.9,Algorithm analysis is essential for optimizing solutions,60,"ML Engineer,Software Engineer"
+PR_0045,SK_118,System Design for ML,SK_116,End-to-End ML Project,mandatory,intermediate,0.88,System design builds on practical ML deployment experience,80,ML Engineer
+PR_0046,SK_118,System Design for ML,SK_311,System Design Basics,recommended,intermediate,0.75,General system design concepts transfer to ML system design,40,"ML Engineer,Software Engineer"
+PR_0047,SK_205,Data Cleaning & EDA,SK_201,Python for Data Science,mandatory,intermediate,0.96,Data cleaning is done in Python using Pandas,40,Data Scientist
+PR_0048,SK_205,Data Cleaning & EDA,SK_202,Advanced Statistics,mandatory,intermediate,0.85,Statistical knowledge is needed to detect outliers and distributions,50,Data Scientist
+PR_0049,SK_206,Advanced Pandas & NumPy,SK_205,Data Cleaning & EDA,mandatory,beginner,0.92,Advanced Pandas builds on basic data cleaning skills,35,Data Scientist
+PR_0050,SK_207,Data Storytelling,SK_205,Data Cleaning & EDA,recommended,beginner,0.7,Clean data is needed to create meaningful stories,35,Data Scientist
+PR_0051,SK_207,Data Storytelling,SK_106,Data Visualization,mandatory,beginner,0.85,Visualization skills are the foundation of data storytelling,20,Data Scientist
+PR_0052,SK_208,Tableau / Power BI,SK_206,Advanced Pandas & NumPy,mandatory,beginner,0.8,Data preparation skills are needed before building dashboards,30,Data Scientist
+PR_0053,SK_209,Machine Learning in Python,SK_107,Machine Learning Fundamentals,mandatory,intermediate,0.98,Practical ML extends the theoretical ML foundations,60,Data Scientist
+PR_0054,SK_209,Machine Learning in Python,SK_206,Advanced Pandas & NumPy,mandatory,intermediate,0.9,Data manipulation is needed for model training pipelines,30,Data Scientist
+PR_0055,SK_210,A/B Testing & Experimentation,SK_202,Advanced Statistics,mandatory,advanced,0.97,A/B testing requires hypothesis testing and significance testing,50,Data Scientist
+PR_0056,SK_210,A/B Testing & Experimentation,SK_209,Machine Learning in Python,recommended,intermediate,0.55,ML provides predictive context for experiment analysis,55,Data Scientist
+PR_0057,SK_211,Time Series Analysis,SK_209,Machine Learning in Python,mandatory,intermediate,0.88,Time series uses ML regression and sequence models,55,Data Scientist
+PR_0058,SK_211,Time Series Analysis,SK_202,Advanced Statistics,mandatory,intermediate,0.85,Time series analysis depends on autocorrelation and stationarity concepts,50,Data Scientist
+PR_0059,SK_212,Bayesian Statistics,SK_202,Advanced Statistics,mandatory,advanced,0.95,Bayesian methods extend frequentist statistics,50,Data Scientist
+PR_0060,SK_213,Deep Learning for Data Science,SK_112,Deep Learning Basics,mandatory,intermediate,0.95,Tabular deep learning builds on neural network fundamentals,50,"Data Scientist,ML Engineer"
+PR_0061,SK_214,Big Data with Spark,SK_206,Advanced Pandas & NumPy,recommended,intermediate,0.7,PySpark uses similar dataframe syntax to Pandas,30,Data Scientist
+PR_0062,SK_214,Big Data with Spark,SK_104,SQL Basics,mandatory,intermediate,0.8,Spark SQL requires SQL query knowledge,20,Data Scientist
+PR_0063,SK_301,C Programming,SK_000,Basic Computer Skills,mandatory,beginner,0.7,Basic computer literacy is required before programming,10,Software Engineer
+PR_0064,SK_302,Java OOP,SK_301,C Programming,mandatory,beginner,0.8,C programming provides procedural foundations before OOP,40,Software Engineer
+PR_0065,SK_302,Java OOP,SK_101,Python Programming,alternative,beginner,0.75,Python can serve as an alternative first language before Java,50,Software Engineer
+PR_0066,SK_303,Python Scripting,SK_301,C Programming,recommended,beginner,0.6,C programming concepts aid understanding of Python internals,40,Software Engineer
+PR_0067,SK_304,Git & Version Control,SK_301,C Programming,recommended,beginner,0.5,Git is used once you have code to version control,40,"Software Engineer,Frontend Developer,DevOps Engineer"
+PR_0068,SK_305,Data Structures,SK_302,Java OOP,mandatory,intermediate,0.95,DS implementation requires OOP knowledge in Java,50,Software Engineer
+PR_0069,SK_305,Data Structures,SK_301,C Programming,alternative,intermediate,0.9,DSA can also be learned using C language,40,Software Engineer
+PR_0070,SK_305,Data Structures,SK_102,Mathematics for ML,recommended,beginner,0.55,Mathematical reasoning helps with time/space complexity analysis,40,"Software Engineer,ML Engineer"
+PR_0071,SK_306,Algorithms & Complexity,SK_305,Data Structures,mandatory,intermediate,0.98,Algorithms operate on data structures; DSA must come first,60,"Software Engineer,ML Engineer"
+PR_0072,SK_307,Operating Systems,SK_305,Data Structures,recommended,intermediate,0.65,OS concepts like memory management relate to DS internals,60,"Software Engineer,DevOps Engineer"
+PR_0073,SK_307,Operating Systems,SK_301,C Programming,mandatory,intermediate,0.85,OS concepts are best understood in the context of C,40,"Software Engineer,DevOps Engineer"
+PR_0074,SK_308,Computer Networks,SK_307,Operating Systems,recommended,beginner,0.7,Networking builds on OS knowledge of processes and sockets,40,"Software Engineer,Cybersecurity Analyst"
+PR_0075,SK_309,Database Design & SQL,SK_305,Data Structures,recommended,intermediate,0.6,DB internals like B-Trees relate to data structures,60,"Software Engineer,Data Scientist"
+PR_0076,SK_309,Database Design & SQL,SK_104,SQL Basics,mandatory,beginner,0.95,Advanced DB design extends basic SQL query knowledge,20,"Software Engineer,Data Scientist"
+PR_0077,SK_310,Web Backend (Node/Django),SK_302,Java OOP,recommended,intermediate,0.65,OOP patterns are used extensively in backend frameworks,50,Software Engineer
+PR_0078,SK_310,Web Backend (Node/Django),SK_303,Python Scripting,alternative,intermediate,0.8,Python is used for Django backend development,30,Software Engineer
+PR_0079,SK_310,Web Backend (Node/Django),SK_309,Database Design & SQL,mandatory,beginner,0.88,Backend APIs interact with databases heavily,35,Software Engineer
+PR_0080,SK_311,System Design Basics,SK_308,Computer Networks,mandatory,intermediate,0.85,System design requires understanding of network communication,35,"Software Engineer,ML Engineer"
+PR_0081,SK_311,System Design Basics,SK_309,Database Design & SQL,mandatory,intermediate,0.88,Database design is a core component of system architecture,35,"Software Engineer,ML Engineer"
+PR_0082,SK_311,System Design Basics,SK_307,Operating Systems,recommended,intermediate,0.7,Concurrency and memory concepts from OS help in system design,40,Software Engineer
+PR_0083,SK_312,Docker & Linux,SK_307,Operating Systems,mandatory,beginner,0.88,Docker relies on Linux OS concepts like namespaces and cgroups,40,"Software Engineer,DevOps Engineer"
+PR_0084,SK_312,Docker & Linux,SK_304,Git & Version Control,recommended,beginner,0.6,Git is used alongside Docker for CI/CD pipelines,15,"Software Engineer,DevOps Engineer"
+PR_0085,SK_313,LeetCode 150 Problems,SK_306,Algorithms & Complexity,mandatory,intermediate,0.98,Solving LeetCode requires strong algorithmic foundations,60,"Software Engineer,ML Engineer"
+PR_0086,SK_314,Full Stack Project,SK_310,Web Backend (Node/Django),mandatory,intermediate,0.92,Full stack projects require backend development skills,50,"Software Engineer,Frontend Developer"
+PR_0087,SK_314,Full Stack Project,SK_405,React.js Fundamentals,mandatory,intermediate,0.88,Full stack projects require frontend framework knowledge,50,"Software Engineer,Frontend Developer"
+PR_0088,SK_315,System Design Interview Prep,SK_311,System Design Basics,mandatory,intermediate,0.97,Interview prep extends the foundational system design skills,40,"Software Engineer,ML Engineer"
+PR_0089,SK_401,HTML5 & CSS3,SK_000,Basic Computer Skills,mandatory,beginner,0.65,Basic computer usage is needed before web development,10,Frontend Developer
+PR_0090,SK_402,JavaScript ES6+,SK_401,HTML5 & CSS3,mandatory,beginner,0.95,JavaScript adds behaviour to HTML/CSS pages,25,"Frontend Developer,Software Engineer"
+PR_0091,SK_403,Responsive Design,SK_401,HTML5 & CSS3,mandatory,beginner,0.92,Responsive design extends CSS layout skills,25,Frontend Developer
+PR_0092,SK_403,Responsive Design,SK_402,JavaScript ES6+,recommended,beginner,0.55,JS is used for responsive interactions and media queries,50,Frontend Developer
+PR_0093,SK_404,Git & GitHub,SK_402,JavaScript ES6+,recommended,beginner,0.55,Git is needed to version control JS projects,50,"Frontend Developer,Software Engineer"
+PR_0094,SK_405,React.js Fundamentals,SK_402,JavaScript ES6+,mandatory,intermediate,0.98,React is a JavaScript framework; JS must be proficient first,50,"Frontend Developer,Software Engineer"
+PR_0095,SK_405,React.js Fundamentals,SK_403,Responsive Design,recommended,beginner,0.65,Responsive design skills help build mobile-first React apps,20,Frontend Developer
+PR_0096,SK_406,State Management (Redux),SK_405,React.js Fundamentals,mandatory,intermediate,0.95,Redux manages React component state; React must come first,50,Frontend Developer
+PR_0097,SK_407,REST API Integration,SK_405,React.js Fundamentals,mandatory,beginner,0.85,API integration is done from within React components,50,Frontend Developer
+PR_0098,SK_407,REST API Integration,SK_402,JavaScript ES6+,mandatory,intermediate,0.88,Fetch API and async/await in JS are used for REST calls,50,Frontend Developer
+PR_0099,SK_408,TypeScript Basics,SK_402,JavaScript ES6+,mandatory,intermediate,0.92,TypeScript is a typed superset of JavaScript,50,"Frontend Developer,Software Engineer"
+PR_0100,SK_409,Next.js & SSR,SK_405,React.js Fundamentals,mandatory,intermediate,0.97,Next.js extends React with SSR and routing capabilities,50,Frontend Developer
+PR_0101,SK_409,Next.js & SSR,SK_408,TypeScript Basics,recommended,beginner,0.7,TypeScript is commonly used with Next.js in production,25,Frontend Developer
+PR_0102,SK_410,Testing (Jest & RTL),SK_405,React.js Fundamentals,mandatory,intermediate,0.88,React Testing Library tests React components,50,Frontend Developer
+PR_0103,SK_411,Performance Optimization,SK_409,Next.js & SSR,mandatory,intermediate,0.85,Performance optimization is applied to deployed Next.js apps,40,Frontend Developer
+PR_0104,SK_412,UI/UX Fundamentals,SK_401,HTML5 & CSS3,recommended,beginner,0.7,CSS skills help implement UX wireframes faithfully,25,Frontend Developer
+PR_0105,SK_413,Frontend Project Portfolio,SK_409,Next.js & SSR,mandatory,intermediate,0.92,Portfolio projects showcase Next.js and React skills,40,Frontend Developer
+PR_0106,SK_414,JavaScript Interview Prep,SK_402,JavaScript ES6+,mandatory,advanced,0.97,JS interviews test deep language knowledge,50,Frontend Developer
+PR_0107,SK_414,JavaScript Interview Prep,SK_313,LeetCode 150 Problems,recommended,intermediate,0.75,DSA practice on LeetCode supplements JS interview prep,70,"Frontend Developer,Software Engineer"
+PR_0108,SK_501,Linux Command Line,SK_000,Basic Computer Skills,mandatory,beginner,0.75,Linux CLI requires basic computer operation familiarity,10,"DevOps Engineer,Cybersecurity Analyst"
+PR_0109,SK_502,Python Scripting,SK_501,Linux Command Line,recommended,beginner,0.65,Linux environment is used to run and test Python scripts,30,"DevOps Engineer,ML Engineer"
+PR_0110,SK_503,Networking Fundamentals,SK_501,Linux Command Line,recommended,beginner,0.7,"Network commands like ping, netstat, traceroute are Linux-based",30,"DevOps Engineer,Cybersecurity Analyst"
+PR_0111,SK_504,Git & Shell Scripting,SK_501,Linux Command Line,mandatory,beginner,0.9,Shell scripting is an extension of Linux command line skills,30,"DevOps Engineer,Software Engineer"
+PR_0112,SK_505,Docker Fundamentals,SK_501,Linux Command Line,mandatory,intermediate,0.92,Docker runs on Linux; Linux knowledge is essential,30,"DevOps Engineer,ML Engineer,Software Engineer"
+PR_0113,SK_505,Docker Fundamentals,SK_504,Git & Shell Scripting,recommended,beginner,0.7,Shell scripts are used in Dockerfiles and container workflows,20,DevOps Engineer
+PR_0114,SK_506,Jenkins CI/CD,SK_505,Docker Fundamentals,mandatory,intermediate,0.88,Jenkins pipelines use Docker containers for build environments,30,DevOps Engineer
+PR_0115,SK_506,Jenkins CI/CD,SK_504,Git & Shell Scripting,mandatory,beginner,0.9,CI/CD pipelines are triggered from Git and use shell scripts,20,DevOps Engineer
+PR_0116,SK_507,Kubernetes Basics,SK_505,Docker Fundamentals,mandatory,intermediate,0.97,Kubernetes orchestrates Docker containers,30,"DevOps Engineer,ML Engineer"
+PR_0117,SK_508,Infrastructure as Code (Terraform),SK_503,Networking Fundamentals,mandatory,intermediate,0.8,Terraform provisions cloud networking infrastructure,25,DevOps Engineer
+PR_0118,SK_508,Infrastructure as Code (Terraform),SK_501,Linux Command Line,mandatory,intermediate,0.75,Terraform is run from Linux CLI environments,30,DevOps Engineer
+PR_0119,SK_509,AWS Core Services,SK_503,Networking Fundamentals,mandatory,intermediate,0.88,"AWS networking (VPC, subnets) requires networking fundamentals",25,DevOps Engineer
+PR_0120,SK_509,AWS Core Services,SK_508,Infrastructure as Code (Terraform),recommended,beginner,0.72,Terraform is commonly used to provision AWS infrastructure,35,DevOps Engineer
+PR_0121,SK_510,Monitoring (Prometheus & Grafana),SK_507,Kubernetes Basics,recommended,intermediate,0.75,Prometheus is commonly deployed on Kubernetes clusters,40,DevOps Engineer
+PR_0122,SK_510,Monitoring (Prometheus & Grafana),SK_506,Jenkins CI/CD,recommended,beginner,0.65,CI/CD pipelines trigger alerts and dashboards,35,DevOps Engineer
+PR_0123,SK_511,Ansible Configuration Mgmt,SK_504,Git & Shell Scripting,mandatory,intermediate,0.85,Ansible playbooks use YAML and shell commands,20,DevOps Engineer
+PR_0124,SK_511,Ansible Configuration Mgmt,SK_509,AWS Core Services,recommended,beginner,0.65,Ansible is used to configure cloud servers on AWS,40,DevOps Engineer
+PR_0125,SK_512,Security in DevOps (DevSecOps),SK_506,Jenkins CI/CD,mandatory,intermediate,0.82,Security scanning is integrated into CI/CD pipelines,35,"DevOps Engineer,Cybersecurity Analyst"
+PR_0126,SK_513,AWS Solutions Architect Cert,SK_509,AWS Core Services,mandatory,intermediate,0.97,Certification validates advanced AWS architecture knowledge,40,DevOps Engineer
+PR_0127,SK_514,"Advanced Kubernetes (Helm,Istio)",SK_507,Kubernetes Basics,mandatory,intermediate,0.97,Helm and Istio extend core Kubernetes orchestration,40,"DevOps Engineer,ML Engineer"
+PR_0128,SK_515,DevOps Portfolio Project,SK_514,"Advanced Kubernetes (Helm,Istio)",mandatory,intermediate,0.88,Portfolio projects demonstrate advanced DevOps capabilities,40,DevOps Engineer
+PR_0129,SK_515,DevOps Portfolio Project,SK_513,AWS Solutions Architect Cert,recommended,intermediate,0.72,AWS certification strengthens cloud aspects of DevOps portfolio,60,DevOps Engineer
+PR_0130,SK_601,Basic Electronics,SK_000,High School Physics,mandatory,beginner,0.8,Electronics concepts build on physics fundamentals,10,"Embedded Systems Engineer,VLSI Design Engineer"
+PR_0131,SK_602,Digital Electronics,SK_601,Basic Electronics,mandatory,beginner,0.95,Digital circuits are built from analog electronic components,40,"Embedded Systems Engineer,VLSI Design Engineer"
+PR_0132,SK_603,C Programming for Embedded,SK_301,C Programming,mandatory,intermediate,0.97,Embedded C is a specialization of standard C,40,Embedded Systems Engineer
+PR_0133,SK_603,C Programming for Embedded,SK_602,Digital Electronics,recommended,beginner,0.7,Understanding hardware helps write efficient embedded C code,40,Embedded Systems Engineer
+PR_0134,SK_604,Microcontroller Basics (8051),SK_602,Digital Electronics,mandatory,intermediate,0.92,Microcontrollers implement digital circuits in silicon,40,Embedded Systems Engineer
+PR_0135,SK_604,Microcontroller Basics (8051),SK_603,C Programming for Embedded,mandatory,beginner,0.95,8051 programming is done using embedded C,45,Embedded Systems Engineer
+PR_0136,SK_605,Arduino Programming,SK_604,Microcontroller Basics (8051),recommended,beginner,0.75,Arduino extends basic MCU concepts with a simplified IDE,30,Embedded Systems Engineer
+PR_0137,SK_605,Arduino Programming,SK_603,C Programming for Embedded,mandatory,beginner,0.9,Arduino programs are written in embedded C/C++,45,Embedded Systems Engineer
+PR_0138,SK_606,"Communication Protocols (UART,SPI,I2C)",SK_605,Arduino Programming,mandatory,intermediate,0.92,Protocols are implemented on Arduino hardware first,35,Embedded Systems Engineer
+PR_0139,SK_606,"Communication Protocols (UART,SPI,I2C)",SK_602,Digital Electronics,mandatory,intermediate,0.85,Protocol signals are understood through digital electronics,40,Embedded Systems Engineer
+PR_0140,SK_607,RTOS Concepts,SK_606,"Communication Protocols (UART,SPI,I2C)",recommended,intermediate,0.7,RTOS manages multiple protocol tasks concurrently,30,Embedded Systems Engineer
+PR_0141,SK_607,RTOS Concepts,SK_603,C Programming for Embedded,mandatory,advanced,0.92,RTOS tasks are written in embedded C,45,Embedded Systems Engineer
+PR_0142,SK_608,PCB Design Basics,SK_601,Basic Electronics,mandatory,intermediate,0.82,PCB design requires understanding of electronic components,40,Embedded Systems Engineer
+PR_0143,SK_609,ARM Cortex-M (STM32),SK_607,RTOS Concepts,recommended,intermediate,0.72,ARM Cortex-M is commonly used with RTOS for complex firmware,35,Embedded Systems Engineer
+PR_0144,SK_609,ARM Cortex-M (STM32),SK_606,"Communication Protocols (UART,SPI,I2C)",mandatory,intermediate,0.9,"STM32 uses UART, SPI, I2C peripherals extensively",30,Embedded Systems Engineer
+PR_0145,SK_610,FPGA & Verilog,SK_602,Digital Electronics,mandatory,advanced,0.92,FPGA designs implement digital logic circuits,40,"Embedded Systems Engineer,VLSI Design Engineer"
+PR_0146,SK_611,"IoT Protocols (MQTT,HTTP)",SK_609,ARM Cortex-M (STM32),mandatory,intermediate,0.85,IoT connectivity is added on top of embedded firmware,50,Embedded Systems Engineer
+PR_0147,SK_611,"IoT Protocols (MQTT,HTTP)",SK_503,Networking Fundamentals,recommended,beginner,0.7,IoT protocols run over TCP/IP networks,25,Embedded Systems Engineer
+PR_0148,SK_613,End-to-End Embedded Project,SK_611,"IoT Protocols (MQTT,HTTP)",mandatory,intermediate,0.9,Full embedded projects include cloud connectivity,30,Embedded Systems Engineer
+PR_0149,SK_614,"Embedded C Advanced (Bootloader,DMA)",SK_609,ARM Cortex-M (STM32),mandatory,advanced,0.95,Advanced firmware requires deep ARM MCU knowledge,50,Embedded Systems Engineer
+PR_0150,SK_703,Verilog HDL Basics,SK_602,Digital Electronics,mandatory,intermediate,0.95,Verilog describes digital circuits that must be understood first,40,"VLSI Design Engineer,Embedded Systems Engineer"
+PR_0151,SK_704,VHDL Basics,SK_602,Digital Electronics,mandatory,intermediate,0.92,VHDL is another HDL for digital circuit description,40,VLSI Design Engineer
+PR_0152,SK_704,VHDL Basics,SK_703,Verilog HDL Basics,alternative,beginner,0.7,VHDL and Verilog are alternative HDLs; one can substitute the other,40,VLSI Design Engineer
+PR_0153,SK_705,RTL Design with Verilog,SK_703,Verilog HDL Basics,mandatory,intermediate,0.97,RTL design is an advanced application of Verilog HDL,40,VLSI Design Engineer
+PR_0154,SK_706,FPGA Implementation,SK_705,RTL Design with Verilog,mandatory,intermediate,0.95,FPGA maps RTL designs to programmable hardware,50,"VLSI Design Engineer,Embedded Systems Engineer"
+PR_0155,SK_707,Digital Design Verification,SK_705,RTL Design with Verilog,mandatory,intermediate,0.92,Verification tests RTL designs through simulation,50,VLSI Design Engineer
+PR_0156,SK_708,Timing Analysis & Constraints,SK_706,FPGA Implementation,mandatory,intermediate,0.88,Timing constraints are applied during FPGA place-and-route,45,VLSI Design Engineer
+PR_0157,SK_709,CMOS Circuit Design,SK_601,Basic Electronics,mandatory,advanced,0.9,CMOS design builds on transistor-level electronics,40,VLSI Design Engineer
+PR_0158,SK_709,CMOS Circuit Design,SK_702,Electronic Devices & Circuits,mandatory,intermediate,0.95,CMOS transistors are understood through device physics,40,VLSI Design Engineer
+PR_0159,SK_710,Physical Design Flow,SK_709,CMOS Circuit Design,mandatory,advanced,0.95,Physical design starts from transistor-level CMOS layout,45,VLSI Design Engineer
+PR_0160,SK_710,Physical Design Flow,SK_708,Timing Analysis & Constraints,mandatory,intermediate,0.88,Physical design must satisfy timing constraints,35,VLSI Design Engineer
+PR_0161,SK_711,Static Timing Analysis,SK_710,Physical Design Flow,mandatory,advanced,0.95,STA is performed after physical design is complete,50,VLSI Design Engineer
+PR_0162,SK_712,DFT & Verification,SK_707,Digital Design Verification,mandatory,advanced,0.9,DFT extends functional verification for manufacturability,40,VLSI Design Engineer
+PR_0163,SK_713,SystemVerilog & UVM,SK_707,Digital Design Verification,mandatory,advanced,0.95,UVM is a SystemVerilog-based verification methodology,40,VLSI Design Engineer
+PR_0164,SK_714,VLSI Capstone Project,SK_711,Static Timing Analysis,mandatory,advanced,0.92,Capstone project covers the full VLSI design and verification flow,35,VLSI Design Engineer
+PR_0165,SK_714,VLSI Capstone Project,SK_713,SystemVerilog & UVM,mandatory,advanced,0.9,Industry-standard verification is part of the capstone project,50,VLSI Design Engineer
+PR_0166,SK_801,Engineering Drawing,SK_000,High School Mathematics,mandatory,beginner,0.75,Engineering drawing uses geometric and mathematical principles,10,Mechanical Design Engineer
+PR_0167,SK_802,AutoCAD 2D,SK_801,Engineering Drawing,mandatory,beginner,0.9,AutoCAD automates manual engineering drawing skills,30,"Mechanical Design Engineer,Structural Engineer"
+PR_0168,SK_803,Engineering Mechanics (Statics),SK_000,High School Physics,mandatory,beginner,0.85,Statics builds on Newtonian mechanics from high school,10,Mechanical Design Engineer
+PR_0169,SK_804,Material Science,SK_803,Engineering Mechanics (Statics),recommended,beginner,0.65,Material selection depends on mechanical loading conditions,35,Mechanical Design Engineer
+PR_0170,SK_805,SolidWorks 3D Modeling,SK_802,AutoCAD 2D,mandatory,intermediate,0.85,3D modelling extends 2D CAD drafting skills,30,Mechanical Design Engineer
+PR_0171,SK_806,GD&T & Tolerancing,SK_802,AutoCAD 2D,mandatory,intermediate,0.82,GD&T is applied to 2D engineering drawings,30,Mechanical Design Engineer
+PR_0172,SK_806,GD&T & Tolerancing,SK_805,SolidWorks 3D Modeling,recommended,beginner,0.7,GD&T is also applied to 3D CAD models,45,Mechanical Design Engineer
+PR_0173,SK_807,FEA with ANSYS (Structural),SK_803,Engineering Mechanics (Statics),mandatory,intermediate,0.92,FEA simulates the statics problems solved analytically,35,Mechanical Design Engineer
+PR_0174,SK_807,FEA with ANSYS (Structural),SK_805,SolidWorks 3D Modeling,mandatory,intermediate,0.88,FEA imports 3D geometry from CAD tools like SolidWorks,45,Mechanical Design Engineer
+PR_0175,SK_807,FEA with ANSYS (Structural),SK_804,Material Science,mandatory,intermediate,0.85,Material properties are assigned in FEA simulations,30,Mechanical Design Engineer
+PR_0176,SK_808,Thermodynamics,SK_803,Engineering Mechanics (Statics),recommended,intermediate,0.6,Thermodynamics and mechanics are complementary engineering sciences,35,Mechanical Design Engineer
+PR_0177,SK_809,Fluid Mechanics & CFD,SK_808,Thermodynamics,mandatory,intermediate,0.85,Fluid mechanics builds on thermodynamic energy concepts,40,Mechanical Design Engineer
+PR_0178,SK_810,Machine Design,SK_807,FEA with ANSYS (Structural),recommended,intermediate,0.75,FEA validates machine design calculations,40,Mechanical Design Engineer
+PR_0179,SK_810,Machine Design,SK_806,GD&T & Tolerancing,mandatory,intermediate,0.82,Machine design applies GD&T for part fits and assemblies,25,Mechanical Design Engineer
+PR_0180,SK_811,Manufacturing Processes,SK_805,SolidWorks 3D Modeling,recommended,intermediate,0.65,CAD models are the starting point for manufacturing planning,45,Mechanical Design Engineer
+PR_0181,SK_812,CATIA / Creo,SK_805,SolidWorks 3D Modeling,mandatory,intermediate,0.8,CATIA and Creo are advanced CAD tools building on SolidWorks,45,Mechanical Design Engineer
+PR_0182,SK_813,Product Design Project,SK_810,Machine Design,mandatory,intermediate,0.92,Projects apply machine design knowledge end to end,45,Mechanical Design Engineer
+PR_0183,SK_814,Six Sigma & Quality,SK_811,Manufacturing Processes,recommended,intermediate,0.72,Six Sigma improves manufacturing processes,35,Mechanical Design Engineer
+PR_0184,SK_901,Engineering Mechanics,SK_000,High School Physics,mandatory,beginner,0.85,Engineering mechanics builds directly on physics fundamentals,10,Structural Engineer
+PR_0185,SK_902,Strength of Materials,SK_901,Engineering Mechanics,mandatory,beginner,0.97,Strength of materials extends statics to internal stresses,35,Structural Engineer
+PR_0186,SK_903,AutoCAD for Civil,SK_801,Engineering Drawing,mandatory,beginner,0.88,Civil AutoCAD requires manual drawing skills first,30,Structural Engineer
+PR_0187,SK_904,Construction Materials,SK_901,Engineering Mechanics,recommended,beginner,0.65,Material selection is driven by structural loading requirements,35,Structural Engineer
+PR_0188,SK_905,"Structural Analysis (Beams,Frames)",SK_902,Strength of Materials,mandatory,intermediate,0.97,Structural analysis extends strength of materials to indeterminate structures,40,Structural Engineer
+PR_0189,SK_906,RC Design as per IS 456,SK_905,"Structural Analysis (Beams,Frames)",mandatory,intermediate,0.95,RC design applies structural analysis results to IS code design,50,Structural Engineer
+PR_0190,SK_906,RC Design as per IS 456,SK_904,Construction Materials,mandatory,intermediate,0.88,RC design requires knowledge of concrete and steel properties,25,Structural Engineer
+PR_0191,SK_907,Steel Design as per IS 800,SK_905,"Structural Analysis (Beams,Frames)",mandatory,intermediate,0.92,Steel design applies structural analysis to steel sections per IS 800,50,Structural Engineer
+PR_0192,SK_908,Soil Mechanics,SK_901,Engineering Mechanics,mandatory,intermediate,0.85,Soil mechanics applies mechanics principles to soil behaviour,35,Structural Engineer
+PR_0193,SK_909,ETABS for Building Design,SK_906,RC Design as per IS 456,mandatory,intermediate,0.95,ETABS automates RC design checks done manually first,45,Structural Engineer
+PR_0194,SK_909,ETABS for Building Design,SK_907,Steel Design as per IS 800,recommended,intermediate,0.75,ETABS also handles steel design per IS 800,40,Structural Engineer
+PR_0195,SK_910,STAAD Pro for Structural,SK_905,"Structural Analysis (Beams,Frames)",mandatory,intermediate,0.92,STAAD Pro performs structural analysis that was done manually,50,Structural Engineer
+PR_0196,SK_911,Seismic & Wind Load Analysis,SK_909,ETABS for Building Design,mandatory,advanced,0.9,Seismic analysis is performed in ETABS using IS 1893,45,Structural Engineer
+PR_0197,SK_912,Foundation Design,SK_908,Soil Mechanics,mandatory,advanced,0.95,Foundation design requires soil bearing capacity from geotechnical analysis,40,Structural Engineer
+PR_0198,SK_912,Foundation Design,SK_906,RC Design as per IS 456,mandatory,advanced,0.88,Foundation elements are designed as RC members,45,Structural Engineer
+PR_0199,SK_913,Revit Structure BIM,SK_903,AutoCAD for Civil,recommended,intermediate,0.72,Revit extends 2D CAD skills to 3D BIM modelling,25,Structural Engineer
+PR_0200,SK_914,Capstone Design Project,SK_911,Seismic & Wind Load Analysis,mandatory,advanced,0.9,"Capstone integrates seismic, RC, and software design skills",35,Structural Engineer
+PR_0201,SK_914,Capstone Design Project,SK_912,Foundation Design,mandatory,advanced,0.88,Capstone includes complete foundation design for a building,35,Structural Engineer
+PR_0202,SK_1001,Networking Fundamentals,SK_000,Basic Computer Skills,mandatory,beginner,0.75,Networking requires basic computer literacy,10,"Cybersecurity Analyst,DevOps Engineer"
+PR_0203,SK_1002,Linux for Security,SK_501,Linux Command Line,mandatory,intermediate,0.95,Security Linux is an extension of general Linux skills,30,Cybersecurity Analyst
+PR_0204,SK_1002,Linux for Security,SK_1001,Networking Fundamentals,recommended,beginner,0.7,Network commands are executed in the Linux terminal,30,Cybersecurity Analyst
+PR_0205,SK_1003,Python for Security,SK_101,Python Programming,mandatory,intermediate,0.92,Security scripting extends general Python skills,50,"Cybersecurity Analyst,ML Engineer"
+PR_0206,SK_1003,Python for Security,SK_1001,Networking Fundamentals,recommended,beginner,0.72,Network scanning scripts require networking knowledge,30,Cybersecurity Analyst
+PR_0207,SK_1004,Cryptography Basics,SK_1001,Networking Fundamentals,recommended,beginner,0.68,Cryptographic protocols operate over networks,30,Cybersecurity Analyst
+PR_0208,SK_1004,Cryptography Basics,SK_000,High School Mathematics,mandatory,beginner,0.8,Cryptography uses modular arithmetic and number theory,10,Cybersecurity Analyst
+PR_0209,SK_1005,OWASP Top 10 & Web Security,SK_1001,Networking Fundamentals,mandatory,intermediate,0.88,Web attacks operate over HTTP/HTTPS network protocols,30,Cybersecurity Analyst
+PR_0210,SK_1005,OWASP Top 10 & Web Security,SK_1003,Python for Security,recommended,intermediate,0.7,Python scripts automate web vulnerability testing,35,Cybersecurity Analyst
+PR_0211,SK_1006,Network Penetration Testing,SK_1002,Linux for Security,mandatory,intermediate,0.92,Network pen testing uses Kali Linux tools,30,Cybersecurity Analyst
+PR_0212,SK_1006,Network Penetration Testing,SK_1001,Networking Fundamentals,mandatory,intermediate,0.95,Pen testing requires deep understanding of network protocols,30,Cybersecurity Analyst
+PR_0213,SK_1007,Metasploit Framework,SK_1006,Network Penetration Testing,mandatory,intermediate,0.9,Metasploit is used after understanding pen testing concepts,45,Cybersecurity Analyst
+PR_0214,SK_1008,Burp Suite for Web Testing,SK_1005,OWASP Top 10 & Web Security,mandatory,intermediate,0.92,Burp Suite tests vulnerabilities from the OWASP Top 10,40,Cybersecurity Analyst
+PR_0215,SK_1009,SIEM & Log Analysis,SK_1006,Network Penetration Testing,recommended,intermediate,0.72,SIEM detects the attacks learned in pen testing,45,Cybersecurity Analyst
+PR_0216,SK_1009,SIEM & Log Analysis,SK_1001,Networking Fundamentals,mandatory,intermediate,0.82,SIEM analyses network traffic and system logs,30,Cybersecurity Analyst
+PR_0217,SK_1010,Incident Response,SK_1009,SIEM & Log Analysis,mandatory,intermediate,0.9,Incident response is triggered by SIEM alerts,35,Cybersecurity Analyst
+PR_0218,SK_1011,Digital Forensics,SK_1010,Incident Response,recommended,intermediate,0.8,Forensics investigates incidents after they are detected,30,Cybersecurity Analyst
+PR_0219,SK_1011,Digital Forensics,SK_1002,Linux for Security,mandatory,intermediate,0.88,Forensic tools run on Linux and Kali environments,30,Cybersecurity Analyst
+PR_0220,SK_1012,Cloud Security (AWS),SK_509,AWS Core Services,mandatory,intermediate,0.92,Cloud security requires knowledge of AWS architecture,40,"Cybersecurity Analyst,DevOps Engineer"
+PR_0221,SK_1012,Cloud Security (AWS),SK_512,Security in DevOps (DevSecOps),recommended,intermediate,0.75,DevSecOps practices extend into cloud security,25,"Cybersecurity Analyst,DevOps Engineer"
+PR_0222,SK_1013,CompTIA Security+ Certification,SK_1006,Network Penetration Testing,mandatory,intermediate,0.88,Security+ validates network and security concepts,45,Cybersecurity Analyst
+PR_0223,SK_1013,CompTIA Security+ Certification,SK_1004,Cryptography Basics,mandatory,intermediate,0.82,Cryptography is a major Security+ domain,25,Cybersecurity Analyst
+PR_0224,SK_1014,Bug Bounty & CTF Practice,SK_1008,Burp Suite for Web Testing,mandatory,intermediate,0.92,Bug bounty requires proficiency with web testing tools,25,Cybersecurity Analyst
+PR_0225,SK_1014,Bug Bounty & CTF Practice,SK_1007,Metasploit Framework,recommended,intermediate,0.75,CTF challenges often require Metasploit exploitation skills,30,Cybersecurity Analyst
