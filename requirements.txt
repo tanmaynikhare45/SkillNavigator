@@ -4,6 +4,7 @@ flask-cors
 flask-pymongo
 python-dotenv
 bcrypt
+gunicorn
 
 # Data & ML
 pandas
