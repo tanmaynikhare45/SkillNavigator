@@ -1,0 +1,17 @@
+# Backend API
+flask
+flask-cors
+flask-pymongo
+python-dotenv
+bcrypt
+
+# Data & ML
+pandas
+numpy
+scikit-learn
+joblib
+
+# Notebooks (optional, for data analysis)
+matplotlib
+seaborn
+jupyter
